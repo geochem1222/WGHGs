@@ -1,5 +1,5 @@
 window.PAPER_TRACKER_DATA = {
-  "updated_at": "2026-12-24T02:37:40.981365+00:00",
+  "updated_at": "2026-12-25T02:31:13.417813+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -39,9 +39,9 @@ window.PAPER_TRACKER_DATA = {
   ],
   "update_status": {
     "semantic_api_key_detected": true,
-    "existing_records_before_update": 5409,
-    "existing_records_after_relevance_filter": 5409,
-    "fresh_records_before_merge": 24,
+    "existing_records_before_update": 5411,
+    "existing_records_after_relevance_filter": 5411,
+    "fresh_records_before_merge": 18,
     "fresh_fetch_target": 800,
     "retmax": 0,
     "library_size_cap": "unlimited",
@@ -24878,7 +24878,7 @@ window.PAPER_TRACKER_DATA = {
       "url": "https://www.semanticscholar.org/paper/288c6a748082b221824b54f53b1440b3871a33d0",
       "pdf_url": "https://www.nature.com/articles/s41586-023-06344-6.pdf",
       "citation_count": 342,
-      "influential_citation_count": 31,
+      "influential_citation_count": 32,
       "reference_count": 79,
       "references": [
         {
@@ -24930,7 +24930,78 @@ window.PAPER_TRACKER_DATA = {
           "doi": "10.1016/j.scitotenv.2021.151925"
         }
       ],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "6f8459117fb4f15b5a528ae088cc2aecae586db4",
+          "title": "Anthropogenic sources dominate greenhouse gas emissions from tropical streams in Java, Indonesia",
+          "year": 2026,
+          "journal": "Biogeochemistry",
+          "authors": [
+            "C. Duvert",
+            "Ridwan Hakim",
+            "Adam T. Rexroade"
+          ],
+          "doi": "10.1007/s10533-026-01391-3",
+          "url": "https://www.semanticscholar.org/paper/6f8459117fb4f15b5a528ae088cc2aecae586db4",
+          "citation_count": 0
+        },
+        {
+          "id": "f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "title": "Towards a process-based estimation of global lake methane emissions using LAKE2.6",
+          "year": 2026,
+          "journal": "EGUsphere",
+          "authors": [
+            "Xin-Yu Li",
+            "S. Peng",
+            "V. Stepanenko"
+          ],
+          "doi": "10.5194/egusphere-2026-2349",
+          "url": "https://www.semanticscholar.org/paper/f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "citation_count": 0
+        },
+        {
+          "id": "961cc618294adcf71cd9e1045ab3dc031103b193",
+          "title": "An enduring climatic burden from past peatland drainage",
+          "year": 2026,
+          "journal": "Nature",
+          "authors": [
+            "Jevan Yu",
+            "E. Fluet-Chouinard",
+            "S. Page"
+          ],
+          "doi": "10.1038/s41586-026-11339-0",
+          "url": "https://www.semanticscholar.org/paper/961cc618294adcf71cd9e1045ab3dc031103b193",
+          "citation_count": 0
+        },
+        {
+          "id": "c6f76773ff53d8ba5dc28d87bb9bbce2137fd6a0",
+          "title": "Dams not to blame for all reservoir carbon emissions from retained organic carbon",
+          "year": 2026,
+          "journal": "Science Advances",
+          "authors": [
+            "Wen-Qing Shi",
+            "X. Min",
+            "Zi-Qian Li"
+          ],
+          "doi": "10.1126/sciadv.aeg7676",
+          "url": "https://www.semanticscholar.org/paper/c6f76773ff53d8ba5dc28d87bb9bbce2137fd6a0",
+          "citation_count": 0
+        },
+        {
+          "id": "7374898e7bef361923f4695bf81eede97ab0eeb6",
+          "title": "Coordinated methane flux measurements from northern lakes by the SITES Water program – open data that reveals patterns among lakes and years",
+          "year": 2026,
+          "journal": "Earth System Science Data",
+          "authors": [
+            "D. Bastviken",
+            "B. Denfeld",
+            "Holger Villwock"
+          ],
+          "doi": "10.5194/essd-18-9479-2026",
+          "url": "https://www.semanticscholar.org/paper/7374898e7bef361923f4695bf81eede97ab0eeb6",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [
         "Medicine"
       ],
@@ -24948,7 +25019,10 @@ window.PAPER_TRACKER_DATA = {
         "river_stream",
         "wetland"
       ],
-      "seed": true
+      "seed": true,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/288c6a748082b221824b54f53b1440b3871a33d0",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "34bbeb00657aead98a61539ce3249977abe55c1c",
@@ -35824,7 +35898,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0e42f1c969804b653697093b211413165f9f46b6",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "aa0355dd3055f3f60dc9bb5fd3e61cda72e877e4",
@@ -46623,7 +46697,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8fd48708d1fb58a380100192d38934414f9451fa",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "c11b17352aecc825d284171735eda6b275b0269a",
@@ -47286,7 +47360,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/85a824cf6f6942f6b77e5db43c792e19f36d5cbf",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2017",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "ec614ac385031ba427ee38b388ef9363bef29ea6",
@@ -65066,7 +65140,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/28cb31902e661da84d8915385c373298f7266f74",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "322f05efe2bed55ff4c8c958d80287954f48ed91",
@@ -68421,7 +68495,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/962803d255aad80e9e36aae8886cf7fc59a2437f",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2023",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "19644a428bdb60d97bc871f618b4223eb73d5fb0",
@@ -68465,7 +68539,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/19644a428bdb60d97bc871f618b4223eb73d5fb0",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2023",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "9b4ac7fc160dc15bd1236e400a8d214641a394ee",
@@ -83508,7 +83582,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f061a98c7d15b949024481352b123e0c39970f17",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "9f665609d0f9e2e55d7ce4e72ee0673394d25c7e",
@@ -102670,7 +102744,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/56bd51e43909115b9d32ef8205d24ec5a4af026e",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2014",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "28c4c660ae654f1fe2a740ea64d5f44eefdea788",
@@ -104812,7 +104886,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ff2e0100210c25ee327fb64a66b6bb47311314ac",
       "semantic_detail_enriched_at": "2026-12-19T01:16:11.153476+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "1a8a076a2dd73404e504bf18e445b19e86697788",
@@ -104856,7 +104930,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1a8a076a2dd73404e504bf18e445b19e86697788",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2026",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "4e38ee804acc17881973d243933bc03d2c50cc46",
@@ -112706,7 +112780,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a5feab79d947013fb8ef2305e8d3bcba9d64f649",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "7c5ae6b3d93492fcc86e68e1eff43b9a00e4ad47",
@@ -113858,7 +113932,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d83a6981aea9f8cb9456b81e4969ee12bd3fe790",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "b1410eca0e7f79fb00b09f54c5f7fa9101ee8e86",
@@ -117407,6 +117481,20 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
+          "id": "6bd6d7afe95c6c0124cfeda8769249ea62451ca1",
+          "title": "Microbial Communities and Carbon-Cycling Functions During Aquatic Plant Decomposition and Their Associations with CO2 and CH4 Emissions",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Xiao-Song Yang",
+            "Yi-Ming Zhao",
+            "Kun Wang"
+          ],
+          "doi": "10.3390/microorganisms14122874",
+          "url": "https://www.semanticscholar.org/paper/6bd6d7afe95c6c0124cfeda8769249ea62451ca1",
+          "citation_count": 0
+        },
+        {
           "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
           "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
           "year": 2026,
@@ -117418,6 +117506,20 @@ window.PAPER_TRACKER_DATA = {
           ],
           "doi": "10.1016/j.envres.2026.126224",
           "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "citation_count": 0
+        },
+        {
+          "id": "ee9826aed277862cb7b02a8a846fbff870b80fff",
+          "title": "Variations in methane oxidation potential and methanotrophic community across different vegetation types and plant growth stages in lake sediments.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Wang-Ting Yang",
+            "Si-Le Wen",
+            "Yu-Han Jin"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131458",
+          "url": "https://www.semanticscholar.org/paper/ee9826aed277862cb7b02a8a846fbff870b80fff",
           "citation_count": 0
         },
         {
@@ -117435,45 +117537,17 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "0a124ed0efcbb7b8566e46dcb19075c1fffb3a64",
-          "title": "Single biochar application enhances soil methane sink and underlying microbial mechanisms in a subtropical forest after twelve years of treatments.",
+          "id": "8cdde950ffa3144fcfbab7f27b4be08d9fc523e6",
+          "title": "Harvesting frequency regulates surface methane emissions in a reed (Phragmites australis) wetland: Associations with litter retention and rhizosphere microbial function.",
           "year": 2026,
-          "journal": "Environmental Research",
+          "journal": "Journal of Environmental Management",
           "authors": [
-            "Hai-Kun Wu",
-            "Wen-Sheng Xiao",
-            "Xin-Yue Li"
+            "Jun-Li Wang",
+            "Yu-Cui Bi",
+            "Hong-Xia Qiao"
           ],
-          "doi": "10.1016/j.envres.2026.125968",
-          "url": "https://www.semanticscholar.org/paper/0a124ed0efcbb7b8566e46dcb19075c1fffb3a64",
-          "citation_count": 0
-        },
-        {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
-          ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
-          "citation_count": 0
-        },
-        {
-          "id": "bf883f5d45f36375d5f9cc8bbe4e68cc49bfef70",
-          "title": "Aerobic methane oxidation by microorganisms exacerbates neurotoxic methylmercury accumulation in rice paddy fields.",
-          "year": 2026,
-          "journal": "The ISME Journal",
-          "authors": [
-            "Kang-Hua Chen",
-            "Hui-Wen Liu",
-            "Yun-Yun Hao"
-          ],
-          "doi": "10.1093/ismejo/wrag282",
-          "url": "https://www.semanticscholar.org/paper/bf883f5d45f36375d5f9cc8bbe4e68cc49bfef70",
+          "doi": "10.1016/j.jenvman.2026.131488",
+          "url": "https://www.semanticscholar.org/paper/8cdde950ffa3144fcfbab7f27b4be08d9fc523e6",
           "citation_count": 0
         }
       ],
@@ -117500,7 +117574,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0ff9f9412df5ffd95c030667221c2ba09d6514ee",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2024",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "19854af8d4d6f9821ce51a3fec56106a5acdc03d",
@@ -123862,17 +123936,27 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "ab1e47abe3f05fa4f32921994f3b96cebcdd4b66",
-          "title": "Regionalized greenhouse gas emissions and infrastructure requirements for future global iron and steel production",
-          "year": 2026,
-          "journal": "Communications Earth &amp; Environment",
+          "id": "c933d29adace43b2d0452cf1b61e5c9f161031fb",
+          "title": "Negative Ecological Impacts of Wind Power, Hydropower and Geothermal Energy",
+          "year": 2023,
+          "journal": "Highlights in Science Engineering and Technology",
           "authors": [
-            "T. Terlouw",
-            "Carina Harpprecht",
-            "Christian Bauer"
+            "Qian-Wen Yang"
           ],
-          "doi": "10.1038/s43247-026-04129-z",
-          "url": "https://www.semanticscholar.org/paper/ab1e47abe3f05fa4f32921994f3b96cebcdd4b66",
+          "doi": "10.54097/70vgzh53",
+          "url": "https://www.semanticscholar.org/paper/c933d29adace43b2d0452cf1b61e5c9f161031fb",
+          "citation_count": 1
+        },
+        {
+          "id": "2204e97aee425104ca85707baedce9d6af896030",
+          "title": "Evaluation of The Factors Affecting Greenhouse Gas Emissions in Turkey",
+          "year": 2014,
+          "journal": "Çanakkale Onsekiz Mart University AVESIS",
+          "authors": [
+            "Ö. Niyaz"
+          ],
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/2204e97aee425104ca85707baedce9d6af896030",
           "citation_count": 0
         },
         {
@@ -123888,41 +123972,30 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "95d8c4f6b4e40a87ee6088dc570f225b4dd212fc",
-          "title": "Methane Emissions from Dairy Production Systems: Sources, Drivers, Environmental Impacts, and Mitigation Strategies: A Review",
-          "year": 2026,
-          "journal": "American Journal of Zoology",
+          "id": "a9665cc8b59b13b9fda110fc48b618b06ee6b9f3",
+          "title": "The Role of Renewable Energy in ReducingCarbon Emissions in Cirebon District",
+          "year": 2025,
+          "journal": "ASEAN Journal of Systems Engineering",
           "authors": [
-            "Mebratu Mesfin",
-            "Ediris Abdulkadir"
+            "Agni Nurfalah",
+            "Ir. Bakti Setiawan",
+            "Nugroho Dewayanto"
           ],
-          "doi": "10.11648/j.ajz.20260902.12",
-          "url": "https://www.semanticscholar.org/paper/95d8c4f6b4e40a87ee6088dc570f225b4dd212fc",
+          "doi": "10.22146/ajse.v9i1.79545",
+          "url": "https://www.semanticscholar.org/paper/a9665cc8b59b13b9fda110fc48b618b06ee6b9f3",
           "citation_count": 0
         },
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "title": "Carbon Balance and Sink Capacity of the Zeya Boreal Reservoir as a Natural-Technogenic Ecosystem",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Safety of technogenic and natural systems",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "A. S. Kraevoy",
+            "M. Ivanov"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "citation_count": 0
-        },
-        {
-          "id": "e46cf002cbc2853dc3a28d81ebc9cd42a558e0fd",
-          "title": "Non-CO2 Greenhouse Gas Emissions from Road Transportation in Türkiye: A Well-to-Wheels Assessment of Methane and Nitrous Oxide",
-          "year": 2026,
-          "journal": "Processes",
-          "authors": [
-            "Adem Uğurlu"
-          ],
-          "doi": "10.3390/pr14213533",
-          "url": "https://www.semanticscholar.org/paper/e46cf002cbc2853dc3a28d81ebc9cd42a558e0fd",
+          "doi": "10.23947/2541-9129-2026-10-4-363-371",
+          "url": "https://www.semanticscholar.org/paper/c39eb4ac167335e1f1844fc68a4da5d755579ff9",
           "citation_count": 0
         }
       ],
@@ -123944,7 +124017,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3b9cb51b21b16f5318e9cade1c366185dfe584dc",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8e8225f2ae47f3de62c975acaa4efd9341bde89b",
@@ -124536,73 +124609,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "57072b7408ec044869e0fbc65d494fc1428e1d69",
+          "title": "Terrestrial inputs and in‐lake processes shape dissolved organic matter along a permafrost gradient",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "Limnology and Oceanography",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "R. Hutchins",
+            "Jeremy G. Leathers",
+            "S. Schiff"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "10.1002/lno.70535",
+          "url": "https://www.semanticscholar.org/paper/57072b7408ec044869e0fbc65d494fc1428e1d69",
           "citation_count": 0
         },
         {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "8b3f72e762095389da5f09543b3f1263ebf01e0e",
+          "title": "Landscape Context and Development History Predict Stream Carbon, Nitrogen, and Phosphorus Concentrations and Ratios Across U.S. Cities",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Ecosystems",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
+            "Stephen Plont",
+            "Rebecca L. Hale",
+            "K. Hopkins"
           ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
+          "doi": "10.1007/s10021-026-01103-w",
+          "url": "https://www.semanticscholar.org/paper/8b3f72e762095389da5f09543b3f1263ebf01e0e",
           "citation_count": 0
         },
         {
-          "id": "ab7ae183ac387667c8d8504227ac30583d6ff4cf",
-          "title": "Variation and Drivers of Water Chemistry in a Low‐Relief Wetlandscape",
+          "id": "2195f137800621f6de4fb81105bb1b68011a1821",
+          "title": "Structural Complexity and Preferential Flowpaths Govern Connectivity and DOC Export in a Remote Boreal Headwater Peatland Complex",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "EGUsphere",
           "authors": [
-            "Nicholas J. Corline",
-            "E. Hotchkiss",
-            "Brian Badgely"
+            "N. Balliston",
+            "Julia M. Hathaway",
+            "Marianne F. S. Vogel"
           ],
-          "doi": "10.1002/hyp.70726",
-          "url": "https://www.semanticscholar.org/paper/ab7ae183ac387667c8d8504227ac30583d6ff4cf",
+          "doi": "10.5194/egusphere-2026-3284",
+          "url": "https://www.semanticscholar.org/paper/2195f137800621f6de4fb81105bb1b68011a1821",
           "citation_count": 0
         },
         {
-          "id": "1cf114d0327070b64f901181fb53171a569bd8fe",
-          "title": "The Effects of Stream Slope on Dissolved Gas Concentrations Are Mediated by Scale in an Example Low‐Gradient Stream",
+          "id": "76ec47ca3920e938f75c5c2d2c5cb946cf3af894",
+          "title": "Impact of Regional Hydrology on Prairie Pothole Wetlands' Chemistry, Carbon Cycling and Metabolic Balance",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Ecohydrology",
           "authors": [
-            "Yu-Seung Shin",
-            "Nicholas S. Marzolf",
-            "Quach Tien Anh Nguyen"
+            "Hannah N. Harrison",
+            "George Westwood",
+            "D. Cobbaert"
           ],
-          "doi": "10.1029/2026JG009786",
-          "url": "https://www.semanticscholar.org/paper/1cf114d0327070b64f901181fb53171a569bd8fe",
+          "doi": "10.1002/eco.70296",
+          "url": "https://www.semanticscholar.org/paper/76ec47ca3920e938f75c5c2d2c5cb946cf3af894",
           "citation_count": 0
         },
         {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
+          "id": "7a62286240da366872b4eecb49aaaa6eb5e3132c",
+          "title": "Spatial patterns and regional divergence of δ13C between CO2 and DIC across Chinese lakes",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Science China. Earth Sciences",
           "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
+            "Hu Liu",
+            "Xiang-Zhong Li",
+            "Huan-Ye Wang"
           ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
+          "doi": "10.1007/s11430-026-2060-6",
+          "url": "https://www.semanticscholar.org/paper/7a62286240da366872b4eecb49aaaa6eb5e3132c",
           "citation_count": 0
         }
       ],
@@ -124619,7 +124692,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c081c3b36e004c0edd6e702414cf3e7a62765cbc",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "b684e8fbf9bd15765bf7e3f0514051314f3ea7ea",
@@ -124698,20 +124771,6 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "c3335d91ac550909223e0abe9ee146807ce1a362",
-          "title": "Spatiotemporal heterogeneity and driving mechanisms of diffusive methane (CH4) emission at the sediment-water interface of freshwater aquaculture ponds",
-          "year": 2026,
-          "journal": "Journal of Soils and Sediments",
-          "authors": [
-            "Chao Han",
-            "Yang Bai",
-            "Rong-Fei Zhang"
-          ],
-          "doi": "10.1007/s11368-026-04597-y",
-          "url": "https://www.semanticscholar.org/paper/c3335d91ac550909223e0abe9ee146807ce1a362",
-          "citation_count": 0
-        },
-        {
           "id": "92303f5526aff53588544dee52b46d24ab97c7fb",
           "title": "Aquatic Macrophyte Coverage and Organic Matter Enrichment Drive Greenhouse Gas (CO2, CH4, N2O) Emissions in Aquaculture Ponds.",
           "year": 2026,
@@ -124726,17 +124785,45 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "0c7f4d75e68ef8d09fa9515b83fcef6dbc369493",
-          "title": "Methane Emissions from Algae-Driven Sediments of Sea Cucumber Culture Ponds Via Indoor Microcosms",
-          "year": 2026,
-          "journal": "Water, Air and Soil Pollution",
+          "id": "da69a2f68ad5096784c3fab9277713f313e67a13",
+          "title": "Submerged Macrophytes Enhance and Differentially Regulate Greenhouse Gas Emissions in Eriocheir sinensis Aquaculture Systems",
+          "year": 2025,
+          "journal": "Preprints.org",
           "authors": [
-            "Hui Liang",
-            "Li-Hong Chen",
-            "Min Wang"
+            "Wen-Wen Zeng",
+            "Wei Wang",
+            "Yong-Hong Xie"
           ],
-          "doi": "10.1007/s11270-026-09985-1",
-          "url": "https://www.semanticscholar.org/paper/0c7f4d75e68ef8d09fa9515b83fcef6dbc369493",
+          "doi": "10.20944/preprints202511.0525.v1",
+          "url": "https://www.semanticscholar.org/paper/da69a2f68ad5096784c3fab9277713f313e67a13",
+          "citation_count": 0
+        },
+        {
+          "id": "dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "title": "Methane concentrations and fluxes as evidence of cage aquaculture impacts in two contrasting tropical lakes.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Janvière Tuyisenge",
+            "A. V. van Dam",
+            "K. Irvine"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131581",
+          "url": "https://www.semanticscholar.org/paper/dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "citation_count": 0
+        },
+        {
+          "id": "d9e995ac526811a487e43813e35d139a3d72cd82",
+          "title": "Carbon Source–Sink Characteristics and Carbon Migration Chain in a Pond Culture System of the Chinese Mitten Crab (Eriocheir sinensis)",
+          "year": 2026,
+          "journal": "Fishes",
+          "authors": [
+            "Jia-Yi Li",
+            "Zhi-Hui Xun",
+            "Jian-Cao Gao"
+          ],
+          "doi": "10.3390/fishes11120701",
+          "url": "https://www.semanticscholar.org/paper/d9e995ac526811a487e43813e35d139a3d72cd82",
           "citation_count": 0
         },
         {
@@ -124751,19 +124838,6 @@ window.PAPER_TRACKER_DATA = {
           ],
           "doi": "10.3390/su182110948",
           "url": "https://www.semanticscholar.org/paper/3220d4c33939390806c53ee4a746f72675255a74",
-          "citation_count": 0
-        },
-        {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
-          "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
-          "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
-          ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
           "citation_count": 0
         }
       ],
@@ -124783,7 +124857,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b684e8fbf9bd15765bf7e3f0514051314f3ea7ea",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "47a725f68d6ce39059c25e5ac79b87d5a8c10a95",
@@ -124918,73 +124992,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "d9428cdfe42c779f174bc4cf4e1ced49f6f93887",
-          "title": "Hydrological connectivity regulates CO2 and CH4 emissions from a temperate, natural river-floodplain system",
+          "id": "fff5bb0bf65b647c9ba17966a277602b80932bcc",
+          "title": "Nitrous Oxide and Methane in the Changjiang Estuary During Autumn",
           "year": 2026,
-          "journal": "Scientific Reports",
+          "journal": "Journal of Marine Science and Engineering",
           "authors": [
-            "Jessica Canchig Pilicita",
-            "M. Grygoruk",
-            "R. Michałowski"
+            "Kai-Ge Zhang",
+            "Xin Chen",
+            "Hao-Bo Zhuang"
           ],
-          "doi": "10.1038/s41598-026-74297-7",
-          "url": "https://www.semanticscholar.org/paper/d9428cdfe42c779f174bc4cf4e1ced49f6f93887",
+          "doi": "10.3390/jmse14232360",
+          "url": "https://www.semanticscholar.org/paper/fff5bb0bf65b647c9ba17966a277602b80932bcc",
           "citation_count": 0
         },
         {
-          "id": "497072f920a56c81cdc3b0ce645365a358036e22",
-          "title": "Water quality-carbon coupling in a human-impacted river network: Contrasting CO2 supersaturation and CH4 sink strength along oxidizable loading and seasonal gradients.",
+          "id": "6447dea4fc6c095eb39730d363b73908ed3d7419",
+          "title": "Methane and nitrous oxide concentrations and sea–air fluxes in western Long Island Sound, a eutrophic urban estuary: Hourly to seasonal variability",
+          "year": 2026,
+          "journal": "Elem Sci Anth",
+          "authors": [
+            "C. Manning",
+            "Anagha Payyambally",
+            "J. Mottram"
+          ],
+          "doi": "10.1525/elementa.2026.00025",
+          "url": "https://www.semanticscholar.org/paper/6447dea4fc6c095eb39730d363b73908ed3d7419",
+          "citation_count": 0
+        },
+        {
+          "id": "611fa0fbfcc2a8fda916943a7fe413fa04b6cc65",
+          "title": "Dissolved inorganic carbon dynamics regulated by natural and anthropogenic activities mediate riverine CO2 emissions in China.",
           "year": 2026,
           "journal": "Journal of Environmental Management",
           "authors": [
-            "Jun-Wen Hou",
-            "Jian-Cheng Li",
-            "Yu Yang"
+            "Jia-Yue Li",
+            "Fu-Hong Sun",
+            "Xiu-Yuan Chen"
           ],
-          "doi": "10.1016/j.jenvman.2026.131065",
-          "url": "https://www.semanticscholar.org/paper/497072f920a56c81cdc3b0ce645365a358036e22",
+          "doi": "10.1016/j.jenvman.2026.131270",
+          "url": "https://www.semanticscholar.org/paper/611fa0fbfcc2a8fda916943a7fe413fa04b6cc65",
           "citation_count": 0
         },
         {
-          "id": "de2e6ce50fc97effd99c90b7ac59d2a921a630ce",
-          "title": "Geographic gradients reshape dissolved organic matter activity to regulate microbial metabolic strategies and greenhouse gas production across alpine aquatic systems",
+          "id": "188ee9b026949a764bd41f9f1107ca168028b0f4",
+          "title": "Greenhouse Gas Flux Responses and Regulating Pathways Under Combined Extreme Weather Events in Coastal Wetlands of the Yellow River Delta",
           "year": 2026,
-          "journal": "Limnology and Oceanography",
+          "journal": "Sustainability",
           "authors": [
-            "Yao Yu",
-            "Xiao-Guang Xu",
-            "Wei-Zhen Xie"
+            "Xing-Cheng Hu",
+            "Chen Li",
+            "Qing-Xuan Meng"
           ],
-          "doi": "10.1002/lno.70534",
-          "url": "https://www.semanticscholar.org/paper/de2e6ce50fc97effd99c90b7ac59d2a921a630ce",
+          "doi": "10.3390/su182312193",
+          "url": "https://www.semanticscholar.org/paper/188ee9b026949a764bd41f9f1107ca168028b0f4",
           "citation_count": 0
         },
         {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
+          "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
           "year": 2026,
-          "journal": "Water Research",
+          "journal": "Environmental Research",
           "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
+            "S. K. Nayak",
+            "P. Bhattacharyya",
+            "C. Pradhan"
           ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
-          "citation_count": 0
-        },
-        {
-          "id": "482d0a87420070fa4dcc000935254826aa68839f",
-          "title": "Snow-rich conditions coincide with higher CO 2 saturation, while CH 4 is generally oversaturated and N 2 O near equilibrium in alpine sub-Arctic headwaters",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "A. Popp",
-            "N. Valiente",
-            "Kristoffer Aalstad"
-          ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/482d0a87420070fa4dcc000935254826aa68839f",
+          "doi": "10.1016/j.envres.2026.126224",
+          "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
           "citation_count": 0
         }
       ],
@@ -125000,7 +125074,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/eb17ddad2b3453592a9844d3155bd4a93847af77",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "b5cc45d75cdee05d276d3ee0d9fcaf7a9ecb673b",
@@ -126017,73 +126091,73 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "7374898e7bef361923f4695bf81eede97ab0eeb6",
+          "title": "Coordinated methane flux measurements from northern lakes by the SITES Water program – open data that reveals patterns among lakes and years",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Earth System Science Data",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
-          ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
-          "citation_count": 0
-        },
-        {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
-          "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
-          "authors": [
-            "R. Lauerwald",
             "D. Bastviken",
-            "T. Battin"
+            "B. Denfeld",
+            "Holger Villwock"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
+          "doi": "10.5194/essd-18-9479-2026",
+          "url": "https://www.semanticscholar.org/paper/7374898e7bef361923f4695bf81eede97ab0eeb6",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
+          "id": "f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "title": "Towards a process-based estimation of global lake methane emissions using LAKE2.6",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "EGUsphere",
           "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
+            "Xin-Yu Li",
+            "S. Peng",
+            "V. Stepanenko"
           ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
+          "doi": "10.5194/egusphere-2026-2349",
+          "url": "https://www.semanticscholar.org/paper/f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "citation_count": 0
+        },
+        {
+          "id": "e5a1625e5b23e965bf16ffcac1be86914355ada5",
+          "title": "Large-scale assessment of oxic methane production in lakes using an isotopic mass balance approach",
+          "year": 2025,
+          "journal": "Research Square",
+          "authors": [
+            "Jihyeon Kim",
+            "B. Cremella",
+            "Y. Huot"
+          ],
+          "doi": "10.21203/rs.3.rs-7889423/v1",
+          "url": "https://www.semanticscholar.org/paper/e5a1625e5b23e965bf16ffcac1be86914355ada5",
           "citation_count": 2
         },
         {
-          "id": "7468e75b756e0ec8c37548557dc50e6009f60edd",
-          "title": "The imprint of physical mixing on surface water N2O and CH4 concentrations in the eastern Canadian Arctic Ocean",
+          "id": "27b089ff331b2396932972e68622ab6bf785bbca",
+          "title": "Inter-lake Variability of Methane Emissions under Different Weather Conditions: A Case Study of Two Thermokarst Lakes in Western Siberia",
           "year": 2026,
-          "journal": "Polar Research",
+          "journal": "Russian Meteorology and Hydrology",
           "authors": [
-            "Rebecca L. Rust",
-            "P. Myers",
-            "P. Tortell"
+            "G. Gavrilov",
+            "V. L. Lomov",
+            "А. А. Усачева"
           ],
-          "doi": "10.33265/polar.v45.13047",
-          "url": "https://www.semanticscholar.org/paper/7468e75b756e0ec8c37548557dc50e6009f60edd",
+          "doi": "10.3103/S1068373926110099",
+          "url": "https://www.semanticscholar.org/paper/27b089ff331b2396932972e68622ab6bf785bbca",
           "citation_count": 0
         },
         {
-          "id": "482d0a87420070fa4dcc000935254826aa68839f",
-          "title": "Snow-rich conditions coincide with higher CO 2 saturation, while CH 4 is generally oversaturated and N 2 O near equilibrium in alpine sub-Arctic headwaters",
-          "year": null,
-          "journal": "",
+          "id": "73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "title": "Nine Years of Persistent Seasonality of Methane Emissions From a Small Lake: Evidence for the Roles of Oxygen, Temperature, and Atmospheric Pressure",
+          "year": 2026,
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "A. Popp",
-            "N. Valiente",
-            "Kristoffer Aalstad"
+            "M. Helbig",
+            "Mark O. Gessner",
+            "H. Grossart"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/482d0a87420070fa4dcc000935254826aa68839f",
+          "doi": "10.1029/2026gb009456",
+          "url": "https://www.semanticscholar.org/paper/73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
           "citation_count": 0
         }
       ],
@@ -126103,7 +126177,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5fa10b1da6d64a4c73979609d7a2d8e4e0b68924",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2016",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a7259100968cd1bac8188104cb38893cdf5a11e4",
@@ -127287,73 +127361,68 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "f6e6a1c50f61311b7acb78c54e064664f4744fa0",
+          "title": "Summer Greenhouse Gas and Nutrient Dynamics in Temperate Streams Impounded by Low-Head Dams",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "Minds at UW (University of Wisconsin)",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "Cody S. Quiroz"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/f6e6a1c50f61311b7acb78c54e064664f4744fa0",
           "citation_count": 0
         },
         {
-          "id": "1cf114d0327070b64f901181fb53171a569bd8fe",
-          "title": "The Effects of Stream Slope on Dissolved Gas Concentrations Are Mediated by Scale in an Example Low‐Gradient Stream",
+          "id": "0fb291d94bb56dab218ae5e9d4b7083f742f7a87",
+          "title": "INVESTIGATING THE EFFECTS OF WATERSHED DEVELOPMENT ON WETLAND GREENHOUSE GAS CONCENRATION DURING PLANT DORMANCY",
+          "year": 2025,
+          "journal": "Maryland Shared Open Access Repository (USMAI Consortium)",
+          "authors": [
+            "Isabella Videtti"
+          ],
+          "doi": "10.13016/m2ezjg-laum",
+          "url": "https://www.semanticscholar.org/paper/0fb291d94bb56dab218ae5e9d4b7083f742f7a87",
+          "citation_count": 0
+        },
+        {
+          "id": "6e1dfa157bfc359dc869caeec8547725d9a0ae52",
+          "title": "Nitrous Oxide Accumulation in Braided Rivers Is Controlled by Interactions Between Seasons, Nitrate Availability, and Flow",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Yu-Seung Shin",
-            "Nicholas S. Marzolf",
-            "Quach Tien Anh Nguyen"
+            "M. Arar",
+            "T. Clough",
+            "B. Eyre"
           ],
-          "doi": "10.1029/2026JG009786",
-          "url": "https://www.semanticscholar.org/paper/1cf114d0327070b64f901181fb53171a569bd8fe",
+          "doi": "10.1029/2026JG010538",
+          "url": "https://www.semanticscholar.org/paper/6e1dfa157bfc359dc869caeec8547725d9a0ae52",
           "citation_count": 0
         },
         {
-          "id": "a4f568a7fecb6f2b609abae4232af29449c5fbeb",
-          "title": "Limited Diel Variability of Greenhouse Gases, Carbon and ~60 Major and Trace Solutes in Humic Northern Peatland Headwaters",
+          "id": "99bb121993983ca60f906a197ee54f1d9e668199",
+          "title": "Hydrological and biogeochemical drivers of CO2, CH4 and N2O in a tropical eutrophic estuary (Cochin, India)",
           "year": 2026,
-          "journal": "Aquatic geochemistry",
+          "journal": "Discover Oceans",
           "authors": [
-            "A. Chupakov",
-            "N. S. Trudova",
-            "S. D. Prasolov"
+            "S. Valliyodan",
+            "G. M. Gupta"
           ],
-          "doi": "10.1007/s10498-026-09443-8",
-          "url": "https://www.semanticscholar.org/paper/a4f568a7fecb6f2b609abae4232af29449c5fbeb",
+          "doi": "10.1007/s44289-026-00198-2",
+          "url": "https://www.semanticscholar.org/paper/99bb121993983ca60f906a197ee54f1d9e668199",
           "citation_count": 0
         },
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
-          "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "id": "ebce5935379fd0ed5bbc8736471f9e40c1cfa842",
+          "title": "Divergent drivers of the spatial variabilities in CO2, CH4, N2O, and N2 concentrations along the Rhine river and the Mittelland canal in Germany",
+          "year": 2024,
+          "journal": "Research Square",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
+            "R. Mwanake",
+            "H. Imhof",
+            "R. Kiese"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "citation_count": 0
-        },
-        {
-          "id": "9df01d8a528d2ec8425d0dfab6cccfc084c33f13",
-          "title": "Air–Water Greenhouse Gases Exchange in Surface Waters of Deception Island (South Shetland Archipelago, Antarctica): Assessment of Drivers of Spatial Variability",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
-          "authors": [
-            "S. Amaya-Vías",
-            "A. Brusselman",
-            "B. Delille"
-          ],
-          "doi": "10.1029/2026JG009811",
-          "url": "https://www.semanticscholar.org/paper/9df01d8a528d2ec8425d0dfab6cccfc084c33f13",
+          "doi": "10.21203/rs.3.rs-3722436/v1",
+          "url": "https://www.semanticscholar.org/paper/ebce5935379fd0ed5bbc8736471f9e40c1cfa842",
           "citation_count": 0
         }
       ],
@@ -127371,7 +127440,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6b4c2c5eaf8e073539277eff9c0b88ff590dc41b",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-22T02:11:26.654884+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a46e0170432f7a5629780d2d08648d947fa740fa",
@@ -127576,7 +127645,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/91a7d95854e90de2e56674d35c6ad4fa2f565ba6",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8347f0cefd7269fe738409403b575a17e50894c2",
@@ -127722,7 +127791,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a23b6771fcbe9eddfeecefe8756b420a94e3f15a",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "4855e02773ca1873a2ccffc9d3ae44b39a71fb8a",
@@ -128024,74 +128093,74 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "8b03513350bac1d0b81e65bfbb1ef51616a6c239",
-          "title": "Linking sea–air and benthic methane ﬂuxes across seasons in a tropical seagrass meadow of Taiwan",
-          "year": null,
-          "journal": "",
+          "id": "a444e1a78081e5e834e0c5170eb82a66b843c8f6",
+          "title": "Thaw-induced degradation as a driver of methane emissions from low-Arctic polygonal peatlands in the Western Siberian Lowland",
+          "year": 2026,
+          "journal": "Research Square",
           "authors": [
-            "Hsiao-Chun Tseng",
-            "Agnes Sonya",
-            "Mei Sarah Lumban Gaol"
+            "A. V. Larina",
+            "N. B. Ustinov",
+            "G. Gavrilov"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/8b03513350bac1d0b81e65bfbb1ef51616a6c239",
+          "doi": "10.21203/rs.3.rs-10257239/v1",
+          "url": "https://www.semanticscholar.org/paper/a444e1a78081e5e834e0c5170eb82a66b843c8f6",
           "citation_count": 0
         },
         {
-          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
-          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
+          "id": "ff70ebf0d9b1dbb69022837b2e757e6b984b0148",
+          "title": "Isotope evidence for changing methane sources at high northern latitudes",
+          "year": 2026,
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "authors": [
+            "Xietiancheng Yu",
+            "B. Dasgupta",
+            "S. Michel"
+          ],
+          "doi": "10.1073/pnas.2532176123",
+          "url": "https://www.semanticscholar.org/paper/ff70ebf0d9b1dbb69022837b2e757e6b984b0148",
+          "citation_count": 1
+        },
+        {
+          "id": "27b089ff331b2396932972e68622ab6bf785bbca",
+          "title": "Inter-lake Variability of Methane Emissions under Different Weather Conditions: A Case Study of Two Thermokarst Lakes in Western Siberia",
+          "year": 2026,
+          "journal": "Russian Meteorology and Hydrology",
+          "authors": [
+            "G. Gavrilov",
+            "V. L. Lomov",
+            "А. А. Усачева"
+          ],
+          "doi": "10.3103/S1068373926110099",
+          "url": "https://www.semanticscholar.org/paper/27b089ff331b2396932972e68622ab6bf785bbca",
+          "citation_count": 0
+        },
+        {
+          "id": "5dca9dfc19261d12890115689ad8d165c912ae6e",
+          "title": "Simulated Detection of Methane Emissions From Ancient Arctic Permafrost With Atmospheric Tracer Measurements",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Kathryn A. Bennett",
-            "C. Voigt",
-            "Léa Cornette"
+            "Xin-Ran Yang",
+            "H. Graven",
+            "Rebecca H. Ward"
           ],
-          "doi": "10.1029/2026jg009893",
-          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "doi": "10.1029/2026jg010141",
+          "url": "https://www.semanticscholar.org/paper/5dca9dfc19261d12890115689ad8d165c912ae6e",
           "citation_count": 0
         },
         {
-          "id": "e14a29c3596cf5f0c951db1122fc79dad67c716d",
-          "title": "Atmospheric observations reveal Alaskan wetland CH 4 fluxes are up to threefold higher than process-based model estimates",
-          "year": null,
-          "journal": "",
+          "id": "e5a1625e5b23e965bf16ffcac1be86914355ada5",
+          "title": "Large-scale assessment of oxic methane production in lakes using an isotopic mass balance approach",
+          "year": 2025,
+          "journal": "Research Square",
           "authors": [
-            "Han-Yu Liu",
-            "C. Miller",
-            "C. Sweeney"
+            "Jihyeon Kim",
+            "B. Cremella",
+            "Y. Huot"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/e14a29c3596cf5f0c951db1122fc79dad67c716d",
-          "citation_count": 0
-        },
-        {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
-          "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
-          "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
-          ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "citation_count": 0
-        },
-        {
-          "id": "ac23133bbf69d3fa15234924051957fd501f2ffa",
-          "title": "Rapid Increase in Geogenic CO2 Emissions from Antarctic Permafrost",
-          "year": 2026,
-          "journal": "Global Biogeochemical Cycles",
-          "authors": [
-            "L. Ruggiero",
-            "A. Sciarra",
-            "F. Florindo"
-          ],
-          "doi": "10.1029/2026GB009134",
-          "url": "https://www.semanticscholar.org/paper/ac23133bbf69d3fa15234924051957fd501f2ffa",
-          "citation_count": 0
+          "doi": "10.21203/rs.3.rs-7889423/v1",
+          "url": "https://www.semanticscholar.org/paper/e5a1625e5b23e965bf16ffcac1be86914355ada5",
+          "citation_count": 2
         }
       ],
       "fields_of_study": [
@@ -128107,7 +128176,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/24da957e5ce8cbaa93e0cecfbd424edad10b1057",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "34bc8d6c88df8be2c7e2804278a06e03a10ea04f",
@@ -131316,6 +131385,34 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
+          "id": "24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
+          "year": 2026,
+          "journal": "ACS ES&amp;T Water",
+          "authors": [
+            "Li Li",
+            "Ke Pan",
+            "Yu-Hong Li"
+          ],
+          "doi": "10.1021/acsestwater.6c01190",
+          "url": "https://www.semanticscholar.org/paper/24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "citation_count": 0
+        },
+        {
+          "id": "95717cac50237aed6e142cb8a647465b4510a7e2",
+          "title": "Responses of N2O emissions and microbial metabolism to S/N and organic carbon during transition from sulfide-driven autotrophic to mixotrophic denitrification.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Jing-Yu Wen",
+            "Wei Zeng",
+            "Qing-Teng Gong"
+          ],
+          "doi": "10.1016/j.watres.2026.127529",
+          "url": "https://www.semanticscholar.org/paper/95717cac50237aed6e142cb8a647465b4510a7e2",
+          "citation_count": 0
+        },
+        {
           "id": "9384ab85923344b4962eb48e17ca2d0652742752",
           "title": "Illumination selectively strenghens performances of nitrification inhibitor in reducing mixed pesticide residues and nitrous oxide emissions: a tradeoff effect.",
           "year": 2026,
@@ -131330,59 +131427,31 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "99cde96fba3feb70ed2ad80656a344c806608e6b",
-          "title": "Stage-specific nitrous oxide emission responses to different oxygen-supply regimes in anaerobic/oxic/anoxic process treating municipal wastewater.",
+          "id": "fc1cf35108403e357d641cd85bcddddcc602c596",
+          "title": "Nitrous Oxide (N2O) Competes with Nitrate for Electron Flow in Bradyrhizobium ottawaense.",
           "year": 2026,
-          "journal": "Bioresource Technology",
+          "journal": "Microbes and Environments",
           "authors": [
-            "Yu-Ying Duan",
-            "Qiong Zhang",
-            "Ze-Ming An"
+            "D. Luong",
+            "Manabu Itakura",
+            "Satoshi Ohkubo"
           ],
-          "doi": "10.1016/j.biortech.2026.135970",
-          "url": "https://www.semanticscholar.org/paper/99cde96fba3feb70ed2ad80656a344c806608e6b",
+          "doi": "10.1264/jsme2.ME26056",
+          "url": "https://www.semanticscholar.org/paper/fc1cf35108403e357d641cd85bcddddcc602c596",
           "citation_count": 0
         },
         {
-          "id": "2e9475ec1903096addcdc9bac36ee43734700172",
-          "title": "Nitrogen availability shifts the microbial drivers of post-drought N2O emissions in contrasting agricultural soils.",
+          "id": "fdc3d12b41765538c98b191630e607a4e7bdc327",
+          "title": "Perfluorooctanoic acid amplifies N2O emissions from wastewater treatment by promoting ammonia-oxidizing bacterial denitrification.",
           "year": 2026,
           "journal": "Journal of Environmental Management",
           "authors": [
-            "Shuo-Shuo Wu",
-            "Zhen Liang",
-            "Zhao-Ying Chen"
+            "Shuo Chen",
+            "Xian He",
+            "Hao-Jie Wang"
           ],
-          "doi": "10.1016/j.jenvman.2026.131022",
-          "url": "https://www.semanticscholar.org/paper/2e9475ec1903096addcdc9bac36ee43734700172",
-          "citation_count": 0
-        },
-        {
-          "id": "ffe3ee05fca34275973d59575d0fffbf86b9ac7b",
-          "title": "Zn-modified biochar coupled with biological nitrification inhibitors mitigates nitrous oxide emissions from alkaline soil through modulation of ammonia-oxidizing microorganisms.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
-          "authors": [
-            "Ume Laila",
-            "Yu Zeng",
-            "Che Tan"
-          ],
-          "doi": "10.1016/j.jenvman.2026.131238",
-          "url": "https://www.semanticscholar.org/paper/ffe3ee05fca34275973d59575d0fffbf86b9ac7b",
-          "citation_count": 0
-        },
-        {
-          "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
-          "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "S. K. Nayak",
-            "P. Bhattacharyya",
-            "C. Pradhan"
-          ],
-          "doi": "10.1016/j.envres.2026.126224",
-          "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "doi": "10.1016/j.jenvman.2026.131674",
+          "url": "https://www.semanticscholar.org/paper/fdc3d12b41765538c98b191630e607a4e7bdc327",
           "citation_count": 0
         }
       ],
@@ -131407,7 +131476,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a313cccd65f41d7a1d34bd8e1acfbbbc6b29df0b",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2025",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "26d001dba99eb78ca92cff26deac17d89069f003",
@@ -131799,73 +131868,71 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "6e1dfa157bfc359dc869caeec8547725d9a0ae52",
-          "title": "Nitrous Oxide Accumulation in Braided Rivers Is Controlled by Interactions Between Seasons, Nitrate Availability, and Flow",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
-          "authors": [
-            "M. Arar",
-            "T. Clough",
-            "B. Eyre"
-          ],
-          "doi": "10.1029/2026jg010538",
-          "url": "https://www.semanticscholar.org/paper/6e1dfa157bfc359dc869caeec8547725d9a0ae52",
-          "citation_count": 0
-        },
-        {
-          "id": "2be3aa96602bfd34b2c34dffa595632eb27dc57f",
-          "title": "Multi‐Tracer Assessment of Urban Water Sources and Wastewater Inputs in a Regulated South American River",
-          "year": 2026,
-          "journal": "Hydrological Processes",
-          "authors": [
-            "Regina Franceschina",
-            "Sebastián López",
-            "M. Poca"
-          ],
-          "doi": "10.1002/hyp.70796",
-          "url": "https://www.semanticscholar.org/paper/2be3aa96602bfd34b2c34dffa595632eb27dc57f",
-          "citation_count": 0
-        },
-        {
-          "id": "cabd6405e5cf720305a903f19d1c58571c18fd42",
-          "title": "Greenhouse Gas Emissions from Drainage Ditches (GHGDD): Key Drivers and a Conceptual Framework from a Temperate-Dominated Synthesis",
-          "year": 2026,
-          "journal": "Sustainability",
-          "authors": [
-            "Xi-Shang Song",
-            "Shi-Hong Yang",
-            "Qin-Bo Yang"
-          ],
-          "doi": "10.3390/su182211589",
-          "url": "https://www.semanticscholar.org/paper/cabd6405e5cf720305a903f19d1c58571c18fd42",
-          "citation_count": 0
-        },
-        {
-          "id": "70eafe4134c1021e3b866584f61ecce9814a2b86",
-          "title": "CO₂, CH₄, and N₂O Emissions from Urban Lawns in Southern 1 China: Characteristics and Driving Mechanisms",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "Zi-Yan Wu",
-            "Shao-Hui Li",
-            "Zi-Han Fan"
-          ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/70eafe4134c1021e3b866584f61ecce9814a2b86",
-          "citation_count": 0
-        },
-        {
-          "id": "56872c4b46c4748fddc210b96a011311eaa97241",
-          "title": "Apparent threshold and potential mechanisms of typhoon-induced N2O production in coastal waters revealed by laboratory incubations and field observations.",
+          "id": "8c85fc714fef4767e2de5bb246a3e3cd57a7ef7a",
+          "title": "Wetland mitigated excessive N2O concentrations for urban river-wetland continuum.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Shang-Jun Cai",
-            "Jie Xu",
-            "Si-Hai Liu"
+            "Hai-Guang Qin",
+            "Si-Bo Zhang",
+            "Fei-Yang Xia"
           ],
-          "doi": "10.1016/j.watres.2026.127224",
-          "url": "https://www.semanticscholar.org/paper/56872c4b46c4748fddc210b96a011311eaa97241",
+          "doi": "10.1016/j.watres.2026.127408",
+          "url": "https://www.semanticscholar.org/paper/8c85fc714fef4767e2de5bb246a3e3cd57a7ef7a",
+          "citation_count": 0
+        },
+        {
+          "id": "24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
+          "year": 2026,
+          "journal": "ACS ES&amp;T Water",
+          "authors": [
+            "Li Li",
+            "Ke Pan",
+            "Yu-Hong Li"
+          ],
+          "doi": "10.1021/acsestwater.6c01190",
+          "url": "https://www.semanticscholar.org/paper/24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "citation_count": 0
+        },
+        {
+          "id": "18f2ad47f84db5e1d363d905ce752213d6ff6e88",
+          "title": "Cascading effects of landscape pattern changes on river water quality and N2O emissions: New insights for integrated land-water-air management in watersheds.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Qi-Yu Xu",
+            "Shu-Fang Guo",
+            "Yi Huang"
+          ],
+          "doi": "10.1016/j.watres.2026.127418",
+          "url": "https://www.semanticscholar.org/paper/18f2ad47f84db5e1d363d905ce752213d6ff6e88",
+          "citation_count": 0
+        },
+        {
+          "id": "83190896c6b69937847d01fcc87353b247f32567",
+          "title": "Urbanization alters diel and seasonal dynamics of greenhouse gas emissions from mountainous streams: the regulatory role of wastewater discharge.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Ting-Ting Liu",
+            "Xi Bai",
+            "Yue-Wei Zhang"
+          ],
+          "doi": "10.1016/j.envres.2026.126411",
+          "url": "https://www.semanticscholar.org/paper/83190896c6b69937847d01fcc87353b247f32567",
+          "citation_count": 0
+        },
+        {
+          "id": "bcc9b2e9d23c6f4f110b4aefa021ef63af2d4c4e",
+          "title": "Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication",
+          "year": 2026,
+          "journal": "International Journal of Natural Resources and Environmental Studies",
+          "authors": [
+            "Yue-Feng Ma"
+          ],
+          "doi": "10.62051/ijnres.v8n11.04",
+          "url": "https://www.semanticscholar.org/paper/bcc9b2e9d23c6f4f110b4aefa021ef63af2d4c4e",
           "citation_count": 0
         }
       ],
@@ -131889,7 +131956,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d5a195ea4cb2e372fe44f3779dde36dee85970e8",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2025",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "1344be80abaf307f3cb66f08e00ffa9bbec66fc1",
@@ -132489,17 +132556,29 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "a38cb17d48f631b4e054e65a534bc7a9965252e7",
-          "title": "Riverine CH4 emission hotspots are more closely associated with local sediment and DOM properties than with broad land-use categories.",
+          "id": "73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "title": "Nine Years of Persistent Seasonality of Methane Emissions From a Small Lake: Evidence for the Roles of Oxygen, Temperature, and Atmospheric Pressure",
           "year": 2026,
-          "journal": "Environmental Research",
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "Guo-Feng Yang",
-            "Jing-Cheng Li",
-            "Shou-Fu Li"
+            "M. Helbig",
+            "Mark O. Gessner",
+            "H. Grossart"
           ],
-          "doi": "10.1016/j.envres.2026.125872",
-          "url": "https://www.semanticscholar.org/paper/a38cb17d48f631b4e054e65a534bc7a9965252e7",
+          "doi": "10.1029/2026gb009456",
+          "url": "https://www.semanticscholar.org/paper/73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "citation_count": 0
+        },
+        {
+          "id": "5ac840e6c050119ed2d78773080319e63803f427",
+          "title": "A Review of the Fate of Atmospheric Methane: Interactions with Oxidants and Climate Impacts",
+          "year": 2026,
+          "journal": "Methane",
+          "authors": [
+            "Shan-Si Wang"
+          ],
+          "doi": "10.3390/methane5040036",
+          "url": "https://www.semanticscholar.org/paper/5ac840e6c050119ed2d78773080319e63803f427",
           "citation_count": 0
         },
         {
@@ -132517,43 +132596,29 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
+          "id": "3fba158b4bf4e24f3e6c46f0b90cd1e9310a477e",
+          "title": "MethaneSat: Detecting Methane Emissions From the Barnett Shale Region",
+          "year": 2017,
+          "journal": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+          "authors": [
+            "A. Propp"
+          ],
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/3fba158b4bf4e24f3e6c46f0b90cd1e9310a477e",
+          "citation_count": 0
+        },
+        {
+          "id": "3ab0cc37549d2ab7013455467103f936956eaf17",
+          "title": "Nonlinear variation in methane saturation along an urbanized river-estuary continuum: Salinity-dependent associations with environmental and microbial factors.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
+            "Bin Liu",
+            "Si-Bo Zhang",
+            "Chun-Ming Li"
           ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
-          "citation_count": 0
-        },
-        {
-          "id": "4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "title": "Large Methane Emissions during Ice-Melt Periods in a Temperate Pond.",
-          "year": 2026,
-          "journal": "Environmental Science and Technology",
-          "authors": [
-            "Xue-Qi Niu",
-            "Zhi-Feng Yan",
-            "L. Hao"
-          ],
-          "doi": "10.1021/acs.est.6c06834",
-          "url": "https://www.semanticscholar.org/paper/4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "citation_count": 0
-        },
-        {
-          "id": "43d3e1e5ee2c85c25ab8b5d0e62b4d81e3592903",
-          "title": "Spatial and Temporal Dynamics of Methane and Nitrous Oxide Emissions from Livestock Management in Poland",
-          "year": 2026,
-          "journal": "Energies",
-          "authors": [
-            "A. Wysocka-Czubaszek"
-          ],
-          "doi": "10.3390/en19204753",
-          "url": "https://www.semanticscholar.org/paper/43d3e1e5ee2c85c25ab8b5d0e62b4d81e3592903",
+          "doi": "10.1016/j.watres.2026.127566",
+          "url": "https://www.semanticscholar.org/paper/3ab0cc37549d2ab7013455467103f936956eaf17",
           "citation_count": 0
         }
       ],
@@ -132578,7 +132643,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5c841571d91d7aa8985389e00d8dd5802bc05479",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2025",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a94cb3e8cd9ec89168cb2fc3bab4b7b9387e8521",
@@ -132620,7 +132685,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a94cb3e8cd9ec89168cb2fc3bab4b7b9387e8521",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "da1e10edad30b7d0f6d508c9e3149e2a64bf8691",
@@ -132665,7 +132730,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/da1e10edad30b7d0f6d508c9e3149e2a64bf8691",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "69f7fbcd912d940df3859c24bef2999206841c55",
@@ -133451,7 +133516,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/730256b978e176b0449bb27b4ea505b5f536d897",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a658e9f211c12d679fc387933b1f93f9848036e4",
@@ -133896,31 +133961,31 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "40586b60b0062aa6c1eefa863a2fda2e8792fbb1",
-          "title": "Layer-specific microbial community structures in the meromictic lake, Lake Suigetsu, unveiled by 16S rRNA gene amplicon and metagenomic analyses",
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
           "year": 2026,
-          "journal": "Limnology",
+          "journal": "Environmental Microbiology",
           "authors": [
-            "Jota Suzuki",
-            "Yoshinari Imaura",
-            "Takafumi Kataoka"
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
           ],
-          "doi": "10.1007/s10201-026-00861-9",
-          "url": "https://www.semanticscholar.org/paper/40586b60b0062aa6c1eefa863a2fda2e8792fbb1",
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
           "citation_count": 0
         },
         {
-          "id": "1b0b1930ae9bde6801c28a45a8c7dac8fe191a34",
-          "title": "Potentially toxic cyanobacterial mats in tropical Mexican rivers: phylogeny of foundation cyanobacteria and associated microbiome composition",
-          "year": 2026,
-          "journal": "Aquatic Sciences",
+          "id": "4087f73d10febc801e2c85a9faed0251292f9ab4",
+          "title": "Contrasting the diversity patterns and processes of microbial community assembly in water and sediment in Lake Wuchang, China",
+          "year": 2022,
+          "journal": "Research Square",
           "authors": [
-            "Aída Isabel Sánchez-Salas",
-            "Angela Piedad Caro Borrero",
-            "J. Carmona-Jiménez"
+            "De-Guo Yang",
+            "Xue-Mei Li",
+            "Zi-Hao Meng"
           ],
-          "doi": "10.1007/s00027-026-01380-6",
-          "url": "https://www.semanticscholar.org/paper/1b0b1930ae9bde6801c28a45a8c7dac8fe191a34",
+          "doi": "10.21203/rs.3.rs-1579681/v1",
+          "url": "https://www.semanticscholar.org/paper/4087f73d10febc801e2c85a9faed0251292f9ab4",
           "citation_count": 0
         },
         {
@@ -133938,6 +134003,20 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
+          "id": "d0eaabe892be080038ed9741899aa9bc7072de9b",
+          "title": "Microbial Community\nDiversity, Sulfur- and Nitrogen-Cycling\nPotential, and Implications for Reservoir Souring in a High-Temperature\nOffshore Oilfield",
+          "year": 2026,
+          "journal": "ACS Omega",
+          "authors": [
+            "Yi-Xin Gong",
+            "Qing Feng",
+            "Yan Zhang"
+          ],
+          "doi": "10.1021/acsomega.6c10667",
+          "url": "https://www.semanticscholar.org/paper/d0eaabe892be080038ed9741899aa9bc7072de9b",
+          "citation_count": 0
+        },
+        {
           "id": "3b5c968f1eb9daa38752d420b3061ffd01af20b1",
           "title": "Prokaryotic Community Structures in the Bering and Chukchi Seas",
           "year": 2026,
@@ -133949,20 +134028,6 @@ window.PAPER_TRACKER_DATA = {
           "doi": "10.64898/2026.11.02.763580",
           "url": "https://www.semanticscholar.org/paper/3b5c968f1eb9daa38752d420b3061ffd01af20b1",
           "citation_count": 1
-        },
-        {
-          "id": "54f3aadc5fe49b8a975e53dfaf3a2f08413e45a2",
-          "title": "Anthropogenic Gradients Drive Divergent Bacterial Communities and C/N/P/S Cycling Functional Gene Profiles in Urbanized Coastal Sediments",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Shuang-Fei Li",
-            "Hong-Mei He",
-            "Wen-Xuan Zhang"
-          ],
-          "doi": "10.3390/microorganisms14102350",
-          "url": "https://www.semanticscholar.org/paper/54f3aadc5fe49b8a975e53dfaf3a2f08413e45a2",
-          "citation_count": 0
         }
       ],
       "fields_of_study": [
@@ -133981,7 +134046,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f0b21c266a10383bc051d21d0a502336fb8577cd",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "063d3b2d24f03a395c48bf270a983a32c2000c6d",
@@ -136437,6 +136502,20 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
+          "id": "6bd6d7afe95c6c0124cfeda8769249ea62451ca1",
+          "title": "Microbial Communities and Carbon-Cycling Functions During Aquatic Plant Decomposition and Their Associations with CO2 and CH4 Emissions",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Xiao-Song Yang",
+            "Yi-Ming Zhao",
+            "Kun Wang"
+          ],
+          "doi": "10.3390/microorganisms14122874",
+          "url": "https://www.semanticscholar.org/paper/6bd6d7afe95c6c0124cfeda8769249ea62451ca1",
+          "citation_count": 0
+        },
+        {
           "id": "0d5e2833b13d2b4cd9ca424d3a0df70a70d7ebbc",
           "title": "ROS-associated aerobic methane formation by Shewanella oneidensis coupled with algal organic matters as methyl donors: An overlooked methane emission pathway in eutrophic waters.",
           "year": 2026,
@@ -136451,60 +136530,46 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
-          "year": 2026,
-          "journal": "Water Research",
+          "id": "379426d2db4f03f7360184edeab5f9b0f5f4aedd",
+          "title": "Growth and species coexistence modes of Anaerobic Methane-Oxidizing Archaea in a high-pressure incubation bioreactor",
+          "year": 2023,
+          "journal": "",
           "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
+            "Song Zhong",
+            "Jing-Chun Feng",
+            "Yong-Ji Huang"
           ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
+          "doi": "10.46855/energy-proceedings-10737",
+          "url": "https://www.semanticscholar.org/paper/379426d2db4f03f7360184edeab5f9b0f5f4aedd",
           "citation_count": 0
         },
         {
-          "id": "4c12fffb2e6bfd53013ad484ebe6fd835b858ca4",
-          "title": "Halogenated dissolved organic matter regulates bacterial community composition and organic carbon transformation in aquatic ecosystems.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Zhen-Li Guo",
-            "Hua-Long Hong",
-            "Guang-Long Zhang"
-          ],
-          "doi": "10.1016/j.watres.2026.127077",
-          "url": "https://www.semanticscholar.org/paper/4c12fffb2e6bfd53013ad484ebe6fd835b858ca4",
-          "citation_count": 0
-        },
-        {
-          "id": "baecc13c3559e4bad822eafebdff44df40d1b10e",
-          "title": "Unraveling the Microbial Mechanisms and Electron Transfer Networks of Cr(VI) Driven Anaerobic Methane Oxidation.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Rui Gan",
-            "Ze-Bi Liu",
-            "Hong-Bing Luo"
-          ],
-          "doi": "10.1016/j.envres.2026.125933",
-          "url": "https://www.semanticscholar.org/paper/baecc13c3559e4bad822eafebdff44df40d1b10e",
-          "citation_count": 0
-        },
-        {
-          "id": "8344c7d8ce43942f9bf7c097c54c6962f88fb95a",
-          "title": "Seasonally shifting methane-control regimes across urban rivers and urban wetland rivers in the GBA, China, revealed by environmental, isotopic, and microbial evidence.",
+          "id": "ee9826aed277862cb7b02a8a846fbff870b80fff",
+          "title": "Variations in methane oxidation potential and methanotrophic community across different vegetation types and plant growth stages in lake sediments.",
           "year": 2026,
           "journal": "Journal of Environmental Management",
           "authors": [
-            "Hai-Guang Qin",
-            "Si-Bo Zhang",
-            "Fei-Yang Xia"
+            "Wang-Ting Yang",
+            "Si-Le Wen",
+            "Yu-Han Jin"
           ],
-          "doi": "10.1016/j.jenvman.2026.131239",
-          "url": "https://www.semanticscholar.org/paper/8344c7d8ce43942f9bf7c097c54c6962f88fb95a",
+          "doi": "10.1016/j.jenvman.2026.131458",
+          "url": "https://www.semanticscholar.org/paper/ee9826aed277862cb7b02a8a846fbff870b80fff",
           "citation_count": 0
+        },
+        {
+          "id": "5e0d8897fb4a8a4bb724a0248cb461fd1695d570",
+          "title": "Microplastics Affect Anaerobic Oxidation of Methane and Sedimentary Prokaryotic Communities in Cold Seep Areas",
+          "year": 2023,
+          "journal": "",
+          "authors": [
+            "Yong-Ji Huang",
+            "Jing-Chun Feng",
+            "Si Zhang"
+          ],
+          "doi": "10.46855/energy-proceedings-10715",
+          "url": "https://www.semanticscholar.org/paper/5e0d8897fb4a8a4bb724a0248cb461fd1695d570",
+          "citation_count": 1
         }
       ],
       "fields_of_study": [
@@ -136527,7 +136592,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6ae056b9ba6e448cb34498c1d1ec275354a76364",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2023",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "ee6337ac4bf9ac63114fdda65a91db7f56953b6c",
@@ -137193,73 +137258,73 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
+          "id": "f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "title": "Towards a process-based estimation of global lake methane emissions using LAKE2.6",
+          "year": 2026,
+          "journal": "EGUsphere",
+          "authors": [
+            "Xin-Yu Li",
+            "S. Peng",
+            "V. Stepanenko"
+          ],
+          "doi": "10.5194/egusphere-2026-2349",
+          "url": "https://www.semanticscholar.org/paper/f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "citation_count": 0
+        },
+        {
+          "id": "1f838f5354b11552b14781c414624aaa196dac27",
+          "title": "Quantifying Greenhouse Gas Emission Connectivity in River‐Reservoir Systems Formed by Anthropogenic Damming: A Novel Index Framework and Mechanistic Drivers",
+          "year": 2026,
+          "journal": "Water Resources Research",
+          "authors": [
+            "Yuan-Yuan Wang",
+            "Jian-Ming Zhang",
+            "Y. Wang"
+          ],
+          "doi": "10.1029/2026wr044518",
+          "url": "https://www.semanticscholar.org/paper/1f838f5354b11552b14781c414624aaa196dac27",
+          "citation_count": 0
+        },
+        {
+          "id": "f96d23fadd629e215dcd1a2c8b43866a14dd829e",
+          "title": "A One-dimensional Ecosystem Model Accurately Predicts Multiple Pathways of Methane Emissions with Constrained Uncertainty",
+          "year": 2025,
+          "journal": "",
+          "authors": [
+            "K. Kurucz",
+            "C. Carey",
+            "P. Huang"
+          ],
+          "doi": "10.22541/essoar.176401846.61827018/v1",
+          "url": "https://www.semanticscholar.org/paper/f96d23fadd629e215dcd1a2c8b43866a14dd829e",
+          "citation_count": 0
+        },
+        {
+          "id": "4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "title": "Divergent spatial controls on CO2 and CH4 emissions from lakes and reservoirs in China: insights from a national-scale meta-analysis.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Jia-Xing Li",
+            "Qing-Liang Liu",
+            "Yong-Nan Zhu"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131428",
+          "url": "https://www.semanticscholar.org/paper/4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "citation_count": 0
+        },
+        {
+          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
+            "Kathryn A. Bennett",
+            "C. Voigt",
+            "Léa Cornette"
           ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "citation_count": 0
-        },
-        {
-          "id": "c3335d91ac550909223e0abe9ee146807ce1a362",
-          "title": "Spatiotemporal heterogeneity and driving mechanisms of diffusive methane (CH4) emission at the sediment-water interface of freshwater aquaculture ponds",
-          "year": 2026,
-          "journal": "Journal of Soils and Sediments",
-          "authors": [
-            "Chao Han",
-            "Yang Bai",
-            "Rong-Fei Zhang"
-          ],
-          "doi": "10.1007/s11368-026-04597-y",
-          "url": "https://www.semanticscholar.org/paper/c3335d91ac550909223e0abe9ee146807ce1a362",
-          "citation_count": 0
-        },
-        {
-          "id": "a9655ba192929087dffafa6968535610384ae00f",
-          "title": "Thermokarst Lake Methane Ebullition and Diffusion in Arctic Alaska: Flux Partitioning, Seasonal Dynamics, and Climate Feedback Sensitivity From 3-Year Eddy Covariance and Chamber Measurements",
-          "year": 2016,
-          "journal": "Princeton Journal of Pre-Collegiate Research",
-          "authors": [
-            "Britta M. Sorensen",
-            "James T. Nakamura",
-            "Fatou N. Diallo"
-          ],
-          "doi": "10.67698/pjpcr.2026.0050",
-          "url": "https://www.semanticscholar.org/paper/a9655ba192929087dffafa6968535610384ae00f",
-          "citation_count": 0
-        },
-        {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
-          "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
-          ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
-          "citation_count": 0
-        },
-        {
-          "id": "b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
-          "title": "CO2 and CH4 fluxes from monomictic volcanic lakes in a remote oceanic island: Flores island case study (Azores)",
-          "year": 2026,
-          "journal": "Environmental Earth Sciences",
-          "authors": [
-            "L. Ferreira",
-            "César Andrade",
-            "J. V. Cruz"
-          ],
-          "doi": "10.1007/s12665-026-13139-1",
-          "url": "https://www.semanticscholar.org/paper/b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
+          "doi": "10.1029/2026JG009893",
+          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
           "citation_count": 0
         }
       ],
@@ -137280,7 +137345,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0035cb9920cc7fc512438e1e43028116ec42b1d9",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2023",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "e7f17ded64fa653c60de274429d98e52b144aafb",
@@ -137530,46 +137595,18 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "6cce9591d0725c6f53de61277647d2f8f821cd1d",
-          "title": "SPATIOTEMPORAL DISTRIBUTION CHARACTERISTICS OF CARBON MORPHOLOGY AND CARBON FLUX ESTIMATION IN THE YANGTZE RIVER",
-          "year": 2026,
-          "journal": "Applied Ecology and Environmental Research",
+          "id": "5c6706463d078067ece1b9e86a3d329a69e266fc",
+          "title": "Distribution and spatial-temporal variation of organic matter along the Yangtze River-ocean continuum",
+          "year": 2022,
+          "journal": "Elementa: Science of the Anthropocene",
           "authors": [
-            "W. Sun",
-            "W. Wu",
-            "B. Qian"
+            "Shan-Shan Zhang",
+            "P. Yager",
+            "Cui Liang"
           ],
-          "doi": "10.15666/aeer/2404_66236638",
-          "url": "https://www.semanticscholar.org/paper/6cce9591d0725c6f53de61277647d2f8f821cd1d",
-          "citation_count": 0
-        },
-        {
-          "id": "5d071b7c5fccfd31f637da1b445c0aa6bb006c32",
-          "title": "Analysis of Carbon Cycle Interference Mechanisms in Karst Rivers under the Combined Influence of Acid Mine Drainage and Multi-source Anthropogenic Pollution.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Rong-Rong Li",
-            "Xue-Xian Li",
-            "Hai-Yang Hao"
-          ],
-          "doi": "10.1016/j.envres.2026.125865",
-          "url": "https://www.semanticscholar.org/paper/5d071b7c5fccfd31f637da1b445c0aa6bb006c32",
-          "citation_count": 0
-        },
-        {
-          "id": "02a95befba7d4863d12e899110d88dcc03b38110",
-          "title": "Influencing pathways of meteorological factors on particulate organic carbon concentrations in Lake Hongze and its inflowing rivers",
-          "year": 2026,
-          "journal": "Aquatic Sciences",
-          "authors": [
-            "Qi Leng",
-            "Zi-Yue Li",
-            "Feng-Ting Wu"
-          ],
-          "doi": "10.1007/s00027-026-01375-3",
-          "url": "https://www.semanticscholar.org/paper/02a95befba7d4863d12e899110d88dcc03b38110",
-          "citation_count": 0
+          "doi": "10.1525/elementa.2021.00034",
+          "url": "https://www.semanticscholar.org/paper/5c6706463d078067ece1b9e86a3d329a69e266fc",
+          "citation_count": 5
         },
         {
           "id": "c5fd997b8efa69439cc44e69a9c110bc8eca29b4",
@@ -137583,6 +137620,34 @@ window.PAPER_TRACKER_DATA = {
           ],
           "doi": "10.1007/s11270-026-10149-4",
           "url": "https://www.semanticscholar.org/paper/c5fd997b8efa69439cc44e69a9c110bc8eca29b4",
+          "citation_count": 0
+        },
+        {
+          "id": "9f06f08a5df305725403d14452104a234436588c",
+          "title": "Utilizing Hydrochemistry and Multiple Isotopes to Identify the Accumulation Mechanism of Nitrate in the Yangtze River Basin",
+          "year": 2026,
+          "journal": "Water",
+          "authors": [
+            "Xiao-Feng Liu",
+            "Shan-Shan Xi",
+            "Fa-Zhi Xie"
+          ],
+          "doi": "10.3390/w18091081",
+          "url": "https://www.semanticscholar.org/paper/9f06f08a5df305725403d14452104a234436588c",
+          "citation_count": 0
+        },
+        {
+          "id": "3b642a50cfd814e7b15c57222d654061b0ceaa61",
+          "title": "Thermal Stratification Rather than External Loading Governs CO2 Dynamics in a Deep Canyon-Shaped Karst Reservoir, Southwest China",
+          "year": 2026,
+          "journal": "Applied Sciences",
+          "authors": [
+            "Xin-Yue Zhang",
+            "Cui Wang",
+            "Zhong-Fa Zhou"
+          ],
+          "doi": "10.3390/app162412410",
+          "url": "https://www.semanticscholar.org/paper/3b642a50cfd814e7b15c57222d654061b0ceaa61",
           "citation_count": 0
         }
       ],
@@ -137606,7 +137671,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/65b0a155e2558513965957b7a14f91de91f29804",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2022",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8645f6ae15b364048c7892891afa171f647cbda9",
@@ -138514,31 +138579,30 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
+          "id": "c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "title": "Carbon Balance and Sink Capacity of the Zeya Boreal Reservoir as a Natural-Technogenic Ecosystem",
           "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "journal": "Safety of technogenic and natural systems",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
+            "A. S. Kraevoy",
+            "M. Ivanov"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
+          "doi": "10.23947/2541-9129-2026-10-4-363-371",
+          "url": "https://www.semanticscholar.org/paper/c39eb4ac167335e1f1844fc68a4da5d755579ff9",
           "citation_count": 0
         },
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "8fe78c92628dcaedc3fdee2c6c482de996c946ea",
+          "title": "Greenhouse gas emissions and carbon burial from irrigation canals and reservoirs",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "Environmental Research Communications",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "J. Webb",
+            "Hayley Dryza",
+            "David T. Dodemaide"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "10.1088/2515-7620/aecca5",
+          "url": "https://www.semanticscholar.org/paper/8fe78c92628dcaedc3fdee2c6c482de996c946ea",
           "citation_count": 0
         },
         {
@@ -138556,19 +138620,6 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
-          "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
-          "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
-          ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "citation_count": 0
-        },
-        {
           "id": "6533ed06f6fb115833f688492f1a28c005042d98",
           "title": "Magnitudes of carbon sequestration offsets by CH4 emission in restored Kandelia obovata mangrove ecosystems in a subtropical estuary.",
           "year": 2026,
@@ -138580,6 +138631,20 @@ window.PAPER_TRACKER_DATA = {
           ],
           "doi": "10.1016/j.envres.2026.126211",
           "url": "https://www.semanticscholar.org/paper/6533ed06f6fb115833f688492f1a28c005042d98",
+          "citation_count": 0
+        },
+        {
+          "id": "011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "title": "Daytime Photosynthesis Reshapes the Carbon Emission Pattern of a Regulated Reservoir Water-Level Fluctuation Zone",
+          "year": 2026,
+          "journal": "Atmosphere",
+          "authors": [
+            "Han-Xiao He",
+            "Yu-Chun Wang",
+            "Shan-Ze Li"
+          ],
+          "doi": "10.3390/atmos17111069",
+          "url": "https://www.semanticscholar.org/paper/011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
           "citation_count": 0
         }
       ],
@@ -138599,7 +138664,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7c16b5094d7f9dab5640580a7ebcd745955a8ec5",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2022",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "2d4cf17575495431644ab8ef0ef212ada60f19e2",
@@ -138673,72 +138738,72 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "title": "Carbon Balance and Sink Capacity of the Zeya Boreal Reservoir as a Natural-Technogenic Ecosystem",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Safety of technogenic and natural systems",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "A. S. Kraevoy",
+            "M. Ivanov"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.23947/2541-9129-2026-10-4-363-371",
+          "url": "https://www.semanticscholar.org/paper/c39eb4ac167335e1f1844fc68a4da5d755579ff9",
           "citation_count": 0
         },
         {
-          "id": "718db87e2eb24b204583c6939b3183d7de321a5b",
-          "title": "Contribution of livestock effluent management to the soil greenhouse gas emission in a Sahelian agropastoral region",
-          "year": null,
-          "journal": "",
+          "id": "923a0eaf2582a8f684d1c65b8597d286e7c5031c",
+          "title": "A Comprehensive Methane Budget for Three Young Boreal Hydroelectric Reservoirs in Québec, Canada",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Yanoussa Yakoubou Alzouma",
-            "P. Hiernaux",
-            "D. Serça"
+            "P. Barbosa",
+            "Masumi Stadler",
+            "Felipe Rust"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/718db87e2eb24b204583c6939b3183d7de321a5b",
+          "doi": "10.1029/2026jg009959",
+          "url": "https://www.semanticscholar.org/paper/923a0eaf2582a8f684d1c65b8597d286e7c5031c",
           "citation_count": 0
         },
         {
-          "id": "197bc286b4063bffde5e9b8d4f81758237ea036d",
-          "title": "Impacts of grazing on greenhouse gas emissions from high elevation páramo peatlands.",
+          "id": "6f8459117fb4f15b5a528ae088cc2aecae586db4",
+          "title": "Anthropogenic sources dominate greenhouse gas emissions from tropical streams in Java, Indonesia",
           "year": 2026,
-          "journal": "Ecological Applications",
+          "journal": "Biogeochemistry",
           "authors": [
-            "M. Hough",
-            "R. Jaramillo",
-            "Segundo Chimbolema"
+            "C. Duvert",
+            "Ridwan Hakim",
+            "Adam T. Rexroade"
           ],
-          "doi": "10.1002/eap.70313",
-          "url": "https://www.semanticscholar.org/paper/197bc286b4063bffde5e9b8d4f81758237ea036d",
+          "doi": "10.1007/s10533-026-01391-3",
+          "url": "https://www.semanticscholar.org/paper/6f8459117fb4f15b5a528ae088cc2aecae586db4",
           "citation_count": 0
         },
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
+          "id": "8fe78c92628dcaedc3fdee2c6c482de996c946ea",
+          "title": "Greenhouse gas emissions and carbon burial from irrigation canals and reservoirs",
           "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "journal": "Environmental Research Communications",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
+            "J. Webb",
+            "Hayley Dryza",
+            "David T. Dodemaide"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
+          "doi": "10.1088/2515-7620/aecca5",
+          "url": "https://www.semanticscholar.org/paper/8fe78c92628dcaedc3fdee2c6c482de996c946ea",
           "citation_count": 0
         },
         {
-          "id": "011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
-          "title": "Daytime Photosynthesis Reshapes the Carbon Emission Pattern of a Regulated Reservoir Water-Level Fluctuation Zone",
+          "id": "83190896c6b69937847d01fcc87353b247f32567",
+          "title": "Urbanization alters diel and seasonal dynamics of greenhouse gas emissions from mountainous streams: the regulatory role of wastewater discharge.",
           "year": 2026,
-          "journal": "Atmosphere",
+          "journal": "Environmental Research",
           "authors": [
-            "Han-Xiao He",
-            "Yu-Chun Wang",
-            "Shan-Ze Li"
+            "Ting-Ting Liu",
+            "Xi Bai",
+            "Yue-Wei Zhang"
           ],
-          "doi": "10.3390/atmos17111069",
-          "url": "https://www.semanticscholar.org/paper/011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "doi": "10.1016/j.envres.2026.126411",
+          "url": "https://www.semanticscholar.org/paper/83190896c6b69937847d01fcc87353b247f32567",
           "citation_count": 0
         }
       ],
@@ -138756,7 +138821,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2d4cf17575495431644ab8ef0ef212ada60f19e2",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "26e9db0247a7b7fd2f339e1589a07f233ea15fd8",
@@ -138830,70 +138895,72 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "923a0eaf2582a8f684d1c65b8597d286e7c5031c",
+          "title": "A Comprehensive Methane Budget for Three Young Boreal Hydroelectric Reservoirs in Québec, Canada",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "P. Barbosa",
+            "Masumi Stadler",
+            "Felipe Rust"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.1029/2026jg009959",
+          "url": "https://www.semanticscholar.org/paper/923a0eaf2582a8f684d1c65b8597d286e7c5031c",
           "citation_count": 0
         },
         {
-          "id": "cf5d4d2d06bab1062d88fa2600ce78ac8cf703eb",
-          "title": "Physicochemical and microbial regulators of contrasting diffusive greenhouse gas fluxes in Danjiangkou Reservoir.",
+          "id": "1f838f5354b11552b14781c414624aaa196dac27",
+          "title": "Quantifying Greenhouse Gas Emission Connectivity in River‐Reservoir Systems Formed by Anthropogenic Damming: A Novel Index Framework and Mechanistic Drivers",
           "year": 2026,
-          "journal": "Environmental Research",
+          "journal": "Water Resources Research",
           "authors": [
-            "Hao-Yang Dong",
-            "Yu-Ying Li",
-            "Parezat Aziz"
+            "Yuan-Yuan Wang",
+            "Jian-Ming Zhang",
+            "Y. Wang"
           ],
-          "doi": "10.1016/j.envres.2026.125819",
-          "url": "https://www.semanticscholar.org/paper/cf5d4d2d06bab1062d88fa2600ce78ac8cf703eb",
+          "doi": "10.1029/2026wr044518",
+          "url": "https://www.semanticscholar.org/paper/1f838f5354b11552b14781c414624aaa196dac27",
           "citation_count": 0
         },
         {
-          "id": "ff3fae9d7cddfdebb63497035ed7fe3318fb4993",
-          "title": "Effects of Greenhouse Gas Emissions on Climate Change and Animal Productivity and the Use of Radioisotopes to Measure it: A Review",
+          "id": "8fe78c92628dcaedc3fdee2c6c482de996c946ea",
+          "title": "Greenhouse gas emissions and carbon burial from irrigation canals and reservoirs",
           "year": 2026,
-          "journal": "Journal of Animal Biology and Therapeutics",
+          "journal": "Environmental Research Communications",
           "authors": [
-            "Alsaied Alnaimy Mostafa Habeeb"
+            "J. Webb",
+            "Hayley Dryza",
+            "David T. Dodemaide"
           ],
-          "doi": "10.64189/abt.26706",
-          "url": "https://www.semanticscholar.org/paper/ff3fae9d7cddfdebb63497035ed7fe3318fb4993",
+          "doi": "10.1088/2515-7620/aecca5",
+          "url": "https://www.semanticscholar.org/paper/8fe78c92628dcaedc3fdee2c6c482de996c946ea",
           "citation_count": 0
         },
         {
-          "id": "f7c0bb29441da895a0e5884ce21b05e40d723b82",
-          "title": "Greenhouse gas (GHG) emission trends. Review of the world and Balkan region",
-          "year": 2026,
-          "journal": "Zbornik radova",
+          "id": "f96d23fadd629e215dcd1a2c8b43866a14dd829e",
+          "title": "A One-dimensional Ecosystem Model Accurately Predicts Multiple Pathways of Methane Emissions with Constrained Uncertainty",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "Madalina Ileana-Zot",
-            "U. Marčeta",
-            "Luisa Izabel-Dungan"
+            "K. Kurucz",
+            "C. Carey",
+            "P. Huang"
           ],
-          "doi": "10.5937/iizs26401z",
-          "url": "https://www.semanticscholar.org/paper/f7c0bb29441da895a0e5884ce21b05e40d723b82",
+          "doi": "10.22541/essoar.176401846.61827018/v1",
+          "url": "https://www.semanticscholar.org/paper/f96d23fadd629e215dcd1a2c8b43866a14dd829e",
           "citation_count": 0
         },
         {
-          "id": "e614ebd3f3358fb902b5395c317a5e93cb2cfecc",
-          "title": "Transportation-Related\nSources of Nitrous Oxide",
+          "id": "c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "title": "Carbon Balance and Sink Capacity of the Zeya Boreal Reservoir as a Natural-Technogenic Ecosystem",
           "year": 2026,
-          "journal": "ACS ES&amp;T Air",
+          "journal": "Safety of technogenic and natural systems",
           "authors": [
-            "R. Dhall",
-            "Andrew Hallward-Driemeier",
-            "M. Modi"
+            "A. S. Kraevoy",
+            "M. Ivanov"
           ],
-          "doi": "10.1021/acsestair.6c00271",
-          "url": "https://www.semanticscholar.org/paper/e614ebd3f3358fb902b5395c317a5e93cb2cfecc",
+          "doi": "10.23947/2541-9129-2026-10-4-363-371",
+          "url": "https://www.semanticscholar.org/paper/c39eb4ac167335e1f1844fc68a4da5d755579ff9",
           "citation_count": 0
         }
       ],
@@ -138915,7 +138982,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/26e9db0247a7b7fd2f339e1589a07f233ea15fd8",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "b99a7b930d2a9617fc32ca9576641a362cc37840",
@@ -138987,72 +139054,73 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "09021e0b6480ba7296f6db2fa0a5d188d798d5c6",
-          "title": "Microbial niche partitioning explains N2O distributions and cycling in marine oxygen minimum zones",
+          "id": "1101832cffc48abea09050d305c29803b72f6a32",
+          "title": "Contrasting roles of sedimentary and microbial heterogeneity in hyporheic nitrate removal",
           "year": 2026,
-          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "journal": "Hydrology and Earth System Sciences",
           "authors": [
-            "Daniel McCoy",
-            "Xin Sun",
-            "Pearse J. Buchanan"
+            "Xian Yang",
+            "Wen Zhang",
+            "Stefan Krause"
           ],
-          "doi": "10.1073/pnas.2612813123",
-          "url": "https://www.semanticscholar.org/paper/09021e0b6480ba7296f6db2fa0a5d188d798d5c6",
+          "doi": "10.5194/hess-30-7419-2026",
+          "url": "https://www.semanticscholar.org/paper/1101832cffc48abea09050d305c29803b72f6a32",
           "citation_count": 0
         },
         {
-          "id": "99cde96fba3feb70ed2ad80656a344c806608e6b",
-          "title": "Stage-specific nitrous oxide emission responses to different oxygen-supply regimes in anaerobic/oxic/anoxic process treating municipal wastewater.",
+          "id": "e6a750f63da334ac9a937b9671d6ae2f1882b7ee",
+          "title": "Contrasting Roles of Microbial Heterogeneity and Sediment Heterogeneity in Controlling Hyporheic Nitrogen Removal",
           "year": 2026,
-          "journal": "Bioresource Technology",
+          "journal": "EGUsphere",
           "authors": [
-            "Yu-Ying Duan",
-            "Qiong Zhang",
-            "Ze-Ming An"
+            "Xian Yang",
+            "Wen Zhang",
+            "S. Krause"
           ],
-          "doi": "10.1016/j.biortech.2026.135970",
-          "url": "https://www.semanticscholar.org/paper/99cde96fba3feb70ed2ad80656a344c806608e6b",
+          "doi": "10.5194/egusphere-2026-3760",
+          "url": "https://www.semanticscholar.org/paper/e6a750f63da334ac9a937b9671d6ae2f1882b7ee",
           "citation_count": 0
         },
         {
-          "id": "b879fc014d170ef05203cc20b07fc2775528155c",
-          "title": "Mechanistic shifts driving nitrous oxide mitigation in mainstream partial nitritation/anammox: Transitioning from nitrifier denitrification to hydroxylamine oxidation.",
+          "id": "24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
           "year": 2026,
-          "journal": "Bioresource Technology",
+          "journal": "ACS ES&amp;T Water",
           "authors": [
-            "Tong Zhou",
-            "Peng-Chao Gu",
-            "Xiu-Hong Liu"
+            "Li Li",
+            "Ke Pan",
+            "Yu-Hong Li"
           ],
-          "doi": "10.1016/j.biortech.2026.136173",
-          "url": "https://www.semanticscholar.org/paper/b879fc014d170ef05203cc20b07fc2775528155c",
+          "doi": "10.1021/acsestwater.6c01190",
+          "url": "https://www.semanticscholar.org/paper/24286b193f30e2def83f49da1d18bcdc4b2efc22",
           "citation_count": 0
         },
         {
-          "id": "dd1a61f4f94387eb92544f1f8a4d88a2c6d652aa",
-          "title": "Environmental and kinetic controls on aerobic heterotrophic denitrification and N2O emission in acidic aerated biofilms.",
+          "id": "6e1dfa157bfc359dc869caeec8547725d9a0ae52",
+          "title": "Nitrous Oxide Accumulation in Braided Rivers Is Controlled by Interactions Between Seasons, Nitrate Availability, and Flow",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "authors": [
+            "M. Arar",
+            "T. Clough",
+            "B. Eyre"
+          ],
+          "doi": "10.1029/2026JG010538",
+          "url": "https://www.semanticscholar.org/paper/6e1dfa157bfc359dc869caeec8547725d9a0ae52",
+          "citation_count": 0
+        },
+        {
+          "id": "95717cac50237aed6e142cb8a647465b4510a7e2",
+          "title": "Responses of N2O emissions and microbial metabolism to S/N and organic carbon during transition from sulfide-driven autotrophic to mixotrophic denitrification.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Jing Zhao",
-            "Tao Liu",
-            "Zi-Cheng Su"
+            "Jing-Yu Wen",
+            "Wei Zeng",
+            "Qing-Teng Gong"
           ],
-          "doi": "10.1016/j.watres.2026.127127",
-          "url": "https://www.semanticscholar.org/paper/dd1a61f4f94387eb92544f1f8a4d88a2c6d652aa",
-          "citation_count": 0
-        },
-        {
-          "id": "31ba16d2638a31e81f8103c6c94a9e2b57d7ccca",
-          "title": "Biogeochemical and hydrological controls on the oxygen isotopic composition of nitrification-produced nitrate in an agricultural soil",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "Ming-Hui Sha",
-            "Zhong-Jie Yu"
-          ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/31ba16d2638a31e81f8103c6c94a9e2b57d7ccca",
+          "doi": "10.1016/j.watres.2026.127529",
+          "url": "https://www.semanticscholar.org/paper/95717cac50237aed6e142cb8a647465b4510a7e2",
           "citation_count": 0
         }
       ],
@@ -139072,7 +139140,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b99a7b930d2a9617fc32ca9576641a362cc37840",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2021",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "5afcedcd843320fd21827d0b2ba38c3a3f2914e1",
@@ -140775,73 +140843,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "226974b64b2a992574d4df20ad577bd5e2cf1c2a",
-          "title": "Shallow Arctic delta lakes develop open water stratification, sub-thermocline oxygen supersaturation, and winter chemoclines that resist mixing at ice-off",
-          "year": 2026,
-          "journal": "Frontiers in Earth Science",
-          "authors": [
-            "Hannah N. Harrison",
-            "S. Macintyre",
-            "L. Lesack"
-          ],
-          "doi": "10.3389/feart.2026.1934359",
-          "url": "https://www.semanticscholar.org/paper/226974b64b2a992574d4df20ad577bd5e2cf1c2a",
-          "citation_count": 0
-        },
-        {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "b49ede3fb47064b94d4e7677a5bc9d5d1cda4d27",
+          "title": "Tracing Organic Matter Dynamics Through Seasonal Cycles in Arctic Coastal Systems Using Ultrahigh Resolution Mass Spectrometry",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
+            "Oriane M. Yvin",
+            "J. McClelland",
+            "Julia L. Holtzer"
           ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
+          "doi": "10.1029/2026JG010205",
+          "url": "https://www.semanticscholar.org/paper/b49ede3fb47064b94d4e7677a5bc9d5d1cda4d27",
           "citation_count": 0
         },
         {
-          "id": "1eecd5917ab841a4efa342a8ed01fc78aa1fe832",
-          "title": "The Alkalinity Blue Carbon Pump: Tidal pumping drives long-term CO₂ sequestration as alkalinity in salt marshes",
-          "year": null,
-          "journal": "",
+          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Paul Kanfer",
-            "Céline Charbonnier",
-            "S. Schmidt"
+            "Kathryn A. Bennett",
+            "C. Voigt",
+            "Léa Cornette"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/1eecd5917ab841a4efa342a8ed01fc78aa1fe832",
+          "doi": "10.1029/2026JG009893",
+          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
           "citation_count": 0
         },
         {
-          "id": "326b4a1e154df602c22f000dc93e9b54364b0e19",
-          "title": "Thermogenic methane emissions from a glacier‐fed river on the Tibetan Plateau",
+          "id": "57072b7408ec044869e0fbc65d494fc1428e1d69",
+          "title": "Terrestrial inputs and in‐lake processes shape dissolved organic matter along a permafrost gradient",
           "year": 2026,
           "journal": "Limnology and Oceanography",
           "authors": [
-            "Xue-Xue Shang",
-            "C. Mu",
-            "Ji Zhang"
+            "R. Hutchins",
+            "Jeremy G. Leathers",
+            "S. Schiff"
           ],
-          "doi": "10.1002/lno.70520",
-          "url": "https://www.semanticscholar.org/paper/326b4a1e154df602c22f000dc93e9b54364b0e19",
+          "doi": "10.1002/lno.70535",
+          "url": "https://www.semanticscholar.org/paper/57072b7408ec044869e0fbc65d494fc1428e1d69",
           "citation_count": 0
         },
         {
-          "id": "8b03513350bac1d0b81e65bfbb1ef51616a6c239",
-          "title": "Linking sea–air and benthic methane ﬂuxes across seasons in a tropical seagrass meadow of Taiwan",
+          "id": "d654f649654c5f200791ad557cb31c1c3f5af7ce",
+          "title": "Low organic matter degradation rates and decoupled 1 benthic nitrogen and phosphorus cycling in the deeper 2 North Sea (Norwegian Trench) 3",
           "year": null,
           "journal": "",
           "authors": [
-            "Hsiao-Chun Tseng",
-            "Agnes Sonya",
-            "Mei Sarah Lumban Gaol"
+            "Lucia Kranawetter",
+            "M. Tarrés",
+            "F. Mienis"
           ],
           "doi": "",
-          "url": "https://www.semanticscholar.org/paper/8b03513350bac1d0b81e65bfbb1ef51616a6c239",
+          "url": "https://www.semanticscholar.org/paper/d654f649654c5f200791ad557cb31c1c3f5af7ce",
+          "citation_count": 0
+        },
+        {
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
+          "year": 2026,
+          "journal": "Environmental Microbiology",
+          "authors": [
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
+          ],
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
           "citation_count": 0
         }
       ],
@@ -140861,7 +140929,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fa3becde54f2499cdc9bde909454ec23deb8fb3e",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2021",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "b410dc217131d197a29a8d3153bd0a77e836a862",
@@ -141057,34 +141125,6 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "title": "Large Methane Emissions during Ice-Melt Periods in a Temperate Pond.",
-          "year": 2026,
-          "journal": "Environmental Science and Technology",
-          "authors": [
-            "Xue-Qi Niu",
-            "Zhi-Feng Yan",
-            "L. Hao"
-          ],
-          "doi": "10.1021/acs.est.6c06834",
-          "url": "https://www.semanticscholar.org/paper/4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "citation_count": 0
-        },
-        {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
-          ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
-          "citation_count": 0
-        },
-        {
           "id": "55d70b4c520941daa82c51c6a7f396caba8dd8cf",
           "title": "Characterizing the spatiotemporal variability in methane emissions from a large municipal solid waste landfill in Québec, Canada.",
           "year": 2026,
@@ -141099,31 +141139,59 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "a38cb17d48f631b4e054e65a534bc7a9965252e7",
-          "title": "Riverine CH4 emission hotspots are more closely associated with local sediment and DOM properties than with broad land-use categories.",
+          "id": "73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "title": "Nine Years of Persistent Seasonality of Methane Emissions From a Small Lake: Evidence for the Roles of Oxygen, Temperature, and Atmospheric Pressure",
           "year": 2026,
-          "journal": "Environmental Research",
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "Guo-Feng Yang",
-            "Jing-Cheng Li",
-            "Shou-Fu Li"
+            "M. Helbig",
+            "Mark O. Gessner",
+            "H. Grossart"
           ],
-          "doi": "10.1016/j.envres.2026.125872",
-          "url": "https://www.semanticscholar.org/paper/a38cb17d48f631b4e054e65a534bc7a9965252e7",
+          "doi": "10.1029/2026gb009456",
+          "url": "https://www.semanticscholar.org/paper/73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
           "citation_count": 0
         },
         {
-          "id": "a9655ba192929087dffafa6968535610384ae00f",
-          "title": "Thermokarst Lake Methane Ebullition and Diffusion in Arctic Alaska: Flux Partitioning, Seasonal Dynamics, and Climate Feedback Sensitivity From 3-Year Eddy Covariance and Chamber Measurements",
-          "year": 2016,
-          "journal": "Princeton Journal of Pre-Collegiate Research",
+          "id": "6533ed06f6fb115833f688492f1a28c005042d98",
+          "title": "Magnitudes of carbon sequestration offsets by CH4 emission in restored Kandelia obovata mangrove ecosystems in a subtropical estuary.",
+          "year": 2026,
+          "journal": "Environmental Research",
           "authors": [
-            "Britta M. Sorensen",
-            "James T. Nakamura",
-            "Fatou N. Diallo"
+            "Chuan Tong",
+            "Zhi-Hua Feng",
+            "Yi-Xuan Yu"
           ],
-          "doi": "10.67698/pjpcr.2026.0050",
-          "url": "https://www.semanticscholar.org/paper/a9655ba192929087dffafa6968535610384ae00f",
+          "doi": "10.1016/j.envres.2026.126211",
+          "url": "https://www.semanticscholar.org/paper/6533ed06f6fb115833f688492f1a28c005042d98",
+          "citation_count": 0
+        },
+        {
+          "id": "dbb84e8bf9f81bfd15d321070028f4fa0e960fbf",
+          "title": "From storage to release: how depth, temperature and texture shape methane emission in a tropical lake",
+          "year": 2026,
+          "journal": "Research Square",
+          "authors": [
+            "Nelson Azevedo Santos Teixeira de Mello",
+            "Elisa Aguiar Porto Viana",
+            "J. Bezerra"
+          ],
+          "doi": "10.21203/rs.3.rs-8833525/v1",
+          "url": "https://www.semanticscholar.org/paper/dbb84e8bf9f81bfd15d321070028f4fa0e960fbf",
+          "citation_count": 0
+        },
+        {
+          "id": "4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "title": "Divergent spatial controls on CO2 and CH4 emissions from lakes and reservoirs in China: insights from a national-scale meta-analysis.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Jia-Xing Li",
+            "Qing-Liang Liu",
+            "Yong-Nan Zhu"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131428",
+          "url": "https://www.semanticscholar.org/paper/4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
           "citation_count": 0
         }
       ],
@@ -141145,7 +141213,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/08260ba2219f86eb1c3a16ea98e117e54bfa0376",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2020",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "cd2d80f0b99583f66c4e02134ebc0817b4ee0782",
@@ -141581,6 +141649,48 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
+          "id": "67a1ae1cd802b51ef935d73aba384bec1bcab1af",
+          "title": "Synergistic carbon and nitrogen removal in slow-flow water induced by an iron-sulfur-based oxygen releasing composite: mechanisms of metabolic flux redirection",
+          "year": 2026,
+          "journal": "Frontiers in Chemistry",
+          "authors": [
+            "Qiu-Gang Wang",
+            "Ke-Jia Zhang",
+            "Pu Wang"
+          ],
+          "doi": "10.3389/fchem.2026.2070683",
+          "url": "https://www.semanticscholar.org/paper/67a1ae1cd802b51ef935d73aba384bec1bcab1af",
+          "citation_count": 0
+        },
+        {
+          "id": "ee9826aed277862cb7b02a8a846fbff870b80fff",
+          "title": "Variations in methane oxidation potential and methanotrophic community across different vegetation types and plant growth stages in lake sediments.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Wang-Ting Yang",
+            "Si-Le Wen",
+            "Yu-Han Jin"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131458",
+          "url": "https://www.semanticscholar.org/paper/ee9826aed277862cb7b02a8a846fbff870b80fff",
+          "citation_count": 0
+        },
+        {
+          "id": "51617109adf3233e5ba0acd587a632b5db0e9896",
+          "title": "Slow-release carbon source of zoned in-situ fermentation for enhancing advanced nitrogen removal in anammox system: microbial structure enhancement and carbon-nitrogen synergistic mechanism.",
+          "year": 2026,
+          "journal": "Bioresource Technology",
+          "authors": [
+            "Qi-Yue Wang",
+            "Hao-Sen Yang",
+            "Meng-Jun Yuan"
+          ],
+          "doi": "10.1016/j.biortech.2026.136330",
+          "url": "https://www.semanticscholar.org/paper/51617109adf3233e5ba0acd587a632b5db0e9896",
+          "citation_count": 0
+        },
+        {
           "id": "3123a466ad77757eca8dda0c90ba2c5a1d475eb4",
           "title": "ANME-2a perform methane oxidation in brackish coastal sediments via multiple pathways",
           "year": 2026,
@@ -141595,59 +141705,18 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "7154f21f1c7c27b501b69d45b8b229e2fa17a0ce",
-          "title": "Global high rates of anaerobic methane oxidation at marine cold seeps recorded by isotope bonding in seep carbonates.",
-          "year": 2026,
-          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "id": "d5a9f5537e4c6c45dd27ae0684df8621566c8203",
+          "title": "Niche differentiation of denitrifying anaerobic methane oxidation microbes in Taihu Lake of China",
+          "year": 2022,
+          "journal": "Environmental Technology & Innovation",
           "authors": [
-            "S. Wieman",
-            "Wei-Fu Guo"
+            "Jing Ding",
+            "Fan Qin",
+            "Chang-Xin Li"
           ],
-          "doi": "10.1073/pnas.2533639123",
-          "url": "https://www.semanticscholar.org/paper/7154f21f1c7c27b501b69d45b8b229e2fa17a0ce",
-          "citation_count": 0
-        },
-        {
-          "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
-          "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "S. K. Nayak",
-            "P. Bhattacharyya",
-            "C. Pradhan"
-          ],
-          "doi": "10.1016/j.envres.2026.126224",
-          "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
-          "citation_count": 0
-        },
-        {
-          "id": "baecc13c3559e4bad822eafebdff44df40d1b10e",
-          "title": "Unraveling the Microbial Mechanisms and Electron Transfer Networks of Cr(VI) Driven Anaerobic Methane Oxidation.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Rui Gan",
-            "Ze-Bi Liu",
-            "Hong-Bing Luo"
-          ],
-          "doi": "10.1016/j.envres.2026.125933",
-          "url": "https://www.semanticscholar.org/paper/baecc13c3559e4bad822eafebdff44df40d1b10e",
-          "citation_count": 0
-        },
-        {
-          "id": "bdcb61906eb42f89569a06dc0e8fc7fd091dd6ee",
-          "title": "Phosphorus addition reduced CH4 emissions in P-deficient paddy soils: Methanogens substrate limitation without altering the dominance of type I methanotrophs.",
-          "year": 2026,
-          "journal": "Journal of Environmental Science",
-          "authors": [
-            "Xi Zhang",
-            "S. Shen",
-            "Peng-Fu Hou"
-          ],
-          "doi": "10.1016/j.jes.2026.04.054",
-          "url": "https://www.semanticscholar.org/paper/bdcb61906eb42f89569a06dc0e8fc7fd091dd6ee",
-          "citation_count": 0
+          "doi": "10.1016/j.eti.2022.102670",
+          "url": "https://www.semanticscholar.org/paper/d5a9f5537e4c6c45dd27ae0684df8621566c8203",
+          "citation_count": 3
         }
       ],
       "fields_of_study": [
@@ -141672,7 +141741,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/213c2c4ede131909e878f2866db46419bff453b2",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "7eb2affdf06fad20ed4f32c29aae905f195c1894",
@@ -142041,59 +142110,59 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "3123a466ad77757eca8dda0c90ba2c5a1d475eb4",
-          "title": "ANME-2a perform methane oxidation in brackish coastal sediments via multiple pathways",
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
           "year": 2026,
-          "journal": "Science Advances",
+          "journal": "Environmental Microbiology",
           "authors": [
-            "R. Klomp",
-            "Anna J. Wallenius",
-            "Merijn A. W. Schutgens"
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
           ],
-          "doi": "10.1126/sciadv.aei5868",
-          "url": "https://www.semanticscholar.org/paper/3123a466ad77757eca8dda0c90ba2c5a1d475eb4",
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
+          "id": "4aa56d24fc8060bb39ef63a7b8d13891aa7a269b",
+          "title": "nosZI-Type N2O Reducer Communities in Three Macrophyte Rhizospheres and Denitrification Potential in Phragmites australis-Associated Sediments of a Saline Eutrophic Lake",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "Microorganisms",
           "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
+            "Ju-Mei Liu",
+            "Chao-Long Long",
+            "Zhi-Hua Bao"
           ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "citation_count": 2
-        },
-        {
-          "id": "5034f51316f7387017ab3e5948b1d07df7de3953",
-          "title": "Impacts of temperature on hydrogenotrophic denitrifying aquifer microbiota",
-          "year": 2026,
-          "journal": "Applied and Environmental Microbiology",
-          "authors": [
-            "F. Pfaff",
-            "D. Meier",
-            "Adrian Seeholzer"
-          ],
-          "doi": "10.1128/aem.01206-26",
-          "url": "https://www.semanticscholar.org/paper/5034f51316f7387017ab3e5948b1d07df7de3953",
+          "doi": "10.3390/microorganisms14112578",
+          "url": "https://www.semanticscholar.org/paper/4aa56d24fc8060bb39ef63a7b8d13891aa7a269b",
           "citation_count": 0
         },
         {
-          "id": "0ed3c41e95e5861fa0dacb8974a03e3b4a0a5b43",
-          "title": "Depth-stratified boreal peatland microbiomes reveal recurring community organization and methane-cycling potential",
+          "id": "b1ea60b53c3bf252c195ab25f90f4d5ba61a3969",
+          "title": "A Chain of Multiple Cryptic N‑Fe-Mn-CH4 Redox Couplings in Methanogenic Lake Sediments",
           "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
+          "journal": "Environmental Science and Technology",
           "authors": [
-            "Tong Liu",
-            "Jacob Smeds",
-            "M. Nilsson"
+            "Amit Waisman",
+            "W. Eckert",
+            "O. Bergman"
           ],
-          "doi": "10.1093/femsec/fiag111",
-          "url": "https://www.semanticscholar.org/paper/0ed3c41e95e5861fa0dacb8974a03e3b4a0a5b43",
+          "doi": "10.1021/acs.est.5c18567",
+          "url": "https://www.semanticscholar.org/paper/b1ea60b53c3bf252c195ab25f90f4d5ba61a3969",
+          "citation_count": 0
+        },
+        {
+          "id": "22162dc4515a5def8c3a357c9d0a4486f66a3392",
+          "title": "Distinct Methane-Cycling Pathways Drive Variable Surface Flux in Freshwater Wetlands",
+          "year": 2026,
+          "journal": "Environmental Science and Technology",
+          "authors": [
+            "Emily K. Bechtold",
+            "J. Villa",
+            "Sheel Bansal"
+          ],
+          "doi": "10.1021/acs.est.6c09462",
+          "url": "https://www.semanticscholar.org/paper/22162dc4515a5def8c3a357c9d0a4486f66a3392",
           "citation_count": 0
         }
       ],
@@ -142116,7 +142185,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ec654d46bb72035aa562fc5daf3e35538fbb384a",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "9dfb9ce9dac83fd0444751fa67d9cde2397d2b37",
@@ -142331,58 +142400,56 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "474ab58581675274acc7dc680d34ff62e2255d03",
-          "title": "Climatology of Atmospheric Boundary Layer Height Over Nearshore and Open Ocean Regions of the Western North Pacific",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Atmospheres",
+          "id": "046619fa93c583d334c382066b2fea59a6e3532c",
+          "title": "CO2 over a coastal urban location and its forcing",
+          "year": 2023,
+          "journal": "Research Square",
           "authors": [
-            "Yu-Cheng Xue",
-            "Qiu-Sheng Li"
+            "Sandhya K. Nair",
+            "M. Madhusoodanan"
           ],
-          "doi": "10.1029/2026JD048288",
-          "url": "https://www.semanticscholar.org/paper/474ab58581675274acc7dc680d34ff62e2255d03",
+          "doi": "10.21203/rs.3.rs-2493813/v1",
+          "url": "https://www.semanticscholar.org/paper/046619fa93c583d334c382066b2fea59a6e3532c",
           "citation_count": 0
         },
         {
-          "id": "da78d434e8f48bb099134b227f9bb45de158095c",
-          "title": "Interannual Variability in Ecosystem Carbon Exchange and Mechanisms Sustaining a Stable Carbon Sink in a High-Elevation Urban Wetland",
+          "id": "935a2064df3bc87350eb868d8f27db67dd8ce005",
+          "title": "Under‐Ice Thermal and Oxygen Dynamics in Brackish Lakes on the Tibetan Plateau",
           "year": 2026,
-          "journal": "Atmosphere",
+          "journal": "Water Resources Research",
           "authors": [
-            "Jian-Kang Ling",
-            "Xu-Feng Mao",
-            "Xiu-Hua Song"
+            "Jin-Lei Kai",
+            "Jun-bo Wang",
+            "J. Ju"
           ],
-          "doi": "10.3390/atmos17100959",
-          "url": "https://www.semanticscholar.org/paper/da78d434e8f48bb099134b227f9bb45de158095c",
+          "doi": "10.1029/2026WR044324",
+          "url": "https://www.semanticscholar.org/paper/935a2064df3bc87350eb868d8f27db67dd8ce005",
           "citation_count": 0
         },
         {
-          "id": "3193096e2ffdf67cd85193cf3f0964341e87f898",
-          "title": "Enhanced Carbon Sink Through Medium‐Level Tropical Cyclones in the Offshore East China Sea",
-          "year": 2026,
-          "journal": "Global Biogeochemical Cycles",
+          "id": "5b46a6a011c6cf3f70d449eb0147be85e50ba9a4",
+          "title": "Spatiotemporal Dynamics and Environmental Drivers of CO₂ Fluxes in Typical Qinghai–Tibet Alpine Ecosystems",
+          "year": null,
+          "journal": "",
           "authors": [
-            "Ya-Meng Ma",
-            "Wen-Bin Yin",
-            "Kui Wang"
+            "Zhen Qiao"
           ],
-          "doi": "10.1029/2026GB009070",
-          "url": "https://www.semanticscholar.org/paper/3193096e2ffdf67cd85193cf3f0964341e87f898",
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/5b46a6a011c6cf3f70d449eb0147be85e50ba9a4",
           "citation_count": 0
         },
         {
-          "id": "94b553b28af6509683fe077e6e11bb5dd0ce767f",
-          "title": "ENSO‐Driven Pacific Ocean Carbon Sink Variability During Boreal Autumn Over 1985–2021",
+          "id": "3558e039c458ef5ec4f2ccafeb572aa6efc47fde",
+          "title": "Diel and Seasonal Variation in Surface‐Water CO2 Partial Pressure in an Agricultural Reservoir in Japan",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Yong-Hao Wang",
-            "Gang Huang",
-            "Yu-Rong Hou"
+            "Naoya Miyashita",
+            "Gen Yamamoto",
+            "Ayaka Sakabe"
           ],
-          "doi": "10.1029/2026JG009886",
-          "url": "https://www.semanticscholar.org/paper/94b553b28af6509683fe077e6e11bb5dd0ce767f",
+          "doi": "10.1029/2026JG009684",
+          "url": "https://www.semanticscholar.org/paper/3558e039c458ef5ec4f2ccafeb572aa6efc47fde",
           "citation_count": 0
         }
       ],
@@ -142403,7 +142470,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7c26d3f99cdc45dc354bb7e7725d557fa4105f3b",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "85f7207e21b03d2e772d83e1624a039a65f5e675",
@@ -142467,71 +142534,73 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "ce10d99f1313363da3cf9f546e3d1eac8b9156c3",
-          "title": "A Mechanistic Model for Gas Transfer Velocity in Damodar River",
-          "year": 2025,
+          "id": "51c07cd84aeed6ffc365643a23966a9d65235727",
+          "title": "Peatlands Control Aquatic Carbon Pools and Fluxes in an Arctic Subcatchment",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "authors": [
+            "C. P. Jones",
+            "M. Kuhn",
+            "L. Castro-Morales"
+          ],
+          "doi": "10.1029/2026jg009939",
+          "url": "https://www.semanticscholar.org/paper/51c07cd84aeed6ffc365643a23966a9d65235727",
+          "citation_count": 0
+        },
+        {
+          "id": "6f8459117fb4f15b5a528ae088cc2aecae586db4",
+          "title": "Anthropogenic sources dominate greenhouse gas emissions from tropical streams in Java, Indonesia",
+          "year": 2026,
+          "journal": "Biogeochemistry",
+          "authors": [
+            "C. Duvert",
+            "Ridwan Hakim",
+            "Adam T. Rexroade"
+          ],
+          "doi": "10.1007/s10533-026-01391-3",
+          "url": "https://www.semanticscholar.org/paper/6f8459117fb4f15b5a528ae088cc2aecae586db4",
+          "citation_count": 0
+        },
+        {
+          "id": "4cd12859e982bcb5a08f95abf7369e845504a691",
+          "title": "Features of the Spatial Distribution of Carbon Dioxide Fluxes in Steppe Ecosystems (Orenburg Region, Volga–Ural Steppe of Russia as an Example)",
+          "year": 2026,
+          "journal": "Environmental Quality Management",
+          "authors": [
+            "K. Myachina",
+            "A. Shchavelev",
+            "R. Ryakhov"
+          ],
+          "doi": "10.1002/tqem.70533",
+          "url": "https://www.semanticscholar.org/paper/4cd12859e982bcb5a08f95abf7369e845504a691",
+          "citation_count": 0
+        },
+        {
+          "id": "0b7f0309ed659492ebc4a6818e69a98874a50773",
+          "title": "Impact of air-ice CO2 fluxes on polar ocean carbon budgets: a bipolar data compilation",
+          "year": 2026,
           "journal": "Research Square",
           "authors": [
-            "Jenny Lallawmzuali",
-            "Sundararajan Muniyan"
+            "O. Crabeck",
+            "D. Nomura",
+            "L. Djeutchouang"
           ],
-          "doi": "10.21203/rs.3.rs-7137521/v1",
-          "url": "https://www.semanticscholar.org/paper/ce10d99f1313363da3cf9f546e3d1eac8b9156c3",
+          "doi": "10.21203/rs.3.rs-8524053/v1",
+          "url": "https://www.semanticscholar.org/paper/0b7f0309ed659492ebc4a6818e69a98874a50773",
           "citation_count": 0
         },
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "5472a4a0be118ad0ca43a4172ef2e2812d982a1a",
+          "title": "Impact of Winter Convection on Carbon Variability in the South Adriatic Gyre: A 1D Argo‐Driven Modeling Approach",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "Journal of Geophysical Research - Oceans",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "M. Giustino",
+            "G. Galli",
+            "C. Dentico"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "citation_count": 0
-        },
-        {
-          "id": "1cf114d0327070b64f901181fb53171a569bd8fe",
-          "title": "The Effects of Stream Slope on Dissolved Gas Concentrations Are Mediated by Scale in an Example Low‐Gradient Stream",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
-          "authors": [
-            "Yu-Seung Shin",
-            "Nicholas S. Marzolf",
-            "Quach Tien Anh Nguyen"
-          ],
-          "doi": "10.1029/2026JG009786",
-          "url": "https://www.semanticscholar.org/paper/1cf114d0327070b64f901181fb53171a569bd8fe",
-          "citation_count": 0
-        },
-        {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
-          "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
-          ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "citation_count": 0
-        },
-        {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
-          "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
-          "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
-          ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.1029/2026jc024297",
+          "url": "https://www.semanticscholar.org/paper/5472a4a0be118ad0ca43a4172ef2e2812d982a1a",
           "citation_count": 0
         }
       ],
@@ -142550,7 +142619,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/85f7207e21b03d2e772d83e1624a039a65f5e675",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2020",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "2e134bc2499f730547a6d450bdb4f3911910b78a",
@@ -143105,45 +143174,31 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "4aa56d24fc8060bb39ef63a7b8d13891aa7a269b",
-          "title": "nosZI-Type N2O Reducer Communities in Three Macrophyte Rhizospheres and Denitrification Potential in Phragmites australis-Associated Sediments of a Saline Eutrophic Lake",
+          "id": "24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
           "year": 2026,
-          "journal": "Microorganisms",
+          "journal": "ACS ES&amp;T Water",
           "authors": [
-            "Ju-Mei Liu",
-            "Chao-Long Long",
-            "Zhi-Hua Bao"
+            "Li Li",
+            "Ke Pan",
+            "Yu-Hong Li"
           ],
-          "doi": "10.3390/microorganisms14112578",
-          "url": "https://www.semanticscholar.org/paper/4aa56d24fc8060bb39ef63a7b8d13891aa7a269b",
+          "doi": "10.1021/acsestwater.6c01190",
+          "url": "https://www.semanticscholar.org/paper/24286b193f30e2def83f49da1d18bcdc4b2efc22",
           "citation_count": 0
         },
         {
-          "id": "dd1a61f4f94387eb92544f1f8a4d88a2c6d652aa",
-          "title": "Environmental and kinetic controls on aerobic heterotrophic denitrification and N2O emission in acidic aerated biofilms.",
+          "id": "95717cac50237aed6e142cb8a647465b4510a7e2",
+          "title": "Responses of N2O emissions and microbial metabolism to S/N and organic carbon during transition from sulfide-driven autotrophic to mixotrophic denitrification.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Jing Zhao",
-            "Tao Liu",
-            "Zi-Cheng Su"
+            "Jing-Yu Wen",
+            "Wei Zeng",
+            "Qing-Teng Gong"
           ],
-          "doi": "10.1016/j.watres.2026.127127",
-          "url": "https://www.semanticscholar.org/paper/dd1a61f4f94387eb92544f1f8a4d88a2c6d652aa",
-          "citation_count": 0
-        },
-        {
-          "id": "99cde96fba3feb70ed2ad80656a344c806608e6b",
-          "title": "Stage-specific nitrous oxide emission responses to different oxygen-supply regimes in anaerobic/oxic/anoxic process treating municipal wastewater.",
-          "year": 2026,
-          "journal": "Bioresource Technology",
-          "authors": [
-            "Yu-Ying Duan",
-            "Qiong Zhang",
-            "Ze-Ming An"
-          ],
-          "doi": "10.1016/j.biortech.2026.135970",
-          "url": "https://www.semanticscholar.org/paper/99cde96fba3feb70ed2ad80656a344c806608e6b",
+          "doi": "10.1016/j.watres.2026.127529",
+          "url": "https://www.semanticscholar.org/paper/95717cac50237aed6e142cb8a647465b4510a7e2",
           "citation_count": 0
         },
         {
@@ -143161,15 +143216,31 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "43d3e1e5ee2c85c25ab8b5d0e62b4d81e3592903",
-          "title": "Spatial and Temporal Dynamics of Methane and Nitrous Oxide Emissions from Livestock Management in Poland",
+          "id": "fc1cf35108403e357d641cd85bcddddcc602c596",
+          "title": "Nitrous Oxide (N2O) Competes with Nitrate for Electron Flow in Bradyrhizobium ottawaense.",
           "year": 2026,
-          "journal": "Energies",
+          "journal": "Microbes and Environments",
           "authors": [
-            "A. Wysocka-Czubaszek"
+            "D. Luong",
+            "Manabu Itakura",
+            "Satoshi Ohkubo"
           ],
-          "doi": "10.3390/en19204753",
-          "url": "https://www.semanticscholar.org/paper/43d3e1e5ee2c85c25ab8b5d0e62b4d81e3592903",
+          "doi": "10.1264/jsme2.ME26056",
+          "url": "https://www.semanticscholar.org/paper/fc1cf35108403e357d641cd85bcddddcc602c596",
+          "citation_count": 0
+        },
+        {
+          "id": "fff5bb0bf65b647c9ba17966a277602b80932bcc",
+          "title": "Nitrous Oxide and Methane in the Changjiang Estuary During Autumn",
+          "year": 2026,
+          "journal": "Journal of Marine Science and Engineering",
+          "authors": [
+            "Kai-Ge Zhang",
+            "Xin Chen",
+            "Hao-Bo Zhuang"
+          ],
+          "doi": "10.3390/jmse14232360",
+          "url": "https://www.semanticscholar.org/paper/fff5bb0bf65b647c9ba17966a277602b80932bcc",
           "citation_count": 0
         }
       ],
@@ -143195,7 +143266,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9224bd84797a3d7f0707ae9f0adaafe65f056cd7",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "79f54d68b7b22ce3a85789dbe1a68305e5d15ede",
@@ -143460,73 +143531,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
+          "id": "7170d0b31529f038f2752a5a633c2e92ce731733",
+          "title": "Carbon Processing Domains: Seasonal and Spatial Controls on Dissolved Organic Carbon in a Montane River",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
+            "F. L. Young",
+            "M. DeGrandpre",
+            "H. M. Valett"
           ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
+          "doi": "10.1029/2025JG009488",
+          "url": "https://www.semanticscholar.org/paper/7170d0b31529f038f2752a5a633c2e92ce731733",
           "citation_count": 0
         },
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "b724a33fa17a12653225e716c94d202746f2f709",
+          "title": "Assessing the Effects of Climate Change Projections on Water Fluxes and Streamwater NO3–N in Lowland Catchments Using Isotope‐Aided Water Quality Modeling",
+          "year": 2026,
+          "journal": "Water Resources Research",
+          "authors": [
+            "Jie-Yuan Hao",
+            "D. Tetzlaff",
+            "Song-Jun Wu"
+          ],
+          "doi": "10.1029/2026WR044494",
+          "url": "https://www.semanticscholar.org/paper/b724a33fa17a12653225e716c94d202746f2f709",
+          "citation_count": 0
+        },
+        {
+          "id": "c8ce1139939330ae391d69c0e80e99dc375b9ded",
+          "title": "Dynamics of Groundwater Flow Along A Topographic Sequence in an Amazonian Tropical Forest: The Role of Soil Permeability and System Structure",
           "year": 2026,
           "journal": "Hydrological Processes",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "Alexandre Souza Bastos",
+            "M. T. Ferreira Monteiro",
+            "A. N. Arcos"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "10.1002/hyp.70776",
+          "url": "https://www.semanticscholar.org/paper/c8ce1139939330ae391d69c0e80e99dc375b9ded",
           "citation_count": 0
         },
         {
-          "id": "af1064fd7aab98bfd6e3b3f238c4f660a219a066",
-          "title": "Dynamic contribution by aquatic metabolism to carbon dioxide emissions from a low‐land mixed land‐use catchment",
-          "year": 2026,
-          "journal": "Limnology and Oceanography",
-          "authors": [
-            "Hannah D. Conroy",
-            "D. Butman",
-            "J. Folster"
-          ],
-          "doi": "10.1002/lno.70531",
-          "url": "https://www.semanticscholar.org/paper/af1064fd7aab98bfd6e3b3f238c4f660a219a066",
-          "citation_count": 0
-        },
-        {
-          "id": "1cf114d0327070b64f901181fb53171a569bd8fe",
-          "title": "The Effects of Stream Slope on Dissolved Gas Concentrations Are Mediated by Scale in an Example Low‐Gradient Stream",
+          "id": "fdc6db71c33b595c0c428665267ba10edbdb530d",
+          "title": "Simulated In‐Stream CO2 Production Under Changing Organic Carbon Quantity, Quality, and Stream Geochemistry",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Yu-Seung Shin",
-            "Nicholas S. Marzolf",
-            "Quach Tien Anh Nguyen"
+            "A. Turețcaia",
+            "A. Chakrawal",
+            "P. Groffman"
           ],
-          "doi": "10.1029/2026JG009786",
-          "url": "https://www.semanticscholar.org/paper/1cf114d0327070b64f901181fb53171a569bd8fe",
+          "doi": "10.1029/2025JG009398",
+          "url": "https://www.semanticscholar.org/paper/fdc6db71c33b595c0c428665267ba10edbdb530d",
           "citation_count": 0
         },
         {
-          "id": "0211fa5f6ce536be8871e39d106bd957f515a946",
-          "title": "Spectral signatures of tidal forcing: Spatiotemporal patterns of groundwater–surface water exchange in a tidal creek system",
+          "id": "93886e2b80510d00db1e4e39f842247e90f2fe44",
+          "title": "Substantial spatial and temporal variability in dissolved organic matter processing along the reservoir lotic-lentic gradient",
           "year": 2026,
-          "journal": "Limnology and Oceanography",
+          "journal": "",
           "authors": [
-            "S. Frei",
-            "A. Seiverth",
-            "Taniya Kapoor"
+            "Dexter W. Howard",
+            "Adrienne Breef-Pilz",
+            "W. Woelmer"
           ],
-          "doi": "10.1002/lno.70533",
-          "url": "https://www.semanticscholar.org/paper/0211fa5f6ce536be8871e39d106bd957f515a946",
+          "doi": "10.22541/essoar.15003927/v2",
+          "url": "https://www.semanticscholar.org/paper/93886e2b80510d00db1e4e39f842247e90f2fe44",
           "citation_count": 0
         }
       ],
@@ -143545,7 +143616,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9e277481a67f0f306a98658e0e26978818e9971e",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "12bb470f1b137590532ef392d3fa90f574fc6a68",
@@ -143808,73 +143879,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "title": "Large Methane Emissions during Ice-Melt Periods in a Temperate Pond.",
-          "year": 2026,
-          "journal": "Environmental Science and Technology",
-          "authors": [
-            "Xue-Qi Niu",
-            "Zhi-Feng Yan",
-            "L. Hao"
-          ],
-          "doi": "10.1021/acs.est.6c06834",
-          "url": "https://www.semanticscholar.org/paper/4253c4e08331a66d2f6b77e71348cf555a3b607f",
-          "citation_count": 0
-        },
-        {
-          "id": "a4f568a7fecb6f2b609abae4232af29449c5fbeb",
-          "title": "Limited Diel Variability of Greenhouse Gases, Carbon and ~60 Major and Trace Solutes in Humic Northern Peatland Headwaters",
-          "year": 2026,
-          "journal": "Aquatic geochemistry",
-          "authors": [
-            "A. Chupakov",
-            "N. S. Trudova",
-            "S. D. Prasolov"
-          ],
-          "doi": "10.1007/s10498-026-09443-8",
-          "url": "https://www.semanticscholar.org/paper/a4f568a7fecb6f2b609abae4232af29449c5fbeb",
-          "citation_count": 0
-        },
-        {
-          "id": "9dc612862dd66488bc129ccfaec74b201c45bda8",
-          "title": "Warming Amplifies the Variability of Methane Emissions From a Coastal Wetland",
+          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "A. Lewis",
-            "R. Rich",
-            "G. Noyce"
+            "Kathryn A. Bennett",
+            "C. Voigt",
+            "Léa Cornette"
           ],
-          "doi": "10.1029/2026JG009973",
-          "url": "https://www.semanticscholar.org/paper/9dc612862dd66488bc129ccfaec74b201c45bda8",
+          "doi": "10.1029/2026JG009893",
+          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
           "citation_count": 0
         },
         {
-          "id": "3b1864ac975a4a876aa9395c7cc94b0765888505",
-          "title": "Permafrost thaw remobilizes mercury from northern Scandinavian peatlands",
-          "year": null,
+          "id": "e7691f5db209435b04fa9f36daab7745c364ac81",
+          "title": "Comment on bg-2022-240",
+          "year": 2023,
           "journal": "",
           "authors": [
-            "Charlotte Haugk",
-            "Alyssa Azaroff",
-            "A. Britta"
+            "Zoé Rehder",
+            "T. Kleinen",
+            "L. Kutzbach"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/3b1864ac975a4a876aa9395c7cc94b0765888505",
+          "doi": "10.5194/bg-2022-240-rc1",
+          "url": "https://www.semanticscholar.org/paper/e7691f5db209435b04fa9f36daab7745c364ac81",
           "citation_count": 0
         },
         {
-          "id": "a9655ba192929087dffafa6968535610384ae00f",
-          "title": "Thermokarst Lake Methane Ebullition and Diffusion in Arctic Alaska: Flux Partitioning, Seasonal Dynamics, and Climate Feedback Sensitivity From 3-Year Eddy Covariance and Chamber Measurements",
-          "year": 2016,
-          "journal": "Princeton Journal of Pre-Collegiate Research",
+          "id": "dbb84e8bf9f81bfd15d321070028f4fa0e960fbf",
+          "title": "From storage to release: how depth, temperature and texture shape methane emission in a tropical lake",
+          "year": 2026,
+          "journal": "Research Square",
           "authors": [
-            "Britta M. Sorensen",
-            "James T. Nakamura",
-            "Fatou N. Diallo"
+            "Nelson Azevedo Santos Teixeira de Mello",
+            "Elisa Aguiar Porto Viana",
+            "J. Bezerra"
           ],
-          "doi": "10.67698/pjpcr.2026.0050",
-          "url": "https://www.semanticscholar.org/paper/a9655ba192929087dffafa6968535610384ae00f",
+          "doi": "10.21203/rs.3.rs-8833525/v1",
+          "url": "https://www.semanticscholar.org/paper/dbb84e8bf9f81bfd15d321070028f4fa0e960fbf",
+          "citation_count": 0
+        },
+        {
+          "id": "27b089ff331b2396932972e68622ab6bf785bbca",
+          "title": "Inter-lake Variability of Methane Emissions under Different Weather Conditions: A Case Study of Two Thermokarst Lakes in Western Siberia",
+          "year": 2026,
+          "journal": "Russian Meteorology and Hydrology",
+          "authors": [
+            "G. Gavrilov",
+            "V. L. Lomov",
+            "А. А. Усачева"
+          ],
+          "doi": "10.3103/S1068373926110099",
+          "url": "https://www.semanticscholar.org/paper/27b089ff331b2396932972e68622ab6bf785bbca",
+          "citation_count": 0
+        },
+        {
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
+          "year": 2026,
+          "journal": "Environmental Microbiology",
+          "authors": [
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
+          ],
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
           "citation_count": 0
         }
       ],
@@ -143893,7 +143964,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8e650e67a507e70f96564d72742b8079f698a6f5",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "3ed32db03d273a5ae8d7855ed8e0c655c67ae51c",
@@ -143918,73 +143989,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
-          "year": 2026,
-          "journal": "Hydrological Processes",
+          "id": "7b1333d2ebab328232106930668b936fe3eafd4f",
+          "title": "Oxic methane production in shallow productive lakes: linking field and in vitro experimental evidence",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "Sofía Baliña",
+            "M. L. Sánchez",
+            "M. Bižić"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "10.31223/x5ff19",
+          "url": "https://www.semanticscholar.org/paper/7b1333d2ebab328232106930668b936fe3eafd4f",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
+          "id": "9e75101732e8df93e298c060b3e6ce03ecf823cf",
+          "title": "Influence of CO2/CH4 production ratios on the isotope signature of methane",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "PLoS ONE",
           "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
+            "M. Holmes",
+            "A. Slentz",
+            "S. Bosman"
           ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "citation_count": 2
-        },
-        {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
-          ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
+          "doi": "10.1371/journal.pone.0363149",
+          "url": "https://www.semanticscholar.org/paper/9e75101732e8df93e298c060b3e6ce03ecf823cf",
           "citation_count": 0
         },
         {
-          "id": "326b4a1e154df602c22f000dc93e9b54364b0e19",
-          "title": "Thermogenic methane emissions from a glacier‐fed river on the Tibetan Plateau",
+          "id": "2cda5d5ae85f06fff64b24f12ea3890066a7773c",
+          "title": "Methane accumulation in oxic aquatic systems: mechanisms, budgets, and responses to global change",
           "year": 2026,
-          "journal": "Limnology and Oceanography",
+          "journal": "Environmental Reviews",
           "authors": [
-            "Xue-Xue Shang",
-            "C. Mu",
-            "Ji Zhang"
+            "Qing Zhao",
+            "Ming-Ze Sun",
+            "Yu-Ze Xu"
           ],
-          "doi": "10.1002/lno.70520",
-          "url": "https://www.semanticscholar.org/paper/326b4a1e154df602c22f000dc93e9b54364b0e19",
+          "doi": "10.1139/er-2026-0269",
+          "url": "https://www.semanticscholar.org/paper/2cda5d5ae85f06fff64b24f12ea3890066a7773c",
           "citation_count": 0
         },
         {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
+          "id": "4ca293f54fd7d21e2a106a0417e20ee532e72f19",
+          "title": "Abiotic Methane Production Driven by Hydrogen Peroxide Generated during Anoxic-Oxic Transitions in Coastal Sediments.",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Environmental Science and Technology",
           "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
+            "Fei Ye",
+            "Shun-Wen Cai",
+            "Qian-Ying Zhu"
           ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
+          "doi": "10.1021/acs.est.6c09773",
+          "url": "https://www.semanticscholar.org/paper/4ca293f54fd7d21e2a106a0417e20ee532e72f19",
+          "citation_count": 0
+        },
+        {
+          "id": "4386f8a0484b62370fe7d74564697a53c200d242",
+          "title": "Greenhouse gas concentrations in high-Arctic streams in northeast Greenland and their relationships with stream chemistry and catchment characteristics",
+          "year": 2026,
+          "journal": "Biogeochemistry",
+          "authors": [
+            "T. Riis",
+            "J. Tank",
+            "A. Pastor"
+          ],
+          "doi": "10.1007/s10533-026-01397-x",
+          "url": "https://www.semanticscholar.org/paper/4386f8a0484b62370fe7d74564697a53c200d242",
           "citation_count": 0
         }
       ],
@@ -144005,7 +144076,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3ed32db03d273a5ae8d7855ed8e0c655c67ae51c",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "9ed2a4e49395d889c22feaf26b737af346346295",
@@ -144462,48 +144533,6 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "bfb1d0ce2e74f335f5144041f415eef47de30153",
-          "title": "Decoding riverine control of air-sea CO2 flux in the Pearl River Estuary: the dominant role of terrestrial organic matter quantity and stoichiometry.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Si-Yu Zhang",
-            "Liu-Qian Yu",
-            "Zheng Chen"
-          ],
-          "doi": "10.1016/j.watres.2026.127058",
-          "url": "https://www.semanticscholar.org/paper/bfb1d0ce2e74f335f5144041f415eef47de30153",
-          "citation_count": 0
-        },
-        {
-          "id": "f2f73924b415458e20fd836ba307a04fdb7687a8",
-          "title": "Seasonal Variations in Surface CO2 Partial Pressure and Air–Sea CO2 Flux in the Lower Pearl River Estuary Based on High-Resolution Long-Time-Series Buoy Observations",
-          "year": 2026,
-          "journal": "Journal of Marine Science and Engineering",
-          "authors": [
-            "Yu Ma",
-            "Jin-Shan Zhang",
-            "Hong-Liang Li"
-          ],
-          "doi": "10.3390/jmse14201954",
-          "url": "https://www.semanticscholar.org/paper/f2f73924b415458e20fd836ba307a04fdb7687a8",
-          "citation_count": 0
-        },
-        {
-          "id": "a4a0fe1230dcca984536aa52b91466f2341a58f4",
-          "title": "Contrasting high-resolution porewater heavy metal distributions and sediment-water interface fluxes in the Pearl River Estuary and Daya Bay.",
-          "year": 2026,
-          "journal": "Environmental Pollution",
-          "authors": [
-            "Kai-Fang Ding",
-            "Man-Hua Luo",
-            "Yun-He Zhang"
-          ],
-          "doi": "10.1016/j.envpol.2026.129396",
-          "url": "https://www.semanticscholar.org/paper/a4a0fe1230dcca984536aa52b91466f2341a58f4",
-          "citation_count": 0
-        },
-        {
           "id": "b56c19147b4608550f9141aa92482eaf7ca43f0a",
           "title": "Contrasting Controls on Air–Sea CO\n 2\n Fluxes in the Pearl River Estuary and Adjacent Coastal Waters Under Typhoon Intensification and Track Shifts: A Modeling Study",
           "year": 2026,
@@ -144518,17 +144547,59 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "2c91cfe6c2347a21dd869e8b13098305b4b86f13",
-          "title": "Relative Resistance of Estuarine Dimethyl Sulfide Production to Ocean Acidification in the Yangtze River Estuary",
+          "id": "6533ed06f6fb115833f688492f1a28c005042d98",
+          "title": "Magnitudes of carbon sequestration offsets by CH4 emission in restored Kandelia obovata mangrove ecosystems in a subtropical estuary.",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Oceans",
+          "journal": "Environmental Research",
           "authors": [
-            "Qian-Yao Ma",
-            "Jun-Qi Yang",
-            "Chen Chen"
+            "Chuan Tong",
+            "Zhi-Hua Feng",
+            "Yi-Xuan Yu"
           ],
-          "doi": "10.1029/2026jc024506",
-          "url": "https://www.semanticscholar.org/paper/2c91cfe6c2347a21dd869e8b13098305b4b86f13",
+          "doi": "10.1016/j.envres.2026.126211",
+          "url": "https://www.semanticscholar.org/paper/6533ed06f6fb115833f688492f1a28c005042d98",
+          "citation_count": 0
+        },
+        {
+          "id": "245623635ad78a9576c64363cc42b8f191d8d351",
+          "title": "Distributions, transport and environmental effects of BTEX along the Pearl River-estuary-ocean continuum.",
+          "year": 2026,
+          "journal": "Environmental Pollution",
+          "authors": [
+            "Jian Wang",
+            "Jia-Wei Zhang",
+            "Hao Qiao"
+          ],
+          "doi": "10.1016/j.envpol.2026.129428",
+          "url": "https://www.semanticscholar.org/paper/245623635ad78a9576c64363cc42b8f191d8d351",
+          "citation_count": 0
+        },
+        {
+          "id": "011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "title": "Daytime Photosynthesis Reshapes the Carbon Emission Pattern of a Regulated Reservoir Water-Level Fluctuation Zone",
+          "year": 2026,
+          "journal": "Atmosphere",
+          "authors": [
+            "Han-Xiao He",
+            "Yu-Chun Wang",
+            "Shan-Ze Li"
+          ],
+          "doi": "10.3390/atmos17111069",
+          "url": "https://www.semanticscholar.org/paper/011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "citation_count": 0
+        },
+        {
+          "id": "6447dea4fc6c095eb39730d363b73908ed3d7419",
+          "title": "Methane and nitrous oxide concentrations and sea–air fluxes in western Long Island Sound, a eutrophic urban estuary: Hourly to seasonal variability",
+          "year": 2026,
+          "journal": "Elem Sci Anth",
+          "authors": [
+            "C. Manning",
+            "Anagha Payyambally",
+            "J. Mottram"
+          ],
+          "doi": "10.1525/elementa.2026.00025",
+          "url": "https://www.semanticscholar.org/paper/6447dea4fc6c095eb39730d363b73908ed3d7419",
           "citation_count": 0
         }
       ],
@@ -144552,7 +144623,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ba41d1fa664f5e50b6139d018429645b769f6683",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "891a6bb2370715a0405345b470dddfd0c30fdc99",
@@ -145602,73 +145673,74 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "cfa628514c60f459e0f40fe399dd091fc032de55",
-          "title": "Short-term spatial variability in intertidal primary production and respiration during the tidal cycle, and resulting carbon budgets in the Authie estuary (France)",
+          "id": "3558e039c458ef5ec4f2ccafeb572aa6efc47fde",
+          "title": "Diel and Seasonal Variation in Surface‐Water CO2 Partial Pressure in an Agricultural Reservoir in Japan",
           "year": 2026,
-          "journal": "Journal of Soils and Sediments",
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "C. Décultot",
-            "N. Chevalier",
-            "G. Duong"
+            "Naoya Miyashita",
+            "Gen Yamamoto",
+            "Ayaka Sakabe"
           ],
-          "doi": "10.1007/s11368-026-04595-0",
-          "url": "https://www.semanticscholar.org/paper/cfa628514c60f459e0f40fe399dd091fc032de55",
+          "doi": "10.1029/2026JG009684",
+          "url": "https://www.semanticscholar.org/paper/3558e039c458ef5ec4f2ccafeb572aa6efc47fde",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
-          "year": 2026,
-          "journal": "Nature Communications",
-          "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
-          ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "citation_count": 2
-        },
-        {
-          "id": "3aaae99c4f6b87131d075c057f43b02c0be39263",
-          "title": "Arctic Lake Metabolism in Late Winter",
-          "year": 2026,
-          "journal": "Water Resources Research",
-          "authors": [
-            "Ezgi Aşırok",
-            "G. Kirillin"
-          ],
-          "doi": "10.1029/2026WR043491",
-          "url": "https://www.semanticscholar.org/paper/3aaae99c4f6b87131d075c057f43b02c0be39263",
-          "citation_count": 0
-        },
-        {
-          "id": "a4f568a7fecb6f2b609abae4232af29449c5fbeb",
-          "title": "Limited Diel Variability of Greenhouse Gases, Carbon and ~60 Major and Trace Solutes in Humic Northern Peatland Headwaters",
-          "year": 2026,
-          "journal": "Aquatic geochemistry",
-          "authors": [
-            "A. Chupakov",
-            "N. S. Trudova",
-            "S. D. Prasolov"
-          ],
-          "doi": "10.1007/s10498-026-09443-8",
-          "url": "https://www.semanticscholar.org/paper/a4f568a7fecb6f2b609abae4232af29449c5fbeb",
-          "citation_count": 0
-        },
-        {
-          "id": "1eecd5917ab841a4efa342a8ed01fc78aa1fe832",
-          "title": "The Alkalinity Blue Carbon Pump: Tidal pumping drives long-term CO₂ sequestration as alkalinity in salt marshes",
+          "id": "1720e5b57f7b6c8ce1da700731c5997811cf0fc0",
+          "title": "Spatio-temporal variation of benthic greenhouse gas fluxes in littoral ecosystems",
           "year": null,
           "journal": "",
           "authors": [
-            "Paul Kanfer",
-            "Céline Charbonnier",
-            "S. Schmidt"
+            "Janina Pykäri",
+            "N. Geilfus",
+            "L. Virta"
           ],
           "doi": "",
-          "url": "https://www.semanticscholar.org/paper/1eecd5917ab841a4efa342a8ed01fc78aa1fe832",
+          "url": "https://www.semanticscholar.org/paper/1720e5b57f7b6c8ce1da700731c5997811cf0fc0",
           "citation_count": 0
+        },
+        {
+          "id": "011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "title": "Daytime Photosynthesis Reshapes the Carbon Emission Pattern of a Regulated Reservoir Water-Level Fluctuation Zone",
+          "year": 2026,
+          "journal": "Atmosphere",
+          "authors": [
+            "Han-Xiao He",
+            "Yu-Chun Wang",
+            "Shan-Ze Li"
+          ],
+          "doi": "10.3390/atmos17111069",
+          "url": "https://www.semanticscholar.org/paper/011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "citation_count": 0
+        },
+        {
+          "id": "3b642a50cfd814e7b15c57222d654061b0ceaa61",
+          "title": "Thermal Stratification Rather than External Loading Governs CO2 Dynamics in a Deep Canyon-Shaped Karst Reservoir, Southwest China",
+          "year": 2026,
+          "journal": "Applied Sciences",
+          "authors": [
+            "Xin-Yue Zhang",
+            "Cui Wang",
+            "Zhong-Fa Zhou"
+          ],
+          "doi": "10.3390/app162412410",
+          "url": "https://www.semanticscholar.org/paper/3b642a50cfd814e7b15c57222d654061b0ceaa61",
+          "citation_count": 0
+        },
+        {
+          "id": "e5a1625e5b23e965bf16ffcac1be86914355ada5",
+          "title": "Large-scale assessment of oxic methane production in lakes using an isotopic mass balance approach",
+          "year": 2025,
+          "journal": "Research Square",
+          "authors": [
+            "Jihyeon Kim",
+            "B. Cremella",
+            "Y. Huot"
+          ],
+          "doi": "10.21203/rs.3.rs-7889423/v1",
+          "url": "https://www.semanticscholar.org/paper/e5a1625e5b23e965bf16ffcac1be86914355ada5",
+          "citation_count": 2
         }
       ],
       "fields_of_study": [
@@ -145690,7 +145762,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e17efb21099eb464f429af7820cf5cc18fae66e5",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2018",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "78fa7a6512d947e71a8b49f550c4d1b6ae287658",
@@ -145718,16 +145790,30 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "title": "Carbon Balance and Sink Capacity of the Zeya Boreal Reservoir as a Natural-Technogenic Ecosystem",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Safety of technogenic and natural systems",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "A. S. Kraevoy",
+            "M. Ivanov"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.23947/2541-9129-2026-10-4-363-371",
+          "url": "https://www.semanticscholar.org/paper/c39eb4ac167335e1f1844fc68a4da5d755579ff9",
+          "citation_count": 0
+        },
+        {
+          "id": "9a81ec05d5acb361b50ee7576fe5ce744c22272d",
+          "title": "Anoxic Bottom Waters of Lakes are Global Hotspots of Methane and Carbon Dioxide Accumulation",
+          "year": 2026,
+          "journal": "Global Biogeochemical Cycles",
+          "authors": [
+            "A. Lewis",
+            "Joseph S. Rabaey",
+            "K. Attermeyer"
+          ],
+          "doi": "10.1029/2026gb009106",
+          "url": "https://www.semanticscholar.org/paper/9a81ec05d5acb361b50ee7576fe5ce744c22272d",
           "citation_count": 0
         },
         {
@@ -145745,45 +145831,30 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "dca8aba16506309f81a0ffb5defb21bf280137fe",
-          "title": "Understanding and reducing methane emissions: insights into anthropogenic, natural sources, and novel mitigation techniques",
+          "id": "73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "title": "Nine Years of Persistent Seasonality of Methane Emissions From a Small Lake: Evidence for the Roles of Oxygen, Temperature, and Atmospheric Pressure",
           "year": 2026,
-          "journal": "Environmental Sustainability",
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "F. Rahayu",
-            "P. D. Riajaya",
-            "Z. Arifin"
+            "M. Helbig",
+            "Mark O. Gessner",
+            "H. Grossart"
           ],
-          "doi": "10.1007/s42398-026-00477-w",
-          "url": "https://www.semanticscholar.org/paper/dca8aba16506309f81a0ffb5defb21bf280137fe",
+          "doi": "10.1029/2026gb009456",
+          "url": "https://www.semanticscholar.org/paper/73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
           "citation_count": 0
         },
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
+          "id": "99bb121993983ca60f906a197ee54f1d9e668199",
+          "title": "Hydrological and biogeochemical drivers of CO2, CH4 and N2O in a tropical eutrophic estuary (Cochin, India)",
           "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "journal": "Discover Oceans",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
+            "S. Valliyodan",
+            "G. M. Gupta"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "citation_count": 0
-        },
-        {
-          "id": "7613a827b8d457c3963054e68d38dbb5b38d23c8",
-          "title": "MICROBIAL DRIVERS OF SEDIMENT CARBON CYCLING IN MANGROVES UNDER ENVIRONMENTAL STRESS: A REVIEW",
-          "year": 2026,
-          "journal": "Applied Ecology and Environmental Research",
-          "authors": [
-            "S. O. Afriyie",
-            "W. S. Aqma",
-            "N. H. Hazrin-Chong"
-          ],
-          "doi": "10.15666/aeer/2404_88998921",
-          "url": "https://www.semanticscholar.org/paper/7613a827b8d457c3963054e68d38dbb5b38d23c8",
+          "doi": "10.1007/s44289-026-00198-2",
+          "url": "https://www.semanticscholar.org/paper/99bb121993983ca60f906a197ee54f1d9e668199",
           "citation_count": 0
         }
       ],
@@ -145803,7 +145874,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/78fa7a6512d947e71a8b49f550c4d1b6ae287658",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2018",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "baad7356554d4828098d1c04e1cdf830af9cf772",
@@ -146007,7 +146078,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c2983b9d2baf2b65af87c396fcc968fa2eb0be32",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "93a555078eabb42db2c34c7b1858253812e7de05",
@@ -146219,7 +146290,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2a5a0c587b41027eeb304ea399a3c1496ffcc656",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "e7c6044e25cd92b1226c2833ec91518398ca4ebc",
@@ -146258,7 +146329,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e7c6044e25cd92b1226c2833ec91518398ca4ebc",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "adca167fff7a8fd64f7040ebf221ef8c3f7129d5",
@@ -146445,74 +146516,74 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "27b089ff331b2396932972e68622ab6bf785bbca",
+          "title": "Inter-lake Variability of Methane Emissions under Different Weather Conditions: A Case Study of Two Thermokarst Lakes in Western Siberia",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Russian Meteorology and Hydrology",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
+            "G. Gavrilov",
+            "V. L. Lomov",
+            "А. А. Усачева"
           ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
+          "doi": "10.3103/S1068373926110099",
+          "url": "https://www.semanticscholar.org/paper/27b089ff331b2396932972e68622ab6bf785bbca",
           "citation_count": 0
         },
         {
-          "id": "b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
-          "title": "CO2 and CH4 fluxes from monomictic volcanic lakes in a remote oceanic island: Flores island case study (Azores)",
+          "id": "f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "title": "Towards a process-based estimation of global lake methane emissions using LAKE2.6",
           "year": 2026,
-          "journal": "Environmental Earth Sciences",
+          "journal": "EGUsphere",
           "authors": [
-            "L. Ferreira",
-            "César Andrade",
-            "J. V. Cruz"
+            "Xin-Yu Li",
+            "S. Peng",
+            "V. Stepanenko"
           ],
-          "doi": "10.1007/s12665-026-13139-1",
-          "url": "https://www.semanticscholar.org/paper/b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
+          "doi": "10.5194/egusphere-2026-2349",
+          "url": "https://www.semanticscholar.org/paper/f2896da61afb2bb192852ce6dee8475e1af3658d",
           "citation_count": 0
         },
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
-          "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "id": "f96d23fadd629e215dcd1a2c8b43866a14dd829e",
+          "title": "A One-dimensional Ecosystem Model Accurately Predicts Multiple Pathways of Methane Emissions with Constrained Uncertainty",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
+            "K. Kurucz",
+            "C. Carey",
+            "P. Huang"
           ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
+          "doi": "10.22541/essoar.176401846.61827018/v1",
+          "url": "https://www.semanticscholar.org/paper/f96d23fadd629e215dcd1a2c8b43866a14dd829e",
           "citation_count": 0
         },
         {
-          "id": "c3335d91ac550909223e0abe9ee146807ce1a362",
-          "title": "Spatiotemporal heterogeneity and driving mechanisms of diffusive methane (CH4) emission at the sediment-water interface of freshwater aquaculture ponds",
-          "year": 2026,
-          "journal": "Journal of Soils and Sediments",
+          "id": "e7691f5db209435b04fa9f36daab7745c364ac81",
+          "title": "Comment on bg-2022-240",
+          "year": 2023,
+          "journal": "",
           "authors": [
-            "Chao Han",
-            "Yang Bai",
-            "Rong-Fei Zhang"
+            "Zoé Rehder",
+            "T. Kleinen",
+            "L. Kutzbach"
           ],
-          "doi": "10.1007/s11368-026-04597-y",
-          "url": "https://www.semanticscholar.org/paper/c3335d91ac550909223e0abe9ee146807ce1a362",
+          "doi": "10.5194/bg-2022-240-rc1",
+          "url": "https://www.semanticscholar.org/paper/e7691f5db209435b04fa9f36daab7745c364ac81",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
-          "year": 2026,
-          "journal": "Nature Communications",
+          "id": "f3750d70091129b9c6cb69e6884cf8872a325da1",
+          "title": "Diurnal patterns in methane fluxes vary along a boreal hydrological gradient",
+          "year": null,
+          "journal": "",
           "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
+            "K. Jentzsch",
+            "L. van Delden",
+            "Anna Höse"
           ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "citation_count": 2
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/f3750d70091129b9c6cb69e6884cf8872a325da1",
+          "citation_count": 0
         }
       ],
       "fields_of_study": [
@@ -146531,7 +146602,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bc7d796953e3698e67c0d30d3c93d0e3730cf597",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2017",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "64fa8d45882047c629a7dcf086149601b20fec6b",
@@ -146619,31 +146690,17 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "0ed3c41e95e5861fa0dacb8974a03e3b4a0a5b43",
-          "title": "Depth-stratified boreal peatland microbiomes reveal recurring community organization and methane-cycling potential",
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
           "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
+          "journal": "Environmental Microbiology",
           "authors": [
-            "Tong Liu",
-            "Jacob Smeds",
-            "M. Nilsson"
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
           ],
-          "doi": "10.1093/femsec/fiag111",
-          "url": "https://www.semanticscholar.org/paper/0ed3c41e95e5861fa0dacb8974a03e3b4a0a5b43",
-          "citation_count": 0
-        },
-        {
-          "id": "fb11aa9b704e7b1bfd2ce449949e56d9fd419441",
-          "title": "Archaeal methanogenesis in a deep terrestrial aquifer driven by Methanothermobacter tomskensis sp. nov.",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
-          "authors": [
-            "V. Trubitsyn",
-            "I. Rusanov",
-            "V. Rechkina"
-          ],
-          "doi": "10.3389/fmicb.2026.1973590",
-          "url": "https://www.semanticscholar.org/paper/fb11aa9b704e7b1bfd2ce449949e56d9fd419441",
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
           "citation_count": 0
         },
         {
@@ -146661,17 +146718,31 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "40586b60b0062aa6c1eefa863a2fda2e8792fbb1",
-          "title": "Layer-specific microbial community structures in the meromictic lake, Lake Suigetsu, unveiled by 16S rRNA gene amplicon and metagenomic analyses",
+          "id": "b4613fb64316426c898bcf7537a0cc2e22cc0563",
+          "title": "Reclamation of wetlands into aquaculture ponds alters community structure of methanogenic archaea and associated methanogenic pathways along China's east coast.",
           "year": 2026,
-          "journal": "Limnology",
+          "journal": "Environmental Research",
           "authors": [
-            "Jota Suzuki",
-            "Yoshinari Imaura",
-            "Takafumi Kataoka"
+            "Yao Song",
+            "Wei-Qi Wang",
+            "Wang-Ting Yang"
           ],
-          "doi": "10.1007/s10201-026-00861-9",
-          "url": "https://www.semanticscholar.org/paper/40586b60b0062aa6c1eefa863a2fda2e8792fbb1",
+          "doi": "10.1016/j.envres.2026.126276",
+          "url": "https://www.semanticscholar.org/paper/b4613fb64316426c898bcf7537a0cc2e22cc0563",
+          "citation_count": 0
+        },
+        {
+          "id": "bf6f152906ff3a4d51265fd099d199299a3c74b6",
+          "title": "Depth-Related Differentiation of Archaeal and Bacterial Communities Across Hydrate-Associated Sediments in the Qiongdongnan Basin, South China Sea",
+          "year": 2026,
+          "journal": "Journal of Marine Science and Engineering",
+          "authors": [
+            "Wei-Lin Yuan",
+            "Wen-Shu Jiang",
+            "Yao-Yao Lv"
+          ],
+          "doi": "10.3390/jmse14242432",
+          "url": "https://www.semanticscholar.org/paper/bf6f152906ff3a4d51265fd099d199299a3c74b6",
           "citation_count": 0
         }
       ],
@@ -146695,7 +146766,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/64fa8d45882047c629a7dcf086149601b20fec6b",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2017",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "c69417b97ce539e8bcdfc719663d9d8b1a253db6",
@@ -147056,7 +147127,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2f667812fab4093ed9848f1238de40135d8339ab",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2017",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "5395130ffb2512e23e316bafc3ee4ee4afc054ca",
@@ -147077,8 +147148,8 @@ window.PAPER_TRACKER_DATA = {
       "publication_date": "2016-11-01",
       "abstract": "The economic viability of Carbon Capture and Sequestration (CCS) as a means of mitigating CO2 emissions is significantly dependent on the minimisation of costs associated with the compression and transportation of the captured CO2. This paper describes the development and application of a detailed thermodynamic model to compute and compare power requirements for various multistage compression strategies for CO2 streams containing typical impurities originating from various capture technologies associated with industrial and power emission sectors. The compression options examined include conventional multistage integrally geared centrifugal compressors, supersonic shockwave compressors and multistage compression combined with subcritical liquefaction and pumping. In order to estimate the power demand for inter-stage cooling and liquefaction a thermodynamic model based on Carnot refrigeration cycle is applied. The study shows that for all the compression options examined, the compression power reduces with the increase in the purity of the CO2 stream, while the inter-stage cooling duty is predicted to be significantly higher than the compression power demand. For CO2 streams carrying less than 5% impurities, multistage compression combined with liquefaction and subsequent pumping from ca 62 bar pressure can offer higher efficiency than conventional gas-phase compression. In the case of a raw/dehumidified oxy-fuel CO2 stream of ca 85% purity, subcritical liquefaction at 62 bar pressure is shown to increase the cooling duty by ca 50% as compared to pure CO2.",
       "url": "https://www.semanticscholar.org/paper/5395130ffb2512e23e316bafc3ee4ee4afc054ca",
-      "pdf_url": "http://eprints.whiterose.ac.uk/108140/2/CO2%20Compression_preprint_withDOI.pdf",
-      "citation_count": 49,
+      "pdf_url": "https://eprints.whiterose.ac.uk/108140/2/CO2%20Compression_preprint_withDOI.pdf",
+      "citation_count": 51,
       "influential_citation_count": 0,
       "reference_count": 52,
       "references": [],
@@ -147165,7 +147236,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5395130ffb2512e23e316bafc3ee4ee4afc054ca",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
     },
     {
@@ -147361,6 +147432,20 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
+          "id": "0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "title": "Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw",
+          "year": 2026,
+          "journal": "Environmental Microbiology",
+          "authors": [
+            "Arthur Szylit",
+            "L. Jardillier",
+            "M. Barret"
+          ],
+          "doi": "10.1111/1462-2920.70507",
+          "url": "https://www.semanticscholar.org/paper/0d48f0d1e9c300aeb9ce1e2adddbc66b10f02e89",
+          "citation_count": 0
+        },
+        {
           "id": "30253fea045d4e5b64c3c39b7a8501022e521311",
           "title": "Wetland microbiomes: diversity, biogeochemical functions, climate feedbacks, and emerging frontiers",
           "year": 2026,
@@ -147375,59 +147460,45 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "c3335d91ac550909223e0abe9ee146807ce1a362",
-          "title": "Spatiotemporal heterogeneity and driving mechanisms of diffusive methane (CH4) emission at the sediment-water interface of freshwater aquaculture ponds",
+          "id": "22162dc4515a5def8c3a357c9d0a4486f66a3392",
+          "title": "Distinct Methane-Cycling Pathways Drive Variable Surface Flux in Freshwater Wetlands",
           "year": 2026,
-          "journal": "Journal of Soils and Sediments",
+          "journal": "Environmental Science and Technology",
           "authors": [
-            "Chao Han",
-            "Yang Bai",
-            "Rong-Fei Zhang"
+            "Emily K. Bechtold",
+            "J. Villa",
+            "Sheel Bansal"
           ],
-          "doi": "10.1007/s11368-026-04597-y",
-          "url": "https://www.semanticscholar.org/paper/c3335d91ac550909223e0abe9ee146807ce1a362",
+          "doi": "10.1021/acs.est.6c09462",
+          "url": "https://www.semanticscholar.org/paper/22162dc4515a5def8c3a357c9d0a4486f66a3392",
           "citation_count": 0
         },
         {
-          "id": "b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
-          "title": "CO2 and CH4 fluxes from monomictic volcanic lakes in a remote oceanic island: Flores island case study (Azores)",
+          "id": "aa96f679a8e0b8c37599238bbd3d01aa28ce14ec",
+          "title": "Seasonal greenhouse gas flux limits the blue carbon potential of intertidal seagrass",
           "year": 2026,
-          "journal": "Environmental Earth Sciences",
+          "journal": "Research Square",
           "authors": [
-            "L. Ferreira",
-            "César Andrade",
-            "J. V. Cruz"
+            "Alice Malcolm-McKay",
+            "A. Cavanagh",
+            "D. R. Clark"
           ],
-          "doi": "10.1007/s12665-026-13139-1",
-          "url": "https://www.semanticscholar.org/paper/b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
+          "doi": "10.21203/rs.3.rs-10047892/v1",
+          "url": "https://www.semanticscholar.org/paper/aa96f679a8e0b8c37599238bbd3d01aa28ce14ec",
           "citation_count": 0
         },
         {
-          "id": "8b03513350bac1d0b81e65bfbb1ef51616a6c239",
-          "title": "Linking sea–air and benthic methane ﬂuxes across seasons in a tropical seagrass meadow of Taiwan",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "Hsiao-Chun Tseng",
-            "Agnes Sonya",
-            "Mei Sarah Lumban Gaol"
-          ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/8b03513350bac1d0b81e65bfbb1ef51616a6c239",
-          "citation_count": 0
-        },
-        {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "002e7a64bb26031b57c6343b74f707346459a53f",
+          "title": "Divergent methane production and microbial community responses to carbon enrichment in freshwater wetland sediments",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "bioRxiv",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
+            "Julia Ghantous",
+            "Hassan Azaizah",
+            "Elad Levintal"
           ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
+          "doi": "10.64898/2026.11.10.765651",
+          "url": "https://www.semanticscholar.org/paper/002e7a64bb26031b57c6343b74f707346459a53f",
           "citation_count": 0
         }
       ],
@@ -147446,7 +147517,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1f73ee5bf7aa61bbb3eb75ed137eb098cc557399",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "076c2aabf70055fa59591b5a9ec7a7acdd823b9e",
@@ -148145,7 +148216,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3fd756deab141ee8451ccab0174a8ecdb9fa7f27",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "e7cfee9424287915f6a493933ea4d76dce528107",
@@ -148220,70 +148291,73 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "1f838f5354b11552b14781c414624aaa196dac27",
+          "title": "Quantifying Greenhouse Gas Emission Connectivity in River‐Reservoir Systems Formed by Anthropogenic Damming: A Novel Index Framework and Mechanistic Drivers",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Water Resources Research",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "Yuan-Yuan Wang",
+            "Jian-Ming Zhang",
+            "Y. Wang"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.1029/2026wr044518",
+          "url": "https://www.semanticscholar.org/paper/1f838f5354b11552b14781c414624aaa196dac27",
           "citation_count": 0
         },
         {
-          "id": "cf5d4d2d06bab1062d88fa2600ce78ac8cf703eb",
-          "title": "Physicochemical and microbial regulators of contrasting diffusive greenhouse gas fluxes in Danjiangkou Reservoir.",
+          "id": "4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "title": "Divergent spatial controls on CO2 and CH4 emissions from lakes and reservoirs in China: insights from a national-scale meta-analysis.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Jia-Xing Li",
+            "Qing-Liang Liu",
+            "Yong-Nan Zhu"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131428",
+          "url": "https://www.semanticscholar.org/paper/4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "citation_count": 0
+        },
+        {
+          "id": "83190896c6b69937847d01fcc87353b247f32567",
+          "title": "Urbanization alters diel and seasonal dynamics of greenhouse gas emissions from mountainous streams: the regulatory role of wastewater discharge.",
           "year": 2026,
           "journal": "Environmental Research",
           "authors": [
-            "Hao-Yang Dong",
-            "Yu-Ying Li",
-            "Parezat Aziz"
+            "Ting-Ting Liu",
+            "Xi Bai",
+            "Yue-Wei Zhang"
           ],
-          "doi": "10.1016/j.envres.2026.125819",
-          "url": "https://www.semanticscholar.org/paper/cf5d4d2d06bab1062d88fa2600ce78ac8cf703eb",
+          "doi": "10.1016/j.envres.2026.126411",
+          "url": "https://www.semanticscholar.org/paper/83190896c6b69937847d01fcc87353b247f32567",
           "citation_count": 0
         },
         {
-          "id": "197bc286b4063bffde5e9b8d4f81758237ea036d",
-          "title": "Impacts of grazing on greenhouse gas emissions from high elevation páramo peatlands.",
+          "id": "923a0eaf2582a8f684d1c65b8597d286e7c5031c",
+          "title": "A Comprehensive Methane Budget for Three Young Boreal Hydroelectric Reservoirs in Québec, Canada",
           "year": 2026,
-          "journal": "Ecological Applications",
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "M. Hough",
-            "R. Jaramillo",
-            "Segundo Chimbolema"
+            "P. Barbosa",
+            "Masumi Stadler",
+            "Felipe Rust"
           ],
-          "doi": "10.1002/eap.70313",
-          "url": "https://www.semanticscholar.org/paper/197bc286b4063bffde5e9b8d4f81758237ea036d",
+          "doi": "10.1029/2026jg009959",
+          "url": "https://www.semanticscholar.org/paper/923a0eaf2582a8f684d1c65b8597d286e7c5031c",
           "citation_count": 0
         },
         {
-          "id": "ff3fae9d7cddfdebb63497035ed7fe3318fb4993",
-          "title": "Effects of Greenhouse Gas Emissions on Climate Change and Animal Productivity and the Use of Radioisotopes to Measure it: A Review",
+          "id": "8fe78c92628dcaedc3fdee2c6c482de996c946ea",
+          "title": "Greenhouse gas emissions and carbon burial from irrigation canals and reservoirs",
           "year": 2026,
-          "journal": "Journal of Animal Biology and Therapeutics",
+          "journal": "Environmental Research Communications",
           "authors": [
-            "Alsaied Alnaimy Mostafa Habeeb"
+            "J. Webb",
+            "Hayley Dryza",
+            "David T. Dodemaide"
           ],
-          "doi": "10.64189/abt.26706",
-          "url": "https://www.semanticscholar.org/paper/ff3fae9d7cddfdebb63497035ed7fe3318fb4993",
-          "citation_count": 0
-        },
-        {
-          "id": "5af5f4d96681c0d30f7e662a39d712c5e426ef4a",
-          "title": "Flooding‐Driven Greenhouse Gas Emissions From Global Upland Croplands",
-          "year": 2026,
-          "journal": "Advancement of science",
-          "authors": [
-            "Shui-Lian Bi",
-            "Zhi-Feng Yan",
-            "Zheng-Kui Ge"
-          ],
-          "doi": "10.1002/advs.78387",
-          "url": "https://www.semanticscholar.org/paper/5af5f4d96681c0d30f7e662a39d712c5e426ef4a",
+          "doi": "10.1088/2515-7620/aecca5",
+          "url": "https://www.semanticscholar.org/paper/8fe78c92628dcaedc3fdee2c6c482de996c946ea",
           "citation_count": 0
         }
       ],
@@ -148308,7 +148382,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e7cfee9424287915f6a493933ea4d76dce528107",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "fdd410591ce07c51687d9e40a80750cc155cf764",
@@ -148802,7 +148876,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/83598b6128df5b23ddaea8ab9ffd81108f3533d9",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-24T02:16:29.406319+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "f917d24da52479f8217616b663868d96d9351762",
@@ -149386,72 +149460,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "2f139bd097c22c57354585e8b448cc200b9f1664",
-          "title": "Significant sunlight-driven methane production at the wetland sediment-water interface.",
+          "id": "2593e3f64aa4113614f2578e6e71a2146699810f",
+          "title": "Biogeochemical Responses of Rwandan Wetland Rice Soils to Flooding: Implications for Nutrient Management and Methane Emissions",
           "year": 2026,
-          "journal": "Water Research",
+          "journal": "Jurnal Teknik Pertanian Lampung (Journal of Agricultural Engineering)",
           "authors": [
-            "Bin-Bin Wu",
-            "Jing-Yi Wang",
-            "Yu Yao"
+            "Alphonse Niyigena",
+            "K. Emmanuel",
+            "Joseline Iradukunda"
           ],
-          "doi": "10.1016/j.watres.2026.127049",
-          "url": "https://www.semanticscholar.org/paper/2f139bd097c22c57354585e8b448cc200b9f1664",
+          "doi": "10.23960/jtepl.v15i5.1832-1846",
+          "url": "https://www.semanticscholar.org/paper/2593e3f64aa4113614f2578e6e71a2146699810f",
           "citation_count": 0
         },
         {
-          "id": "2a6d6c00a0dbb1202e3f32002fc40779e8dbabea",
-          "title": "Climate warming enhances aerobic methane emissions from invasive Raphidiopsis raciborskii blooms.",
+          "id": "fff5bb0bf65b647c9ba17966a277602b80932bcc",
+          "title": "Nitrous Oxide and Methane in the Changjiang Estuary During Autumn",
           "year": 2026,
-          "journal": "Water Research",
+          "journal": "Journal of Marine Science and Engineering",
           "authors": [
-            "Teng Zhao",
-            "Yu-Cen Wang",
-            "Man-Ling Gou"
+            "Kai-Ge Zhang",
+            "Xin Chen",
+            "Hao-Bo Zhuang"
           ],
-          "doi": "10.1016/j.watres.2026.127057",
-          "url": "https://www.semanticscholar.org/paper/2a6d6c00a0dbb1202e3f32002fc40779e8dbabea",
+          "doi": "10.3390/jmse14232360",
+          "url": "https://www.semanticscholar.org/paper/fff5bb0bf65b647c9ba17966a277602b80932bcc",
           "citation_count": 0
         },
         {
-          "id": "94a8c8b957ca06a6ff7a75eca3aceceefe5ce058",
-          "title": "Dynamic Hydroclimate Fuels Cryptic Sulfur Cycling and Iron and Carbon Impacts in Wetlands",
+          "id": "6447dea4fc6c095eb39730d363b73908ed3d7419",
+          "title": "Methane and nitrous oxide concentrations and sea–air fluxes in western Long Island Sound, a eutrophic urban estuary: Hourly to seasonal variability",
           "year": 2026,
-          "journal": "Water Resources Research",
+          "journal": "Elem Sci Anth",
           "authors": [
-            "Zi-Xuan Chen",
-            "S. Srivastava",
-            "C. Rosenfeld"
+            "C. Manning",
+            "Anagha Payyambally",
+            "J. Mottram"
           ],
-          "doi": "10.1029/2026wr044044",
-          "url": "https://www.semanticscholar.org/paper/94a8c8b957ca06a6ff7a75eca3aceceefe5ce058",
+          "doi": "10.1525/elementa.2026.00025",
+          "url": "https://www.semanticscholar.org/paper/6447dea4fc6c095eb39730d363b73908ed3d7419",
           "citation_count": 0
         },
         {
-          "id": "2c91cfe6c2347a21dd869e8b13098305b4b86f13",
-          "title": "Relative Resistance of Estuarine Dimethyl Sulfide Production to Ocean Acidification in the Yangtze River Estuary",
+          "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Oceans",
+          "journal": "Environmental Research",
           "authors": [
-            "Qian-Yao Ma",
-            "Jun-Qi Yang",
-            "Chen Chen"
+            "S. K. Nayak",
+            "P. Bhattacharyya",
+            "C. Pradhan"
           ],
-          "doi": "10.1029/2026jc024506",
-          "url": "https://www.semanticscholar.org/paper/2c91cfe6c2347a21dd869e8b13098305b4b86f13",
+          "doi": "10.1016/j.envres.2026.126224",
+          "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
           "citation_count": 0
         },
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
-          "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "id": "7b1333d2ebab328232106930668b936fe3eafd4f",
+          "title": "Oxic methane production in shallow productive lakes: linking field and in vitro experimental evidence",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "Sofía Baliña",
+            "M. L. Sánchez",
+            "M. Bižić"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.31223/x5ff19",
+          "url": "https://www.semanticscholar.org/paper/7b1333d2ebab328232106930668b936fe3eafd4f",
           "citation_count": 0
         }
       ],
@@ -149470,7 +149545,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5bbe4760fd7c4fad9cb1657c1ab208e49785c525",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "632ef3d195979046fd23eb0b4824e1cec09c56ad",
@@ -149502,72 +149577,73 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "2593e3f64aa4113614f2578e6e71a2146699810f",
-          "title": "Biogeochemical Responses of Rwandan Wetland Rice Soils to Flooding: Implications for Nutrient Management and Methane Emissions",
+          "id": "7374898e7bef361923f4695bf81eede97ab0eeb6",
+          "title": "Coordinated methane flux measurements from northern lakes by the SITES Water program – open data that reveals patterns among lakes and years",
           "year": 2026,
-          "journal": "Jurnal Teknik Pertanian Lampung (Journal of Agricultural Engineering)",
+          "journal": "Earth System Science Data",
           "authors": [
-            "Alphonse Niyigena",
-            "K. Emmanuel",
-            "Joseline Iradukunda"
+            "D. Bastviken",
+            "B. Denfeld",
+            "Holger Villwock"
           ],
-          "doi": "10.23960/jtepl.v15i5.1832-1846",
-          "url": "https://www.semanticscholar.org/paper/2593e3f64aa4113614f2578e6e71a2146699810f",
+          "doi": "10.5194/essd-18-9479-2026",
+          "url": "https://www.semanticscholar.org/paper/7374898e7bef361923f4695bf81eede97ab0eeb6",
           "citation_count": 0
         },
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
+          "id": "73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
+          "title": "Nine Years of Persistent Seasonality of Methane Emissions From a Small Lake: Evidence for the Roles of Oxygen, Temperature, and Atmospheric Pressure",
           "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
+            "M. Helbig",
+            "Mark O. Gessner",
+            "H. Grossart"
           ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
+          "doi": "10.1029/2026gb009456",
+          "url": "https://www.semanticscholar.org/paper/73ceb48e29d6b7cbce146f3b9a3ad7ae1293b6f1",
           "citation_count": 0
         },
         {
-          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
-          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
+          "id": "49bccb1ef7758aff91d3cd9b8444f28206666d5f",
+          "title": "Diel variability in greenhouse gas fluxes from a Typha-dominated treatment wetland",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Biogeochemistry",
           "authors": [
-            "Kathryn A. Bennett",
-            "C. Voigt",
-            "Léa Cornette"
+            "Isaac Okiti",
+            "Ilona Tamm",
+            "Kadir Yıldız"
           ],
-          "doi": "10.1029/2026jg009893",
-          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "doi": "10.1007/s10533-026-01393-1",
+          "url": "https://www.semanticscholar.org/paper/49bccb1ef7758aff91d3cd9b8444f28206666d5f",
           "citation_count": 0
         },
         {
-          "id": "b92a5acb025ea8235333b21d0787a267f05b83eb",
-          "title": "Persistence of High Methane Emissions from Poyang Lake Floodplain Wetlands of China During Extreme Drought",
+          "id": "83190896c6b69937847d01fcc87353b247f32567",
+          "title": "Urbanization alters diel and seasonal dynamics of greenhouse gas emissions from mountainous streams: the regulatory role of wastewater discharge.",
           "year": 2026,
-          "journal": "Chinese Geographical Science",
+          "journal": "Environmental Research",
           "authors": [
-            "Xue-Ran Wang",
-            "Rong-Rong Wan",
-            "Xiao-Song Zhao"
+            "Ting-Ting Liu",
+            "Xi Bai",
+            "Yue-Wei Zhang"
           ],
-          "doi": "10.1007/s11769-026-1683-x",
-          "url": "https://www.semanticscholar.org/paper/b92a5acb025ea8235333b21d0787a267f05b83eb",
+          "doi": "10.1016/j.envres.2026.126411",
+          "url": "https://www.semanticscholar.org/paper/83190896c6b69937847d01fcc87353b247f32567",
           "citation_count": 0
         },
         {
-          "id": "6e1d46c6f77978a0cc7420c1caddcaa7333e20c1",
-          "title": "Restored but Still Emitting: High CO\n 2\n Fluxes From a Mediterranean Wetland Challenge Inundation‐Based Restoration Strategies",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "id": "f3750d70091129b9c6cb69e6884cf8872a325da1",
+          "title": "Diurnal patterns in methane fluxes vary along a boreal hydrological gradient",
+          "year": null,
+          "journal": "",
           "authors": [
-            "D. Helman",
-            "G. Tau",
-            "Y. Michael"
+            "K. Jentzsch",
+            "L. van Delden",
+            "Anna Höse"
           ],
-          "doi": "10.1029/2026jg009794",
-          "url": "https://www.semanticscholar.org/paper/6e1d46c6f77978a0cc7420c1caddcaa7333e20c1",
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/f3750d70091129b9c6cb69e6884cf8872a325da1",
           "citation_count": 0
         }
       ],
@@ -149585,7 +149661,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/632ef3d195979046fd23eb0b4824e1cec09c56ad",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "142a2ca55d6a2b4a5e6e19eda96ab8c79cb454e2",
@@ -149722,73 +149798,71 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
-          "year": 2026,
-          "journal": "Hydrological Processes",
-          "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
-          ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "citation_count": 0
-        },
-        {
-          "id": "22cc6b17b2b7037669db6be1f67cdedece7114cf",
-          "title": "Direct Flux Measurements Reveal CO2 Sinks in Icelandic Glacial Streams Driven by Weathering and Hydrological Mixing",
+          "id": "7170d0b31529f038f2752a5a633c2e92ce731733",
+          "title": "Carbon Processing Domains: Seasonal and Spatial Controls on Dissolved Organic Carbon in a Montane River",
           "year": 2026,
           "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "Ann-Kathrin Wild",
-            "C. Fasching",
-            "M. Rudolph"
+            "F. L. Young",
+            "M. DeGrandpre",
+            "H. M. Valett"
           ],
-          "doi": "10.1029/2026JG010081",
-          "url": "https://www.semanticscholar.org/paper/22cc6b17b2b7037669db6be1f67cdedece7114cf",
+          "doi": "10.1029/2025JG009488",
+          "url": "https://www.semanticscholar.org/paper/7170d0b31529f038f2752a5a633c2e92ce731733",
           "citation_count": 0
         },
         {
-          "id": "f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "title": "Importance, drivers and trends of inland water greenhouse gas emissions",
+          "id": "f6e6a1c50f61311b7acb78c54e064664f4744fa0",
+          "title": "Summer Greenhouse Gas and Nutrient Dynamics in Temperate Streams Impounded by Low-Head Dams",
           "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "journal": "Minds at UW (University of Wisconsin)",
           "authors": [
-            "R. Lauerwald",
-            "D. Bastviken",
-            "T. Battin"
-          ],
-          "doi": "10.1038/s43017-026-00818-7",
-          "url": "https://www.semanticscholar.org/paper/f51a621ab92cce70eb44a4b3f28e276a737fc86f",
-          "citation_count": 0
-        },
-        {
-          "id": "482d0a87420070fa4dcc000935254826aa68839f",
-          "title": "Snow-rich conditions coincide with higher CO 2 saturation, while CH 4 is generally oversaturated and N 2 O near equilibrium in alpine sub-Arctic headwaters",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "A. Popp",
-            "N. Valiente",
-            "Kristoffer Aalstad"
+            "Cody S. Quiroz"
           ],
           "doi": "",
-          "url": "https://www.semanticscholar.org/paper/482d0a87420070fa4dcc000935254826aa68839f",
+          "url": "https://www.semanticscholar.org/paper/f6e6a1c50f61311b7acb78c54e064664f4744fa0",
           "citation_count": 0
         },
         {
-          "id": "d884bbaac7a54285c3b30870c413ab8d76b55371",
-          "title": "The riverine land-to-ocean carbon flux",
+          "id": "51c07cd84aeed6ffc365643a23966a9d65235727",
+          "title": "Peatlands Control Aquatic Carbon Pools and Fluxes in an Arctic Subcatchment",
           "year": 2026,
-          "journal": "Nature Reviews Earth & Environment",
+          "journal": "Journal of Geophysical Research - Biogeosciences",
           "authors": [
-            "R. Spencer",
-            "T. Drake",
-            "Mao-Dian Liu"
+            "C. P. Jones",
+            "M. Kuhn",
+            "L. Castro-Morales"
           ],
-          "doi": "10.1038/s43017-026-00834-7",
-          "url": "https://www.semanticscholar.org/paper/d884bbaac7a54285c3b30870c413ab8d76b55371",
+          "doi": "10.1029/2026jg009939",
+          "url": "https://www.semanticscholar.org/paper/51c07cd84aeed6ffc365643a23966a9d65235727",
+          "citation_count": 0
+        },
+        {
+          "id": "3808df477df0ccc99127613233893d8ddc7ac0c1",
+          "title": "Surface and Subsurface Water Interactions and Recycling in an Alpine Watershed on Tibetan Plateau: Multi‐Scale Evidence From Reach to Basin",
+          "year": 2026,
+          "journal": "Hydrological Processes",
+          "authors": [
+            "Xu Guo",
+            "Yong Xiao",
+            "Zi-Kun Ma"
+          ],
+          "doi": "10.1002/hyp.70793",
+          "url": "https://www.semanticscholar.org/paper/3808df477df0ccc99127613233893d8ddc7ac0c1",
+          "citation_count": 0
+        },
+        {
+          "id": "77c4faca5e1f13074d135697c9868c11f21fd2b6",
+          "title": "Groundwater-mediated chemical erosion: Evidence from a humid tropical experimental catchment, southern Western Ghats, India",
+          "year": 2025,
+          "journal": "",
+          "authors": [
+            "R. Sharma",
+            "Vipin T. Raj",
+            "Prasenjit Das"
+          ],
+          "doi": "10.22541/au.176305374.47696460/v1",
+          "url": "https://www.semanticscholar.org/paper/77c4faca5e1f13074d135697c9868c11f21fd2b6",
           "citation_count": 0
         }
       ],
@@ -149804,7 +149878,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1df9cbec0bafb06e66a2740646cd838b1446b9d3",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "497072f920a56c81cdc3b0ce645365a358036e22",
@@ -150624,6 +150698,34 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
+          "id": "e25e14f683c1803d38eaa536896699baea8a1f69",
+          "title": "Temperature variations during the past 20 ka at Huguangyan Maar Lake in tropical China and dynamic link",
+          "year": 2022,
+          "journal": "Earth and Space Science Open Archive",
+          "authors": [
+            "Qi Li",
+            "Qing Sun",
+            "M. Xie"
+          ],
+          "doi": "10.1002/essoar.10512210.1",
+          "url": "https://www.semanticscholar.org/paper/e25e14f683c1803d38eaa536896699baea8a1f69",
+          "citation_count": 0
+        },
+        {
+          "id": "01bd54bdab7e349194163d6777af607be4c5dda6",
+          "title": "Modern lake warming at rates unprecedented over the past 20,000 years",
+          "year": 2026,
+          "journal": "Science Advances",
+          "authors": [
+            "Can Zhang",
+            "Yun-Lin Zhang",
+            "Shi-Yong Yu"
+          ],
+          "doi": "10.1126/sciadv.aek4194",
+          "url": "https://www.semanticscholar.org/paper/01bd54bdab7e349194163d6777af607be4c5dda6",
+          "citation_count": 0
+        },
+        {
           "id": "3d045de7db5c800a56aee058d62986939b6ff9f3",
           "title": "Sea ice variability and links to East Siberian permafrost carbon remobilization during the last glacial-interglacial transition",
           "year": 2026,
@@ -150633,64 +150735,36 @@ window.PAPER_TRACKER_DATA = {
             "Jun-Jie Wu",
             "M. O'Regan"
           ],
-          "doi": "10.5194/cp-22-2031-2026",
+          "doi": "10.5194/egusphere-2026-2414",
           "url": "https://www.semanticscholar.org/paper/3d045de7db5c800a56aee058d62986939b6ff9f3",
           "citation_count": 0
         },
         {
-          "id": "cde5a73c62af1887d162d98ee11077b9af850eb1",
-          "title": "Sea‐Level–Modulated Sediment Routing and Redox‐State Control of Land–Ocean Carbon Coupling in the Tropical Northern Indian Ocean Over the Past 37 kyr",
+          "id": "0517aab934887120aeec62eccebd20c5d5f4fe2a",
+          "title": "Highly Variable Organic Carbon Burial in Thermokarst Lake Sediments on the Qinghai‐Tibet Plateau",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "authors": [
+            "Li-Xiang Zhang",
+            "Ze Ren",
+            "Zhen-Mei Lin"
+          ],
+          "doi": "10.1029/2026JG010120",
+          "url": "https://www.semanticscholar.org/paper/0517aab934887120aeec62eccebd20c5d5f4fe2a",
+          "citation_count": 0
+        },
+        {
+          "id": "2c2834e73fd4db056a414858ce78b34575b55204",
+          "title": "Large Shifts in Carbon Cycling During Holocene Establishment of Discontinuous Permafrost and Boreal Forests Around Birch Lake, Alaska",
           "year": 2026,
           "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "M. H. R. Khan",
-            "Ananna Rahman",
-            "Jian-Guo Liu"
+            "H. Sinon",
+            "M. Abbott",
+            "B. Rosenheim"
           ],
-          "doi": "10.1029/2026GB009240",
-          "url": "https://www.semanticscholar.org/paper/cde5a73c62af1887d162d98ee11077b9af850eb1",
-          "citation_count": 0
-        },
-        {
-          "id": "384a0657ccda2ffe6d853faa2528e93f50545d83",
-          "title": "High‐Resolution Temperature and Precipitation Variability in Northeast Asia Since the Last Glacial Maximum Recorded in an Annually Laminated Maar Lake",
-          "year": 2026,
-          "journal": "Journal of Geophysical Research - Atmospheres",
-          "authors": [
-            "De-Ke Xu",
-            "Jia-Tong Lu",
-            "G. Chu"
-          ],
-          "doi": "10.1029/2026JD047113",
-          "url": "https://www.semanticscholar.org/paper/384a0657ccda2ffe6d853faa2528e93f50545d83",
-          "citation_count": 0
-        },
-        {
-          "id": "0f8b4d6c3edb679c7d6d6207ac90cd070d755e10",
-          "title": "Extreme cold–dry events in East Asia during glacials reflect insolation thresholds",
-          "year": 2026,
-          "journal": "Communications Earth & Environment",
-          "authors": [
-            "Hao Lu",
-            "Jing-Jing Guo",
-            "Q. Yin"
-          ],
-          "doi": "10.1038/s43247-026-04060-3",
-          "url": "https://www.semanticscholar.org/paper/0f8b4d6c3edb679c7d6d6207ac90cd070d755e10",
-          "citation_count": 0
-        },
-        {
-          "id": "adede2bfa1d4c67ca030abcf5c37fa818a3de640",
-          "title": "Holocene-like summer climate during Marine Isotope Stage 11 in northwestern Greenland",
-          "year": 2026,
-          "journal": "Climate of the Past",
-          "authors": [
-            "John Michael N. Aguilar",
-            "E. Thomas",
-            "D. Aga"
-          ],
-          "doi": "10.5194/cp-22-1757-2026",
-          "url": "https://www.semanticscholar.org/paper/adede2bfa1d4c67ca030abcf5c37fa818a3de640",
+          "doi": "10.1029/2026gb009238",
+          "url": "https://www.semanticscholar.org/paper/2c2834e73fd4db056a414858ce78b34575b55204",
           "citation_count": 0
         }
       ],
@@ -150712,7 +150786,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ae1121b2c21d9738185dc1d07859e3f1c90860a7",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2025",
-      "semantic_recommendations_enriched_at": "2026-11-23T02:47:26.249745+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "aa3021e8cc56b46f0d0bbd3a952250b6c8fb393f",
@@ -150805,19 +150879,6 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "title": "Greenhouse gases fluxes from (sub) tropical blue carbon ecosystems: a review",
-          "year": 2026,
-          "journal": "Theoretical and Applied Ecology",
-          "authors": [
-            "G. Vatutin",
-            "E. Filimonenko"
-          ],
-          "doi": "10.25750/1995-4301-2026-3-006-016",
-          "url": "https://www.semanticscholar.org/paper/b0820b59dfff1f027d0c80fad91eeddd8e846d90",
-          "citation_count": 0
-        },
-        {
           "id": "6533ed06f6fb115833f688492f1a28c005042d98",
           "title": "Magnitudes of carbon sequestration offsets by CH4 emission in restored Kandelia obovata mangrove ecosystems in a subtropical estuary.",
           "year": 2026,
@@ -150832,32 +150893,46 @@ window.PAPER_TRACKER_DATA = {
           "citation_count": 0
         },
         {
-          "id": "f1665c6484a1d58430ea06bc33e70770c5ceb85d",
-          "title": "Contrasting Responses of Carbon Dioxide and Methane Fluxes Following Thermokarst Erosion Across Tundra‐Lake Interfaces in the Western Canadian Arctic",
+          "id": "dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "title": "Methane concentrations and fluxes as evidence of cage aquaculture impacts in two contrasting tropical lakes.",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "Journal of Environmental Management",
           "authors": [
-            "Kathryn A. Bennett",
-            "C. Voigt",
-            "Léa Cornette"
+            "Janvière Tuyisenge",
+            "A. V. van Dam",
+            "K. Irvine"
           ],
-          "doi": "10.1029/2026jg009893",
-          "url": "https://www.semanticscholar.org/paper/f1665c6484a1d58430ea06bc33e70770c5ceb85d",
+          "doi": "10.1016/j.jenvman.2026.131581",
+          "url": "https://www.semanticscholar.org/paper/dcdaf818af86380663a6854fcb444f5ff1613b80",
           "citation_count": 0
         },
         {
-          "id": "011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
-          "title": "Daytime Photosynthesis Reshapes the Carbon Emission Pattern of a Regulated Reservoir Water-Level Fluctuation Zone",
+          "id": "5634a33eb362ca0ec28cd59850e8d73e4a73f5b4",
+          "title": "Disproportionate methane to carbon dioxide emission following eradication of Spartina alterniflora.",
           "year": 2026,
-          "journal": "Atmosphere",
+          "journal": "Journal of Environmental Management",
           "authors": [
-            "Han-Xiao He",
-            "Yu-Chun Wang",
-            "Shan-Ze Li"
+            "Hui Wu",
+            "Shi-Yao Chen",
+            "Wen-Hong Xu"
           ],
-          "doi": "10.3390/atmos17111069",
-          "url": "https://www.semanticscholar.org/paper/011d7be22ab14d78dc49b0ae481ccf21ba6c7cd7",
+          "doi": "10.1016/j.jenvman.2026.131302",
+          "url": "https://www.semanticscholar.org/paper/5634a33eb362ca0ec28cd59850e8d73e4a73f5b4",
           "citation_count": 0
+        },
+        {
+          "id": "5d2db6e7a510f7afb60caa4a2ab0f9b254e33816",
+          "title": "Measuring alkalinity fluxes at the water-sediment interface in aquatic ecosystems of the Tunisian littoral: impact on pH and inorganic carbon storage",
+          "year": 2025,
+          "journal": "ASF Publications",
+          "authors": [
+            "W. Oueslati",
+            "Haïfa Ben Mna",
+            "M. Helali"
+          ],
+          "doi": "10.70665/nrkc6125",
+          "url": "https://www.semanticscholar.org/paper/5d2db6e7a510f7afb60caa4a2ab0f9b254e33816",
+          "citation_count": 1
         }
       ],
       "fields_of_study": [],
@@ -150876,7 +150951,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/aa3021e8cc56b46f0d0bbd3a952250b6c8fb393f",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2025",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "ec35c0d5dc27d4dc22d1e71a1f55141928cd99ae",
@@ -153145,7 +153220,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1be19f6bc3b0161e6bb733c702ae4ad6f47a7e77",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-20T00:37:06.408416+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "6e2e7d97a02cf28203d3ca03450b026189687180",
@@ -156360,7 +156435,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7467d10a3801795c51e607f3a6244072e26fb350",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "26c38b098497a1897ba54fa9c73c94f26cde20ce",
@@ -159592,73 +159667,72 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "0f64dd59384e8ae73ab04a92088c49157dbdd409",
-          "title": "Spatial Decoupling of Aquatic and Terrestrial Carbon Fluxes in a Tropical Andean Headwater Corridor",
+          "id": "9b1d939b66c694522c4dba5cc1ad689bc6b7e605",
+          "title": "A Preliminary Evaluation of Dissolved Carbon Concentrations and Fluxes in an Agroforestry Schist Catchment",
           "year": 2026,
-          "journal": "Hydrological Processes",
+          "journal": "Inżynieria Mineralna",
           "authors": [
-            "D. Martin",
-            "Penelope Brocco",
-            "E. Clark"
+            "M. Taboada-Castro",
+            "M. Rodríguez-Blanco",
+            "M. Taboada-Castro"
           ],
-          "doi": "10.1002/hyp.70738",
-          "url": "https://www.semanticscholar.org/paper/0f64dd59384e8ae73ab04a92088c49157dbdd409",
+          "doi": "10.29227/im-2026-02-02-002",
+          "url": "https://www.semanticscholar.org/paper/9b1d939b66c694522c4dba5cc1ad689bc6b7e605",
           "citation_count": 0
         },
         {
-          "id": "c5fd997b8efa69439cc44e69a9c110bc8eca29b4",
-          "title": "Identification of Nitrate Sources and Transformation Processes in Overlying Water and Sediments using Stable Isotopes and Hydrochemistry",
-          "year": 2026,
-          "journal": "Water, Air and Soil Pollution",
+          "id": "e0833b62a4482b3a4cf4b35ae3e171e42fb10f0c",
+          "title": "13C and 15N in periphyton in the lower Selwyn River (Canterbury, New Zealand), a groundwater- fed river surrounded by intensive agriculture",
+          "year": 2005,
+          "journal": "University of Canterbury Research Repository (University of Canterbury)",
           "authors": [
-            "Fan Chen",
-            "Ya-Hui Li",
-            "Zhuo-Ran Meng"
+            "D. Hawke",
+            "Janine M. Polaschek"
           ],
-          "doi": "10.1007/s11270-026-10149-4",
-          "url": "https://www.semanticscholar.org/paper/c5fd997b8efa69439cc44e69a9c110bc8eca29b4",
+          "doi": "10.26021/474",
+          "url": "https://www.semanticscholar.org/paper/e0833b62a4482b3a4cf4b35ae3e171e42fb10f0c",
+          "citation_count": 1
+        },
+        {
+          "id": "9f06f08a5df305725403d14452104a234436588c",
+          "title": "Utilizing Hydrochemistry and Multiple Isotopes to Identify the Accumulation Mechanism of Nitrate in the Yangtze River Basin",
+          "year": 2026,
+          "journal": "Water",
+          "authors": [
+            "Xiao-Feng Liu",
+            "Shan-Shan Xi",
+            "Fa-Zhi Xie"
+          ],
+          "doi": "10.3390/w18091081",
+          "url": "https://www.semanticscholar.org/paper/9f06f08a5df305725403d14452104a234436588c",
           "citation_count": 0
         },
         {
-          "id": "73139f2db0ffbb00c1586a51c61009a4b0c3af90",
-          "title": "Riverine Hydrochemistry in the Headwaters of China's Central Asian Transboundary Rivers: Insights Into Chemical Weathering, CO2 Consumption and Controlling Factors",
-          "year": 2026,
-          "journal": "Hydrological Processes",
+          "id": "77c4faca5e1f13074d135697c9868c11f21fd2b6",
+          "title": "Groundwater-mediated chemical erosion: Evidence from a humid tropical experimental catchment, southern Western Ghats, India",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "Hua-Wu Wu",
-            "Fan Song",
-            "Jing-Lu Wu"
+            "R. Sharma",
+            "Vipin T. Raj",
+            "Prasenjit Das"
           ],
-          "doi": "10.1002/hyp.70736",
-          "url": "https://www.semanticscholar.org/paper/73139f2db0ffbb00c1586a51c61009a4b0c3af90",
+          "doi": "10.22541/au.176305374.47696460/v1",
+          "url": "https://www.semanticscholar.org/paper/77c4faca5e1f13074d135697c9868c11f21fd2b6",
           "citation_count": 0
         },
         {
-          "id": "199a9c72db1e1763a50b5b68ac833a0f11784834",
-          "title": "Impacts of Three Silvicultural Prescriptions on Sediment Mobility and Water Quality in Headwater Streams of Forested Watersheds in the Upper Gulf Coastal Plain of Mississippi, USA",
-          "year": 2014,
-          "journal": "Journal of the Faculty of Agriculture Kyushu University",
+          "id": "b72bd68709f6bf9077510397afb0b782a1586faf",
+          "title": "Beaver ponds on the peatland-rich Taiga Plains act as sinks for methylmercury",
+          "year": null,
+          "journal": "",
           "authors": [
-            "Byoungkoo Choi",
-            "J. Hatten",
-            "J. Dewey"
+            "Jessica Lagroix",
+            "G. Hood",
+            "D. Olefeldt"
           ],
-          "doi": "10.5109/1434411",
-          "url": "https://www.semanticscholar.org/paper/199a9c72db1e1763a50b5b68ac833a0f11784834",
-          "citation_count": 2
-        },
-        {
-          "id": "79bd693a270d4e50d0619477f69c367fb5de9d4e",
-          "title": "Integrated human and natural regulation of carbon concentrations and fluxes dynamics in the Yangtze River mainstream over the past two decades.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Wei Li",
-            "X. Wen",
-            "Yang Gao"
-          ],
-          "doi": "10.1016/j.envres.2026.125873",
-          "url": "https://www.semanticscholar.org/paper/79bd693a270d4e50d0619477f69c367fb5de9d4e",
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/b72bd68709f6bf9077510397afb0b782a1586faf",
           "citation_count": 0
         }
       ],
@@ -159679,7 +159753,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/17eeaa6d1239e9512036a32c701028ec24129312",
       "semantic_detail_enriched_at": "2026-12-22T03:32:27.016445+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "42e550c3b299d41b1ee0420cf55ad012104afa29",
@@ -160269,7 +160343,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6c2311998c05ee140ab3344870947986ddb4e432",
       "semantic_detail_enriched_at": "2026-11-26T04:36:13.782149+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "2e4449aa58f87f4e1f75d5c15b3ed6c44aadf947",
@@ -162330,7 +162404,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6ab6ca017ae9d96b0384f206bf4744d003864396",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "74061971741c01ccedbdd328bb296fb5bb82d386",
@@ -163232,7 +163306,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e552c8fdf838d6e11721328b49b7c70e9f6613e3",
       "semantic_detail_enriched_at": "2026-12-03T22:03:57.325965+00:00",
       "year": "2026",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "3fc63004b9785fe1472cc5b8c77cbb827ccee6c6",
@@ -166734,7 +166808,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f0cd739a56f06cc5db8ad2b4b0aed710c7a989ff",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a10a3cbdd82eedb253331e13aafd0a41fb9a6d96",
@@ -168874,7 +168948,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b4d251699c4283427ed1483ec233626cb72c593b",
       "semantic_detail_enriched_at": "2026-12-11T11:50:25.946156+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "63de7b2fcac4c7ee5d8bef176de5b11d2cfee2be",
@@ -172824,7 +172898,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a2a25147784b914891a3e658f12443007e8d3a7f",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2024",
-      "semantic_recommendations_enriched_at": "2026-12-23T02:10:41.918700+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "0e79c7e0393053c91a9a5dbcc554e28dbc7fce4e",
@@ -176842,7 +176916,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/85997c47acbac44b0a020a2ee477f9c33cb99edb",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-20T00:37:06.408416+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "39d7026b0ce39c6e419d9c529a8da11602688e37",
@@ -177175,7 +177249,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/52c5c25311c95fdc75401ad39a20b5ba5aaeaafd",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-20T00:37:06.408416+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "f2b949f8fa31d6c3dfc5ed8c96337f35b0af8fde",
@@ -188375,7 +188449,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4776bf6140fd119a994a6745802bc0ab0e3f9e02",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-20T00:37:06.408416+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "f03359169c8b53001a24de0407b48af79ac0f6ce",
@@ -188800,7 +188874,76 @@ window.PAPER_TRACKER_DATA = {
       "influential_citation_count": 0,
       "reference_count": 46,
       "references": [],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "83190896c6b69937847d01fcc87353b247f32567",
+          "title": "Urbanization alters diel and seasonal dynamics of greenhouse gas emissions from mountainous streams: the regulatory role of wastewater discharge.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Ting-Ting Liu",
+            "Xi Bai",
+            "Yue-Wei Zhang"
+          ],
+          "doi": "10.1016/j.envres.2026.126411",
+          "url": "https://www.semanticscholar.org/paper/83190896c6b69937847d01fcc87353b247f32567",
+          "citation_count": 0
+        },
+        {
+          "id": "013e180825db12aa9204e63039169c550fefc62f",
+          "title": "Valley-bottom wetland agricultural conversion and recovery shape greenhouse gas dynamics and soil organic carbon stocks in an African tropical highland system",
+          "year": 2026,
+          "journal": "Biogeosciences",
+          "authors": [
+            "Sharon Gubamwoyo",
+            "S. Leitner",
+            "G. Weigelhofer"
+          ],
+          "doi": "10.5194/bg-23-8039-2026",
+          "url": "https://www.semanticscholar.org/paper/013e180825db12aa9204e63039169c550fefc62f",
+          "citation_count": 0
+        },
+        {
+          "id": "0fb291d94bb56dab218ae5e9d4b7083f742f7a87",
+          "title": "INVESTIGATING THE EFFECTS OF WATERSHED DEVELOPMENT ON WETLAND GREENHOUSE GAS CONCENRATION DURING PLANT DORMANCY",
+          "year": 2025,
+          "journal": "Maryland Shared Open Access Repository (USMAI Consortium)",
+          "authors": [
+            "Isabella Videtti"
+          ],
+          "doi": "10.13016/m2ezjg-laum",
+          "url": "https://www.semanticscholar.org/paper/0fb291d94bb56dab218ae5e9d4b7083f742f7a87",
+          "citation_count": 0
+        },
+        {
+          "id": "cabd6405e5cf720305a903f19d1c58571c18fd42",
+          "title": "Greenhouse Gas Emissions from Drainage Ditches (GHGDD): Key Drivers and a Conceptual Framework from a Temperate-Dominated Synthesis",
+          "year": 2026,
+          "journal": "Sustainability",
+          "authors": [
+            "Xi-Shang Song",
+            "Shi-Hong Yang",
+            "Qin-Bo Yang"
+          ],
+          "doi": "10.3390/su182211589",
+          "url": "https://www.semanticscholar.org/paper/cabd6405e5cf720305a903f19d1c58571c18fd42",
+          "citation_count": 0
+        },
+        {
+          "id": "31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "title": "Conversion of coastal wetlands to rice cultivation increases methane and nitrous oxide emissions through altered microbial communities in the Sundarban, India.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "S. K. Nayak",
+            "P. Bhattacharyya",
+            "C. Pradhan"
+          ],
+          "doi": "10.1016/j.envres.2026.126224",
+          "url": "https://www.semanticscholar.org/paper/31749e38afa6c58a2b70f5a4f4186245494b18e2",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [],
       "publication_types": [],
       "tldr": "",
@@ -188814,7 +188957,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4459aebd2fe3c948e56ff6b5aa3d69abef9e0247",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2020",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "3f14b26a8edf014471868001cf8f222e1e78a711",
@@ -192375,7 +192518,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a7bc7cdc1c7304e36f2298af2ce4dcddc916668d",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2019",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "a92369076d6535b508a45a97fa5400bd7f64a248",
@@ -193508,7 +193651,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9ca2064c36368453ab21eb13e74d6cdf9f6552bc",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "3ac24e7323e214d0bd795080c700c512983077e1",
@@ -193544,7 +193687,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3ac24e7323e214d0bd795080c700c512983077e1",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "6ad4c76522a6cd01f29e31043e5246f80cc1fb32",
@@ -194989,7 +195132,78 @@ window.PAPER_TRACKER_DATA = {
       "influential_citation_count": 131,
       "reference_count": 47,
       "references": [],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "title": "Divergent spatial controls on CO2 and CH4 emissions from lakes and reservoirs in China: insights from a national-scale meta-analysis.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Jia-Xing Li",
+            "Qing-Liang Liu",
+            "Yong-Nan Zhu"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131428",
+          "url": "https://www.semanticscholar.org/paper/4cd9611a11acd32cbbaf7c0c55200024c0b2cea3",
+          "citation_count": 0
+        },
+        {
+          "id": "6533ed06f6fb115833f688492f1a28c005042d98",
+          "title": "Magnitudes of carbon sequestration offsets by CH4 emission in restored Kandelia obovata mangrove ecosystems in a subtropical estuary.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Chuan Tong",
+            "Zhi-Hua Feng",
+            "Yi-Xuan Yu"
+          ],
+          "doi": "10.1016/j.envres.2026.126211",
+          "url": "https://www.semanticscholar.org/paper/6533ed06f6fb115833f688492f1a28c005042d98",
+          "citation_count": 0
+        },
+        {
+          "id": "f39c388cccf7ed7709c9a3f1d70cbe1fd04fdb54",
+          "title": "CO₂ and CH₄ fluxes and their environmental drivers in a meadow-rice mixed system in the Horqin Sandy land: Differences between the growing and non-growing seasons",
+          "year": 2027,
+          "journal": "Ecological Indicators",
+          "authors": [
+            "Hu Liu",
+            "Li-Min Duan",
+            "Yong-Zhi Bao"
+          ],
+          "doi": "10.1016/j.ecolind.2026.116031",
+          "url": "https://www.semanticscholar.org/paper/f39c388cccf7ed7709c9a3f1d70cbe1fd04fdb54",
+          "citation_count": 0
+        },
+        {
+          "id": "7b1333d2ebab328232106930668b936fe3eafd4f",
+          "title": "Oxic methane production in shallow productive lakes: linking field and in vitro experimental evidence",
+          "year": 2025,
+          "journal": "",
+          "authors": [
+            "Sofía Baliña",
+            "M. L. Sánchez",
+            "M. Bižić"
+          ],
+          "doi": "10.31223/x5ff19",
+          "url": "https://www.semanticscholar.org/paper/7b1333d2ebab328232106930668b936fe3eafd4f",
+          "citation_count": 0
+        },
+        {
+          "id": "9a81ec05d5acb361b50ee7576fe5ce744c22272d",
+          "title": "Anoxic Bottom Waters of Lakes are Global Hotspots of Methane and Carbon Dioxide Accumulation",
+          "year": 2026,
+          "journal": "Global Biogeochemical Cycles",
+          "authors": [
+            "A. Lewis",
+            "Joseph S. Rabaey",
+            "K. Attermeyer"
+          ],
+          "doi": "10.1029/2026gb009106",
+          "url": "https://www.semanticscholar.org/paper/9a81ec05d5acb361b50ee7576fe5ce744c22272d",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [
         "Environmental Science"
       ],
@@ -195004,7 +195218,10 @@ window.PAPER_TRACKER_DATA = {
         "inland_water",
         "pond_ditch"
       ],
-      "seed": true
+      "seed": true,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/0a88af7c9b6a8205850244643d6fc65abf4d718a",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "3821c9efb144931c7261b15ebeafdbca3e4c5b70",
@@ -195480,7 +195697,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e07bc6b0277a2e1bd752cc135aed79d58722d0c5",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "6440a3ebc418217f4a0c5e15cf0f378a04c816e5",
@@ -195517,7 +195734,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6440a3ebc418217f4a0c5e15cf0f378a04c816e5",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "f1528742743e7fb3e43a10c029c32b82863f5f09",
@@ -197021,7 +197238,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/96efafe6bbe4a85f8df44eeecae5cc3f2e4e54de",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "d1b8c9cb6b4f76ca2881d4c8345f590182971b55",
@@ -197180,7 +197397,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/44eb4793a0259138da8ddb63127f5d5e687d4da4",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "29f454655998c18abd5f99b73714510ed1cc8310",
@@ -197416,74 +197633,74 @@ window.PAPER_TRACKER_DATA = {
       ],
       "similar_papers": [
         {
-          "id": "6447dea4fc6c095eb39730d363b73908ed3d7419",
-          "title": "Methane and nitrous oxide concentrations and sea–air fluxes in western Long Island Sound, a eutrophic urban estuary: Hourly to seasonal variability",
+          "id": "7374898e7bef361923f4695bf81eede97ab0eeb6",
+          "title": "Coordinated methane flux measurements from northern lakes by the SITES Water program – open data that reveals patterns among lakes and years",
           "year": 2026,
-          "journal": "Elem Sci Anth",
+          "journal": "Earth System Science Data",
           "authors": [
-            "Cara C. M. Manning",
-            "Anagha Payyambally",
-            "J. Mottram"
+            "D. Bastviken",
+            "B. Denfeld",
+            "Holger Villwock"
           ],
-          "doi": "10.1525/elementa.2026.00025",
-          "url": "https://www.semanticscholar.org/paper/6447dea4fc6c095eb39730d363b73908ed3d7419",
+          "doi": "10.5194/essd-18-9479-2026",
+          "url": "https://www.semanticscholar.org/paper/7374898e7bef361923f4695bf81eede97ab0eeb6",
           "citation_count": 0
         },
         {
-          "id": "b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
-          "title": "CO2 and CH4 fluxes from monomictic volcanic lakes in a remote oceanic island: Flores island case study (Azores)",
+          "id": "27b089ff331b2396932972e68622ab6bf785bbca",
+          "title": "Inter-lake Variability of Methane Emissions under Different Weather Conditions: A Case Study of Two Thermokarst Lakes in Western Siberia",
           "year": 2026,
-          "journal": "Environmental Earth Sciences",
+          "journal": "Russian Meteorology and Hydrology",
           "authors": [
-            "L. Ferreira",
-            "César Andrade",
-            "J. V. Cruz"
+            "G. Gavrilov",
+            "V. L. Lomov",
+            "А. А. Усачева"
           ],
-          "doi": "10.1007/s12665-026-13139-1",
-          "url": "https://www.semanticscholar.org/paper/b84941643e0c9129a02ac2c28e7db1ffbfa8667a",
+          "doi": "10.3103/S1068373926110099",
+          "url": "https://www.semanticscholar.org/paper/27b089ff331b2396932972e68622ab6bf785bbca",
           "citation_count": 0
         },
         {
-          "id": "17f48a61a034723f228ee9a37340582819d68540",
-          "title": "Ecosystem CO 2 flux of a lake habitat with submerged vegetation",
-          "year": null,
-          "journal": "",
+          "id": "9a81ec05d5acb361b50ee7576fe5ce744c22272d",
+          "title": "Anoxic Bottom Waters of Lakes are Global Hotspots of Methane and Carbon Dioxide Accumulation",
+          "year": 2026,
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "Lei Jia",
-            "Mi Zhang",
-            "W. Xiao"
+            "A. Lewis",
+            "Joseph S. Rabaey",
+            "K. Attermeyer"
           ],
-          "doi": "",
-          "url": "https://www.semanticscholar.org/paper/17f48a61a034723f228ee9a37340582819d68540",
+          "doi": "10.1029/2026gb009106",
+          "url": "https://www.semanticscholar.org/paper/9a81ec05d5acb361b50ee7576fe5ce744c22272d",
           "citation_count": 0
         },
         {
-          "id": "f2c37bf99bc848040331cb88176ac38040392184",
-          "title": "Organic Matter Dynamics and Biogeochemical Signatures in Lakes From the Prairies to Tundra in Western Canada",
+          "id": "f2896da61afb2bb192852ce6dee8475e1af3658d",
+          "title": "Towards a process-based estimation of global lake methane emissions using LAKE2.6",
           "year": 2026,
-          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "journal": "EGUsphere",
           "authors": [
-            "V. Prėskienis",
-            "E. H. Kivilä",
-            "M. Bogard"
+            "Xin-Yu Li",
+            "S. Peng",
+            "V. Stepanenko"
           ],
-          "doi": "10.1029/2025JG009558",
-          "url": "https://www.semanticscholar.org/paper/f2c37bf99bc848040331cb88176ac38040392184",
+          "doi": "10.5194/egusphere-2026-2349",
+          "url": "https://www.semanticscholar.org/paper/f2896da61afb2bb192852ce6dee8475e1af3658d",
           "citation_count": 0
         },
         {
-          "id": "fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "title": "Methane oxidation in African lakes increases with phytoplankton and outweighs photosynthesis-driven oxic methane production",
+          "id": "dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "title": "Methane concentrations and fluxes as evidence of cage aquaculture impacts in two contrasting tropical lakes.",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "Journal of Environmental Management",
           "authors": [
-            "A. Borges",
-            "C. Morana",
-            "L. Deirmendjian"
+            "Janvière Tuyisenge",
+            "A. V. van Dam",
+            "K. Irvine"
           ],
-          "doi": "10.1038/s41467-026-78255-9",
-          "url": "https://www.semanticscholar.org/paper/fde5308f45c70d5055615a2ca4e5bb97ed50c52c",
-          "citation_count": 2
+          "doi": "10.1016/j.jenvman.2026.131581",
+          "url": "https://www.semanticscholar.org/paper/dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "citation_count": 0
         }
       ],
       "fields_of_study": [
@@ -197500,7 +197717,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/404e3e2b61bc2436878c689de976bc8f284790d6",
       "semantic_detail_enriched_at": "2026-12-19T01:16:11.153476+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8662bcf5dbfed97c61ca39dcb90419b949fe032b",
@@ -197541,7 +197758,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8662bcf5dbfed97c61ca39dcb90419b949fe032b",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "dd3caf0590d37fe6ccc6fa5a948c978731caa41a",
@@ -198290,7 +198507,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1282c1d96406e1d522f1be9b0d18c0b05a9afd77",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "017aca4fb72387a1ff558715d3b8a073b366bd88",
@@ -199104,7 +199321,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/dda83907cc4b573b9a49a8eae9e0601fb6637b1e",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "4d52c3c6d756c4c5d24dfa16dccf90d777dc74ac",
@@ -199375,7 +199592,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ab8f0f425ff6bac4cd36008e9d9cf402ad2f8d10",
       "semantic_detail_enriched_at": "2026-12-10T10:43:07.705433+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8f129f08114d788f506d7defa50927cb5d6128ce",
@@ -200670,7 +200887,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c71d62dbc68ddebf69ab5258622b4ae50028ecf0",
       "semantic_detail_enriched_at": "2026-12-12T12:07:41.994189+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "e93370eac92d5c12dbdd9c9946c3eed1f1391ce8",
@@ -200875,7 +201092,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/65e08fbe34f7e3c3cadd07616dc9c0ff6720735c",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "07c0a38b201e5e9cf866726613abc2296efc81af",
@@ -201185,7 +201402,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/63f295b2858a094e0c445a864a50cda5d6771f43",
       "semantic_detail_enriched_at": "2026-12-12T12:07:41.994189+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "937bfa83d1cbe8210df648af54c522ed6636c0a4",
@@ -201227,7 +201444,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/937bfa83d1cbe8210df648af54c522ed6636c0a4",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "c9b84c8c2b54ac62cf758b49fa59d4dd317b68fa",
@@ -202101,7 +202318,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a31967cee576fc84d3baa0e615a711f127d5c271",
       "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "51c89bfafc14a31bf056f96b117964513513c195",
@@ -202434,7 +202651,77 @@ window.PAPER_TRACKER_DATA = {
           "doi": "10.1016/j.watres.2020.115831"
         }
       ],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "6e1dfa157bfc359dc869caeec8547725d9a0ae52",
+          "title": "Nitrous Oxide Accumulation in Braided Rivers Is Controlled by Interactions Between Seasons, Nitrate Availability, and Flow",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Biogeosciences",
+          "authors": [
+            "M. Arar",
+            "T. Clough",
+            "B. Eyre"
+          ],
+          "doi": "10.1029/2026JG010538",
+          "url": "https://www.semanticscholar.org/paper/6e1dfa157bfc359dc869caeec8547725d9a0ae52",
+          "citation_count": 0
+        },
+        {
+          "id": "3b642a50cfd814e7b15c57222d654061b0ceaa61",
+          "title": "Thermal Stratification Rather than External Loading Governs CO2 Dynamics in a Deep Canyon-Shaped Karst Reservoir, Southwest China",
+          "year": 2026,
+          "journal": "Applied Sciences",
+          "authors": [
+            "Xin-Yue Zhang",
+            "Cui Wang",
+            "Zhong-Fa Zhou"
+          ],
+          "doi": "10.3390/app162412410",
+          "url": "https://www.semanticscholar.org/paper/3b642a50cfd814e7b15c57222d654061b0ceaa61",
+          "citation_count": 0
+        },
+        {
+          "id": "efc64846ac40d5fec6256ce158fecde3a50bdf7d",
+          "title": "Spatiotemporal patterns of dissolved silica in the Yangtze River under intensive dam regulation",
+          "year": 2026,
+          "journal": "Research Square",
+          "authors": [
+            "Qian Ma",
+            "Tao Ma",
+            "Jing Fan"
+          ],
+          "doi": "10.21203/rs.3.rs-10926140/v1",
+          "url": "https://www.semanticscholar.org/paper/efc64846ac40d5fec6256ce158fecde3a50bdf7d",
+          "citation_count": 0
+        },
+        {
+          "id": "99bb121993983ca60f906a197ee54f1d9e668199",
+          "title": "Hydrological and biogeochemical drivers of CO2, CH4 and N2O in a tropical eutrophic estuary (Cochin, India)",
+          "year": 2026,
+          "journal": "Discover Oceans",
+          "authors": [
+            "S. Valliyodan",
+            "G. M. Gupta"
+          ],
+          "doi": "10.1007/s44289-026-00198-2",
+          "url": "https://www.semanticscholar.org/paper/99bb121993983ca60f906a197ee54f1d9e668199",
+          "citation_count": 0
+        },
+        {
+          "id": "b154c9a3ff9b29892e3ede3dd62be26eb7200663",
+          "title": "Flood‐Mediated Hydrological Connectivity Is Associated With Water Quality and Eutrophication Risk in the Lake Poyang Basin",
+          "year": 2026,
+          "journal": "Ecohydrology",
+          "authors": [
+            "Rui-Jia Zhu",
+            "Qing-Feng Jiang",
+            "Xue-Jiao Luo"
+          ],
+          "doi": "10.1002/eco.70293",
+          "url": "https://www.semanticscholar.org/paper/b154c9a3ff9b29892e3ede3dd62be26eb7200663",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [],
       "publication_types": [
         "JournalArticle"
@@ -202447,7 +202734,8 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1f838f5354b11552b14781c414624aaa196dac27",
-      "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00"
+      "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "9ef1a5bc97a823bab77c2b1609156dcc7c4d9810",
@@ -203439,7 +203727,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f629c2b7418ddd6f9a2077483ba09277067db30c",
       "semantic_detail_enriched_at": "2026-12-12T12:07:41.994189+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "6dbbf1af349065e9dfe9d00729af4a83e466d4d5",
@@ -204746,7 +205034,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7fe695c85923a2865d590d7b0c5708b3256d6aa3",
       "semantic_detail_enriched_at": "2026-12-12T12:07:41.994189+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "39b295db3c350ac7e8f058202c47ba2a1bdac5b8",
@@ -204789,7 +205077,7 @@ window.PAPER_TRACKER_DATA = {
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/39b295db3c350ac7e8f058202c47ba2a1bdac5b8",
       "semantic_detail_enriched_at": "2026-12-02T17:48:38.044774+00:00",
       "year": "2022",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "29df1af4d80594f6056fc42bdb3645e6e8475ba9",
@@ -205268,7 +205556,77 @@ window.PAPER_TRACKER_DATA = {
           "doi": "10.1016/J.IJHYDENE.2015.05.032"
         }
       ],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "89d50eb20c99bbb3cbb27a79292cc32a03fe25c0",
+          "title": "Ce and La promoters for Ni–Cu bimetallic systems for selective tri-reforming of methane (TRM)",
+          "year": 2026,
+          "journal": "Applied Catalysis O: Open",
+          "authors": [
+            "Sarah ElDakrouri",
+            "H. Choudhury",
+            "Eiman Mohamed"
+          ],
+          "doi": "10.1016/j.apcato.2026.207136",
+          "url": "https://www.semanticscholar.org/paper/89d50eb20c99bbb3cbb27a79292cc32a03fe25c0",
+          "citation_count": 0
+        },
+        {
+          "id": "8915d2b342dff4f80453a6e25043b08922a2cde5",
+          "title": "Tailoring Ni/Co ratio on tungsten-zirconia catalyst for efficient dry reforming of methane",
+          "year": 2026,
+          "journal": "Research on chemical intermediates (Print)",
+          "authors": [
+            "S. Alreshaidan",
+            "Waad M. Alotaibi",
+            "Nagasuresh Enjamuri"
+          ],
+          "doi": "10.1007/s11164-026-06158-x",
+          "url": "https://www.semanticscholar.org/paper/8915d2b342dff4f80453a6e25043b08922a2cde5",
+          "citation_count": 0
+        },
+        {
+          "id": "5f5a5e485883a9276ad938542e278ba0c2991190",
+          "title": "Tuning CO2 Activation and Ni Reducibility in Sr‐Promoted Ni/La2O3 Catalysts for Methane Dry Reforming",
+          "year": 2026,
+          "journal": "ChemistryOpen",
+          "authors": [
+            "A. Al-Fatesh",
+            "Nagasuresh Enjamuri",
+            "A. Osman"
+          ],
+          "doi": "10.1002/open.70357",
+          "url": "https://www.semanticscholar.org/paper/5f5a5e485883a9276ad938542e278ba0c2991190",
+          "citation_count": 0
+        },
+        {
+          "id": "e57958be7dd609484e6663fceb75facdae4084ed",
+          "title": "Influence of Calcination and Reduction Conditions of Ni-Al-LDH Catalysts for CO2 Methanation",
+          "year": 2025,
+          "journal": "Catalysts",
+          "authors": [
+            "Nailma J. Martins",
+            "O. Perez-Lopez"
+          ],
+          "doi": "10.3390/catal15080760",
+          "url": "https://www.semanticscholar.org/paper/e57958be7dd609484e6663fceb75facdae4084ed",
+          "citation_count": 5
+        },
+        {
+          "id": "34c8abb9b4451dae9141f1d897cca810c32dd2f3",
+          "title": "Insight into Ca doping effects on Ni/Mg/Al hydrotalcite‑derived catalysts for methane dry reforming: Performance and carbon deposition",
+          "year": 2026,
+          "journal": "Research Square",
+          "authors": [
+            "Xiao-Ping Zhang",
+            "Jie Dong",
+            "Yu-Xiang Wang"
+          ],
+          "doi": "10.21203/rs.3.rs-10959171/v1",
+          "url": "https://www.semanticscholar.org/paper/34c8abb9b4451dae9141f1d897cca810c32dd2f3",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [],
       "publication_types": [
         "Study"
@@ -205282,7 +205640,8 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/aac8853439787836a3cb29d7e305da4b9fc0782f",
-      "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00"
+      "semantic_detail_enriched_at": "2026-12-20T00:35:01.487785+00:00",
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "737bd2af1fbcfec7e5e96f9b9eba3660a9d79222",
@@ -207716,71 +208075,71 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [
         {
-          "id": "d9428cdfe42c779f174bc4cf4e1ced49f6f93887",
-          "title": "Hydrological connectivity regulates CO2 and CH4 emissions from a temperate, natural river-floodplain system",
+          "id": "9a81ec05d5acb361b50ee7576fe5ce744c22272d",
+          "title": "Anoxic Bottom Waters of Lakes are Global Hotspots of Methane and Carbon Dioxide Accumulation",
           "year": 2026,
-          "journal": "Scientific Reports",
+          "journal": "Global Biogeochemical Cycles",
           "authors": [
-            "Jessica Canchig Pilicita",
-            "M. Grygoruk",
-            "R. Michałowski"
+            "A. Lewis",
+            "Joseph S. Rabaey",
+            "K. Attermeyer"
           ],
-          "doi": "10.1038/s41598-026-74297-7",
-          "url": "https://www.semanticscholar.org/paper/d9428cdfe42c779f174bc4cf4e1ced49f6f93887",
+          "doi": "10.1029/2026gb009106",
+          "url": "https://www.semanticscholar.org/paper/9a81ec05d5acb361b50ee7576fe5ce744c22272d",
           "citation_count": 0
         },
         {
-          "id": "237ab84f478daa357da1c00b6a0af51b8a10d40a",
-          "title": "Human activities aggravate silicon limitation risks in floodplain lakes: Evidence from the sub-lakes of Poyang Lake.",
+          "id": "4ca293f54fd7d21e2a106a0417e20ee532e72f19",
+          "title": "Abiotic Methane Production Driven by Hydrogen Peroxide Generated during Anoxic-Oxic Transitions in Coastal Sediments.",
+          "year": 2026,
+          "journal": "Environmental Science and Technology",
+          "authors": [
+            "Fei Ye",
+            "Shun-Wen Cai",
+            "Qian-Ying Zhu"
+          ],
+          "doi": "10.1021/acs.est.6c09773",
+          "url": "https://www.semanticscholar.org/paper/4ca293f54fd7d21e2a106a0417e20ee532e72f19",
+          "citation_count": 0
+        },
+        {
+          "id": "dcdaf818af86380663a6854fcb444f5ff1613b80",
+          "title": "Methane concentrations and fluxes as evidence of cage aquaculture impacts in two contrasting tropical lakes.",
           "year": 2026,
           "journal": "Journal of Environmental Management",
           "authors": [
-            "Yao Wang",
-            "Sheng Huang",
-            "Yan-Jie Zhao"
+            "Janvière Tuyisenge",
+            "A. V. van Dam",
+            "K. Irvine"
           ],
-          "doi": "10.1016/j.jenvman.2026.131209",
-          "url": "https://www.semanticscholar.org/paper/237ab84f478daa357da1c00b6a0af51b8a10d40a",
+          "doi": "10.1016/j.jenvman.2026.131581",
+          "url": "https://www.semanticscholar.org/paper/dcdaf818af86380663a6854fcb444f5ff1613b80",
           "citation_count": 0
         },
         {
-          "id": "8344c7d8ce43942f9bf7c097c54c6962f88fb95a",
-          "title": "Seasonally shifting methane-control regimes across urban rivers and urban wetland rivers in the GBA, China, revealed by environmental, isotopic, and microbial evidence.",
+          "id": "6204c580e907ed26d1946283c1a5e25a736371a0",
+          "title": "Geochemical and microbial stratification in deep volcanic lakes - implications for ecohydrological processes: insights from Lake Albano (Lazio, Italy)",
+          "year": 2023,
+          "journal": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+          "authors": [
+            "Bella Safitri"
+          ],
+          "doi": "",
+          "url": "https://www.semanticscholar.org/paper/6204c580e907ed26d1946283c1a5e25a736371a0",
+          "citation_count": 0
+        },
+        {
+          "id": "45e4f65f9c7047a9c026d78081f590b2f52d8885",
+          "title": "Enhanced carbon retention in alkaline lakes through recycled CO\n 2\n utilization by diatoms",
           "year": 2026,
-          "journal": "Journal of Environmental Management",
+          "journal": "Biogeosciences",
           "authors": [
-            "Hai-Guang Qin",
-            "Si-Bo Zhang",
-            "Fei-Yang Xia"
+            "Ding-Gui Wu",
+            "Qing-Feng Zhao",
+            "Si-Yu Huang"
           ],
-          "doi": "10.1016/j.jenvman.2026.131239",
-          "url": "https://www.semanticscholar.org/paper/8344c7d8ce43942f9bf7c097c54c6962f88fb95a",
-          "citation_count": 0
-        },
-        {
-          "id": "40d06d859e9c3d409fc2cd0fc967578057998baf",
-          "title": "Gas Emission from the Yuzhno-Sakhalinsk Mud Volcano: A First-Order Assessment of CH4 and CO2 Fluxes in a Tectonically Active Setting",
-          "year": 2026,
-          "journal": "Géosciences",
-          "authors": [
-            "N. Syrbu",
-            "A. Kholmogorov",
-            "I. Stepochkin"
-          ],
-          "doi": "10.3390/geosciences16110466",
-          "url": "https://www.semanticscholar.org/paper/40d06d859e9c3d409fc2cd0fc967578057998baf",
-          "citation_count": 0
-        },
-        {
-          "id": "4c61ccd596330c2824b8777a41fc7480dc51c628",
-          "title": "BIOGEOCHEMICAL CONTROLS ON PHOSPHORUS TRANSPORT AND LEGACY STORAGE ACROSS A COASTAL WATERSHED",
-          "year": null,
-          "journal": "",
-          "authors": [
-            "Lee Potter"
-          ],
-          "doi": "10.31390/gradschool_dissertations/6999",
-          "url": "https://www.semanticscholar.org/paper/4c61ccd596330c2824b8777a41fc7480dc51c628",
+          "doi": "10.5194/bg-23-9217-2026",
+          "url": "https://www.semanticscholar.org/paper/45e4f65f9c7047a9c026d78081f590b2f52d8885",
           "citation_count": 0
         }
       ],
@@ -207803,7 +208162,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/39d53ae06a136e8c1b010f5656f9d1bd8069c677",
       "semantic_detail_enriched_at": "2026-12-22T03:32:27.016445+00:00",
-      "semantic_recommendations_enriched_at": "2026-11-24T06:12:50.422425+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "f7f26c0bb05f20d2361fda945736b6ee00e300b6",
@@ -208611,7 +208970,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c098c161f7b230a8e567e24658257f31125426df",
       "semantic_detail_enriched_at": "2026-12-19T01:16:11.153476+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "31389f651bb53be9a09723e70c19be1e21cd4ac7",
@@ -208659,7 +209018,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/31389f651bb53be9a09723e70c19be1e21cd4ac7",
       "semantic_detail_enriched_at": "2026-12-08T08:05:53.124886+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "8d7cd0f3cc42dc441f29397768ffcbd0ca4411f5",
@@ -210462,7 +210821,7 @@ window.PAPER_TRACKER_DATA = {
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b1fa8926281b93c6ef5f6549da68f466d982a7ae",
       "semantic_detail_enriched_at": "2026-11-28T04:17:45.715817+00:00",
-      "semantic_recommendations_enriched_at": "2026-12-19T01:16:24.127970+00:00"
+      "semantic_recommendations_enriched_at": "2026-12-25T02:12:46.099165+00:00"
     },
     {
       "id": "ee5471bf40e9f27e72984df3742d1100de1a24f5",
@@ -220270,7 +220629,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/a9e355b19d794ea4cc41f72c5b2c13d6ca78056c",
       "pdf_url": "http://www.jlakes.org/ch/reader/create_pdf.aspx?file_no=20240215&flag=1&year_id=2024&quarter_id=2",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "reference_count": 52,
       "references": [
@@ -220400,7 +220759,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9e355b19d794ea4cc41f72c5b2c13d6ca78056c",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-12-07T03:43:48.725500+00:00"
     },
     {
@@ -241529,7 +241888,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d1242c4782baa25885eccf807bb0712a928294ef",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-11-09T01:45:08.131076+00:00"
     },
     {
@@ -244983,7 +245342,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Streams are significant sources of CO2 to the atmosphere. Estimates of CO2 evasion fluxes (fCO2) from streams typically relate to the free flowing water but exclude geomorphological structures within the stream corridor. We found that gravel bars (GBs) are important sources of CO2 to the atmosphere, with on average more than twice as high fCO2 as those from the streamwater, affecting fCO2 at the level of entire headwater networks. Vertical temperature gradients resulting from the interplay between advective heat transfer and mixing with groundwater within GBs explained the observed variation in fCO2 from the GBs reasonably well. We propose that increased temperatures and their gradients within GBs exposed to solar radiation stimulate heterotrophic metabolism therein and facilitate the venting of CO2 from external sources (e.g. downwelling streamwater, groundwater) within GBs. Our study shows that GB fCO2 increased fCO2 from stream corridors by [median, (95% confidence interval)] 16.69%, (15.85–18.49%); 30.44%, (30.40–34.68%) and 2.92%, (2.90–3.0%), for 3rd, 4th and 5th order streams, respectively. These findings shed new light on regional estimates of fCO2 from streams, and are relevant given that streamwater thermal regimes change owing to global warming and human alteration of stream corridors.",
       "url": "https://www.semanticscholar.org/paper/1a2d1d06d2f968cf57841db2a12395bcf22efba4",
       "pdf_url": "https://www.nature.com/articles/s41598-017-14439-0.pdf",
-      "citation_count": 23,
+      "citation_count": 24,
       "influential_citation_count": 0,
       "reference_count": 85,
       "references": [
@@ -245124,7 +245483,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1a2d1d06d2f968cf57841db2a12395bcf22efba4",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-11-17T04:59:09.589062+00:00"
     },
     {
@@ -252768,7 +253127,7 @@ window.PAPER_TRACKER_DATA = {
         "wetland"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e63d9ac73e43686e1f25dd205ca6636f5b068d40",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-09-09T23:49:12.539598+00:00"
     },
     {
@@ -254770,7 +255129,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e9390c61070bba16438e667cb9d0afeddf3cbc9e",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-08-10T22:32:19.579513+00:00"
     },
     {
@@ -255878,7 +256237,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/978ca1ddc7e694b5429847e8aa625ed6ff26a31c",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-07-08T22:48:49.599777+00:00"
     },
     {
@@ -257793,7 +258152,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/adf79e874cfad44f5dc8bba05ef680faf27cc120",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00",
       "semantic_recommendations_enriched_at": "2026-07-09T22:59:19.574370+00:00"
     },
     {
@@ -265834,7 +266193,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/1131d23550cd0cd40b92cde58e8b095e3e041969",
       "pdf_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-213816",
-      "citation_count": 2514,
+      "citation_count": 2513,
       "influential_citation_count": 265,
       "reference_count": 63,
       "references": [],
@@ -265854,7 +266213,9 @@ window.PAPER_TRACKER_DATA = {
         "ghg",
         "inland_water"
       ],
-      "seed": true
+      "seed": true,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/1131d23550cd0cd40b92cde58e8b095e3e041969",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "e155afa1ba1ef62d82c14d34e1181f153d6257c7",
@@ -266986,7 +267347,9 @@ window.PAPER_TRACKER_DATA = {
         "ghg",
         "river_stream"
       ],
-      "seed": true
+      "seed": true,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/32e5ae582153edd3536354da2fff053289ff0bc8",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "756a7343b6a3d00f56f094eed6440f51c453f37c",
@@ -268499,7 +268862,7 @@ window.PAPER_TRACKER_DATA = {
         "wetland"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/24c79beb293800085aa5afe6af75193ab755806d",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "13ab200a5faab29e3e2bc25fa9494c77b1fb40b5",
@@ -269333,7 +269696,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cfad4d90b892cb0d8339316095dd015477fafd61",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "6c4bb7d9e1a67b1dca6e098ab3a8f09729c6bcce",
@@ -270414,7 +270777,7 @@ window.PAPER_TRACKER_DATA = {
         "wetland"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d4677f1f1aafcd8a500d598f2d3c0a381065780b",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "dd90f1abf3e6302e3a6c477e71ca60efaea90c3a",
@@ -274573,7 +274936,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9b0730db849fa510d88c89b9d0eda2d5c04a5321",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "23d86ba8a022cc76557771ecae9af158eb411862",
@@ -277566,7 +277929,9 @@ window.PAPER_TRACKER_DATA = {
         "inland_water",
         "urban"
       ],
-      "seed": true
+      "seed": true,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/3a0fa9d9e0b0f4079ebb5ed74934f334b43f9649",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "9acc03a41512c37f7532eb65923e77dde0e5f68e",
@@ -279839,7 +280204,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0bd0d1fe98003e8cb7f52ec4800a0611c899c2f9",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "e8545eeeb7d3840f387b77cc90fb197aa4c3e398",
@@ -280102,7 +280467,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/afcc6e8a8319531a8948a24609f67d112c27f235",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "c233fa969444c9bcdf22f9e02ac5a8dabf07749d",
@@ -280138,7 +280503,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c233fa969444c9bcdf22f9e02ac5a8dabf07749d",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "17c77b88caa87409f335702c1ad05df2e42b170d",
@@ -281838,7 +282203,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Aminopolymer-based solid sorbents have been widely investigated for the capture of CO2 from dilute streams such as flue gas or ambient air. However, the oxidative stability of the widely studied aminopolymer, poly(ethylenimine) (PEI), is limited, causing it to lose its CO2 capture capacity after exposure to oxygen at elevated temperatures. Here, we demonstrate the use of linear poly(propylenimine) (PPI), synthesized through a simple cationic ring-opening polymerization, as a more oxidatively stable alternative to PEI with high CO2 capacity and amine efficiency. The performance of linear PPI/SBA-15 composites was investigated over a range of CO2 capture conditions (CO2 partial pressure, adsorption temperature) to examine the tradeoff between adsorption capacity and sorption-site accessibility, which was expected to be more limited in linear polymers relative to the prototypical hyperbranched PEI. Linear PPI/SBA-15 composites were more efficient at CO2 capture and retained 65-83 % of their CO2 capacity after exposure to a harsh oxidative treatment, compared to 20-40 % retention for linear PEI. Additionally, we demonstrated long-term stability of linear PPI sorbents over 50 adsorption/desorption cycles with no loss in performance. Combined with other strategies for improving the oxidative stability and adsorption kinetics, linear PPI may play a role as a component of stable solid adsorbents in commercial applications for CO2 capture.",
       "url": "https://www.semanticscholar.org/paper/da643e7ae79cbd9405a49d8664d3bc5490458955",
       "pdf_url": "https://www.osti.gov/biblio/1459463",
-      "citation_count": 107,
+      "citation_count": 109,
       "influential_citation_count": 1,
       "reference_count": 69,
       "references": [],
@@ -281858,7 +282223,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/da643e7ae79cbd9405a49d8664d3bc5490458955",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "c2dbd194310265d92d3e74a73eb9152c1d157383",
@@ -282056,8 +282421,8 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Developing solar technologies for converting CO2 into fuels has become a great energy challenge, as it closes the anthropogenic carbon cycle and leads to the production of sustainable transportation fuels on a global scale. However, the low mass conversion, poor selectivity, and/or low energy efficiency of current approaches have hindered their industrial implementation. Here, we experimentally demonstrate the solar-driven thermochemical splitting of CO2 into separate streams of CO and O2 with 100% selectivity, 83% molar conversion, and 5.25% solar-to-fuel energy efficiency. This benchmark performance was accomplished using a 4 kW solar reactor featuring a reticulated porous structure, made of ceria, directly exposed to 3000× flux irradiation and undergoing redox cycling via temperature/pressure-swing operation. The dual-scale interconnected porosity (mm and μm-sized pores) of the ceria structure provided volumetric radiative absorption and enhanced heat/mass transport for rapid redox kinetics, while 500 consecutive redox cycles further validated material stability and structure robustness. A detailed energy balance elucidates viable paths for achieving higher efficiencies and for large-scale industrial implementation using an array of modular solar reactors integrated into the established solar concentrating infrastructure.",
       "url": "https://www.semanticscholar.org/paper/b4b485cc554928dc65249d6f115601c28c6e1f6b",
       "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2017/ee/c6ee03776c",
-      "citation_count": 380,
-      "influential_citation_count": 11,
+      "citation_count": 390,
+      "influential_citation_count": 12,
       "reference_count": 52,
       "references": [
         {
@@ -282123,7 +282488,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b4b485cc554928dc65249d6f115601c28c6e1f6b",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "883604c0ab034f8dd055b3f1dafa58b243ad9302",
@@ -283149,7 +283514,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/32eaaa228fcaa36641a29dc50a9f4814ae037845",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "b61749f9668096ae4fe7f86c2feab5266ce0de3e",
@@ -283238,7 +283603,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b61749f9668096ae4fe7f86c2feab5266ce0de3e",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "ed460e5581aa7e09e78ef105cc47467edf9dc0e2",
@@ -283330,7 +283695,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ed460e5581aa7e09e78ef105cc47467edf9dc0e2",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "dc81a1e77edbc793b81768bb8cfa3c89e507b815",
@@ -283540,7 +283905,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b6612762af674081eb8a8d64dae0ffaf8cbb7e5d",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "abefbd1cad4fb706e66d61bda9d944b014f864e1",
@@ -283854,7 +284219,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b79b9b544622163b2812fe4d76ae01d6c4854198",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "648a41db4a8bc14703d20b2e73c9c020985c942a",
@@ -283929,7 +284294,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/648a41db4a8bc14703d20b2e73c9c020985c942a",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "9ba3aa9b9215f07c3c3c6e48b056a2a303a6ea7c",
@@ -284005,7 +284370,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a4454cf836d9543cc3f087e47457749207d943d0",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "5362a77cd84c57b93b5169446248af390541b964",
@@ -284027,15 +284392,15 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "The impact of water quality changes in River Changjiang (formally known as the Yangtze River) on dissolved CO2 and silicate concentrations and seasonal carbon flux in the past several decades (1960s–2000) was evaluated, based on monitoring data from hydrographic gauge. It was found that dissolved CO2 and silicate in Changjiang decreased dramatically during this decades, as opposed to a marked increase in nutrient (e.g. NO3-) concentrations. Our analyses revealed that dissolved CO2 in Changjiang was over-saturated with the atmosphere CO2, and its concentration had showed a declining trend since the 1960s, despite that fluvial DIC flux had maintained stable. Analysis results also suggested that the decrease in dissolved CO2 concentration was attributed to changes on the riverine trophic level and river damming activities in the Changjiang drainage basin. Due to the economic innovation (e.g. agriculture and industry development) across the Changjiang watershed, fertilizers application and river regulations have significantly altered the original state of the river. Its ecosystem and hydrological condition have been evolving toward the \"lacustrine/reservoir\" autotrophic type prevailing with plankton. Accordingly, average CO2 diffusing flux to the atmosphere from the river had been reduced by three-fourth from the 1960s to 1990s, with the flux value being down to 14.2 mol.m-2.yr-1 in the 1990s. For a rough estimate, approximately 15.3 Mt of carbon was degassed annually into the atmosphere from the entire Changjiang drainage basin in the 1990s.",
       "url": "https://www.semanticscholar.org/paper/5362a77cd84c57b93b5169446248af390541b964",
       "pdf_url": "https://geochemicaltransactions.biomedcentral.com/counter/pdf/10.1186/1467-4866-8-7",
-      "citation_count": 86,
+      "citation_count": 87,
       "influential_citation_count": 9,
       "reference_count": 73,
       "references": [
         {
-          "title": "Consensus on future research directions in the phylum Rotifera",
-          "year": 2026,
+          "title": "Limnology and Oceanography",
+          "year": 2007,
           "url": "https://www.semanticscholar.org/paper/2b3de8b47e75117d6942e92b1db0b1cdbeacb49b",
-          "doi": "10.1002/lno.70430"
+          "doi": "10.1002/(issn)1939-5590"
         },
         {
           "title": "Science of science",
@@ -284098,7 +284463,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5362a77cd84c57b93b5169446248af390541b964",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "4d76674d40c4dbb4b12d513d9e9003f190f927fa",
@@ -284427,7 +284792,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/01ebfe52cc8d22fd4fe88c7209c275080365bbba",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "089622c7580f37c46d15e660f9b0f3f1094c017f",
@@ -284460,7 +284825,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/089622c7580f37c46d15e660f9b0f3f1094c017f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "22dce35deeb8a4c8155ef6ee486db388ffb8738f",
@@ -285477,7 +285842,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/65dbef4f03cefa58f2e199c817e94bd726174268",
       "pdf_url": "https://doi.org/10.1007/s10533-026-01364-6",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 63,
       "references": [
@@ -285547,7 +285912,7 @@ window.PAPER_TRACKER_DATA = {
         "inland_water"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/65dbef4f03cefa58f2e199c817e94bd726174268",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "fec43695b66e32e9fd2be603a5ec726b4deb5a53",
@@ -285640,7 +286005,7 @@ window.PAPER_TRACKER_DATA = {
         "pond_ditch"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fec43695b66e32e9fd2be603a5ec726b4deb5a53",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "eb34d9f3e689b8c59e4e057ec74b79e3e82d8e6d",
@@ -287411,7 +287776,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5b585eaccaf9992eca120520a235f22e53fbeec3",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "69f6da453284910fcabaeb039e8fc7c39dec5539",
@@ -289489,7 +289854,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ca4e8a8b964a4e1285d609824bd5b9f5576c0f92",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "8dba8377a0fea8850fd0e291cc86b466dd221251",
@@ -290647,7 +291012,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8b7852509304d73086272ff9ea246a1ef2a5fcbb",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "4add145e4e67b87c922d122bbdbf055308acb31b",
@@ -293835,7 +294200,7 @@ window.PAPER_TRACKER_DATA = {
       "publication_date": "2020-01-01",
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/921cd5b6a5421ea7bef2241fd5c0cf467da3dad4",
-      "pdf_url": "http://limnolfwbiol.com/index.php/LFWB/article/download/637/386",
+      "pdf_url": "https://limnolfwbiol.com/index.php/LFWB/article/download/637/386",
       "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 0,
@@ -293853,7 +294218,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/921cd5b6a5421ea7bef2241fd5c0cf467da3dad4",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "ad94278e2e2eede77b61f8056ce8de1d5fcd93d9",
@@ -294388,7 +294753,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Abstract To understand the implications of permeability uncertainty in basalt-hosted CCS reservoirs, this study investigates the feasibility of industrial-scale CCS operations within the Columbia River Basalt Group (CRBG). It is generally accepted that plausible constraints on in situ fracture-controlled permeability distributions are unknowable at reservoir scale. In order to quantify the effects of this permeability uncertainty, stochastically generated and spatially correlated permeability distributions are used to create 50 synthetic reservoir domains to simulate constant pressure CO2 injections. Results from this research illustrate that permeability uncertainty at the reservoir-scale significantly impacts both the accumulation and distribution of CO2. After 20 years of injection the total volume of CO2 injected in each simulation ranges from 2.4 MMT to 40.0 MMT. Interestingly, e-type calculations show that the mean CO2 saturation over the ensemble of 50 simulations is concentric around the injection well, however, ensemble variance shows an ellipse of uncertainty that trends parallel to the long axis of CRBG permeability correlation (N40°E). These results indicate that a priori knowledge of permeability correlation structure is an important operational parameter for the design of monitoring, measuring, and verification strategies in highly heterogeneous CCS reservoirs.",
       "url": "https://www.semanticscholar.org/paper/3a6d569facb35898a5444892500be0a35f11562d",
       "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S1750583618303529",
-      "citation_count": 53,
+      "citation_count": 54,
       "influential_citation_count": 1,
       "reference_count": 64,
       "references": [],
@@ -294405,7 +294770,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3a6d569facb35898a5444892500be0a35f11562d",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "b77d75da31542863ac1040d4b1b8b18daddbe18c",
@@ -294530,7 +294895,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/03bdbbb4a7168b7ba7c2665eee18e09e19ea673b",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "301f9660215d1bd9bbcb575af54ff7bda685af3a",
@@ -294651,7 +295016,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ab68309115dbb9456ac8c8e63e7fbb6bd02893a1",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "65a77d7f7530e0234af3366dd268f7299998fa68",
@@ -294775,7 +295140,7 @@ window.PAPER_TRACKER_DATA = {
         "microbial"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3886e6caf42271226117d0493a4318bf0d22e85f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "5804f151c6920a8cf7576747e3328fc7d7f6be97",
@@ -294848,7 +295213,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bc992d414f42076ab53d2b634630af214f60b3d5",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "55087fb03e981feb21adfc2de401541ca10949b8",
@@ -296000,7 +296365,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fb4c7277687ca6e998a1e7eb4b9ec083ea946e88",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "da186ce223fb9dd72d06c5f326e3624824d67985",
@@ -296189,7 +296554,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/83b27cfff83de23e4330d794adf607f1f9334404",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "bd514afcbd96fc3ff2d1644a0212c7a4eb5aa668",
@@ -296335,7 +296700,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/812730583f2ae2a40ae193b133ed1a1cbe853be3",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "8eed102b30b99847f8f7593b5baa6806558276bf",
@@ -297128,7 +297493,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7ac76a806674fb73f9c035ed4a5165f82071c9af",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "b8d0ee474fd9d7a47ea0e396366152d820a040c8",
@@ -306236,20 +306601,23 @@ window.PAPER_TRACKER_DATA = {
       "semantic_detail_enriched_at": "2026-12-13T10:00:13.961845+00:00"
     },
     {
-      "id": "7f4cf521711ed821b12149f3ba5b37c4d5d063fe",
-      "semantic_scholar_id": "7f4cf521711ed821b12149f3ba5b37c4d5d063fe",
+      "id": "456199e8939236a2df6775774f502f74c65e1369",
+      "semantic_scholar_id": "456199e8939236a2df6775774f502f74c65e1369",
       "source": "Semantic Scholar",
       "pmid": "",
       "doi": "",
       "title": "Interactive comment on “ Organic matter sources , fluxes and greenhouse gas exchange in the Oubangui River ( Congo River basin ) ” by S .",
       "authors": [
-        "0. License."
+        "C. Salimon",
+        "J. Richey",
+        "G. Holtgrieve",
+        "A. Krusche"
       ],
       "journal": "",
       "year": "",
       "publication_date": "",
       "abstract": "",
-      "url": "https://www.semanticscholar.org/paper/7f4cf521711ed821b12149f3ba5b37c4d5d063fe",
+      "url": "https://www.semanticscholar.org/paper/456199e8939236a2df6775774f502f74c65e1369",
       "pdf_url": "",
       "citation_count": 0,
       "influential_citation_count": 0,
@@ -306264,7 +306632,9 @@ window.PAPER_TRACKER_DATA = {
         "flux",
         "ghg",
         "river_stream"
-      ]
+      ],
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/456199e8939236a2df6775774f502f74c65e1369",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "82bd16483d366053b8b9580b774bad811b9a199b",
@@ -306297,7 +306667,7 @@ window.PAPER_TRACKER_DATA = {
         "pond_ditch"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/82bd16483d366053b8b9580b774bad811b9a199b",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "aceb93b865bb859e7c969f54f308066919ae8d53",
@@ -307468,7 +307838,7 @@ window.PAPER_TRACKER_DATA = {
       "publication_date": "2024-01-01",
       "abstract": "A culture of irregular cocci with a diameter of 0.7-1.5 μm, capable of producing methane when growing on a mixture of H2/CO2 gases, methanol, mono-, di- and trimethylamines, was isolated from the bottom sediments of the Bolshaya Zelenovskaya oil-methane seep. On the basis of physiological-biochemical, phenotypic and genetic characteristics, it was found that the microorganism obtained in pure culture is a new strain of Methanosarcina spelaei LB-BZ-1, which has differences from the type strain in a number of parameters, including the ability to produce methane from acetate",
       "url": "https://www.semanticscholar.org/paper/983e8c5efaa1b598308966ff02766bdbe81f661b",
-      "pdf_url": "http://limnolfwbiol.com/index.php/LFWB/article/download/1239/848",
+      "pdf_url": "https://limnolfwbiol.com/index.php/LFWB/article/download/1239/848",
       "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 0,
@@ -307488,7 +307858,7 @@ window.PAPER_TRACKER_DATA = {
         "microbial"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/983e8c5efaa1b598308966ff02766bdbe81f661b",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "983f42ed3c17d587f0391955dbdcb53bd6ef7ec0",
@@ -308005,7 +308375,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8f90d037a443529f5d4604a21afc34d92477e0ee",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "55486577d462923f82fec9dcb09d86150433c1ea",
@@ -308495,7 +308865,7 @@ window.PAPER_TRACKER_DATA = {
       "publication_date": "2020-10-26",
       "abstract": "We present a model framework for dynamic simulation of the flow of CO2 and other components in an injection well coupled with a near-well reservoir. With a partitioned approach, we employ numerical methods adapted to the governing equations in each domain. In both the well and the reservoir, accurate thermodynamics are used. This model can be used for various design and operational considerations for CO2-injection wells, i.e., the quantification of pressure and temperature transients, and phase composition, including the appearance of a water-rich phase. We study cases where the flow in the well and the near-well reservoir are dynamically coupled. The rock properties are seen to strongly affect the well dynamics, both regarding magnitude and transient evolution of the bottomhole pressure. We consider a variation of this case where water is co-injected with CO2, showing that this is a potential method to mitigate salt precipitation. We also consider intermittent injection, representing the case of direct injection from ships transporting CO2. Finally, we observe that in the present cases, a coupled model (as opposed to a well-only model) is necessary in order to capture the dynamics in the well during injection.",
       "url": "https://www.semanticscholar.org/paper/e4af16bc8b7dc3adfac80fad772b776733096554",
-      "pdf_url": "https://hdl.handle.net/11250/2754243",
+      "pdf_url": "https://nva.sikt.no/registration/0198cc7c24ba-eb5a8e0e-72da-46c0-8b09-ba59d669322b",
       "citation_count": 10,
       "influential_citation_count": 0,
       "reference_count": 59,
@@ -308513,7 +308883,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e4af16bc8b7dc3adfac80fad772b776733096554",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "b79b448fb9a10b0c97e06f491853b5952fdabd13",
@@ -309058,7 +309428,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9425161d90226e394eae073f8b35fbd35d90c08",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "cac2b786d1d04d6465e82a29592563f0b6415100",
@@ -309144,7 +309514,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cac2b786d1d04d6465e82a29592563f0b6415100",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "8a34a12abd94f96f11cbe9438ce9b67cd80033bf",
@@ -309455,8 +309825,8 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Abstract Adsorption Processes for CO2 capture have been extensively researched within the last decade and have been piloted at many field installations and in research laboratories. Many reported VSA cycle designs for CO2 capture are based on single- and dual- adsorbent beds. The performance of such cycles is typically poor due to the lack of room to incorporate more relevant auxiliary intermediate process steps such as pressure equalization, co-current purge, etc. Very low vacuum pressures ( 75% recovery with a purity of > 95%CO2. The calculated specific power consumption is approximately 0.33 MJ/kgCO2. Including two pressure equalization steps after a product rinse step contributed to the relatively lower specific power consumption achieved.",
       "url": "https://www.semanticscholar.org/paper/8a3750dacd538260ef02856d2bcdbd9c30a609f6",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1876610217315837/pdf",
-      "citation_count": 52,
-      "influential_citation_count": 1,
+      "citation_count": 53,
+      "influential_citation_count": 2,
       "reference_count": 31,
       "references": [
         {
@@ -309521,7 +309891,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8a3750dacd538260ef02856d2bcdbd9c30a609f6",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "7e9031797b5221b7998800fb9965273329d17653",
@@ -310613,7 +310983,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a877765d19b433506f04ef747fb720612c925df0",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "6626eb56506dfc950f5d485dcba6b858d9ba3fb0",
@@ -310977,10 +311347,10 @@ window.PAPER_TRACKER_DATA = {
       "publication_date": "2026-11-19",
       "abstract": "Declining carbon emissions per unit of built-up land need not indicate absolute decarbonization: the ratio may fall when land expansion outpaces emissions growth. This raises two questions: when does falling land-based carbon pressure coincide with rising emissions, and how is green finance associated with emissions and land expansion? We examine forty-nine cities in five urban agglomerations of China’s Yellow River Basin during 2009–2020, combining EDGAR fossil-fuel CO2 emissions, CLCD impervious-surface data, and a city-level green-finance index. We compare absolute emissions, impervious-surface area, and built-up-land carbon pressure, using two-way fixed effects and temporal and spatial sensitivity analyses. Between 2010 and 2020, impervious-surface area increased in all 49 cities, while carbon pressure fell in 31; among these, 24 still recorded rising absolute emissions. For 584 directly observed city-year records, the green-finance coefficient for log carbon pressure was positive but statistically insignificant (0.6283; 95% confidence interval: −0.1400 to 1.3965) and attenuated under city-specific trends and first differences. Indirect spatial associations were also statistically inconclusive. The findings distinguish absolute emissions reductions from ratio improvements driven by expanding land area and support evaluating absolute emissions, land expansion, and carbon pressure jointly. Under the primary city-cluster, CR2, and wild-cluster bootstrap methods, the positive GF point estimate does not reach the 5% significance threshold and does not identify a causal effect.",
       "url": "https://www.semanticscholar.org/paper/612a695c3a717d70ff208f4337c7f842af566a41",
-      "pdf_url": "https://doi.org/10.3390/land15112225",
+      "pdf_url": "https://www.mdpi.com/2073-445X/15/11/2225/pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "reference_count": 53,
+      "reference_count": 57,
       "references": [
         {
           "title": "The impact of green finance on the synergy between pollution control and carbon reduction: Exploring the moderating role of institutional environment and spatial spillover effects",
@@ -311045,7 +311415,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/612a695c3a717d70ff208f4337c7f842af566a41",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "fc122c7e8b9981049dd73c49d603ae201162c224",
@@ -312133,7 +312503,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/732cca74c40fac67eea1cdea4cafc2e30d0def6a",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "1236bcbbf2087e942e2b023c77c26d241833b42a",
@@ -314604,7 +314974,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Abstract Basalt formations are potentially attractive targets for carbon capture and sequestration (CCS) on the basis of favorable CO2-water-rock reactions, which result in permanent CO2 isolation through mineral trapping. Recent pilot-scale experiments in Iceland and Washington state, USA, provide promising results that indicate rapid carbon mineralization occurs within basalt reservoirs. Nevertheless, transitioning these pilot-scale results to large-scale industrial CCS operations is fraught with uncertainty because fluid flow in basalt formations is governed by fracture-controlled hydraulic properties that are highly heterogeneous and difficult to map in situ. This uncertainty is exacerbated by feedbacks between multi-phase fluid dynamics (CO2 and water) and fluid-rock reactions, which may result in a reinforcing feedback comprising CO2 mineralization, permeability alteration, and fluid mobility. To begin to understand the feedbacks between multi-phase fluid flow and mineralization in fractured basalt, this study uses reactive transport simulation methods to model CO2 infiltrating a meter-scale, synthetic basalt fracture overlying a storage reservoir while accounting for porosity change due to mineralization and its corresponding effect on permeability and fluid mobility. Results show that (i) carbonate and clay mineralization tends to occur downgradient of a fracture intersection, (ii) mineralization reduces porosity, which leads to permeability reduction and slows free-phase CO2 migration, (iii) stronger porosity-permeability coupling increases the proportion of mineralized carbon while reducing CO2 mass that can enter fracture, which may lead to self-sealing behavior as fluid mobility approaches nil, and (iv) errors caused by unknown porosity-permeability relationships are small in comparison to errors that arise by omitting mineralization-induced permeability reduction when simulating CO2 sequestration scenarios in basalt reservoirs.",
       "url": "https://www.semanticscholar.org/paper/2e4fa7f7af2b9e841029da705d1e7586237ac21d",
       "pdf_url": "",
-      "citation_count": 96,
+      "citation_count": 102,
       "influential_citation_count": 0,
       "reference_count": 60,
       "references": [],
@@ -314622,7 +314992,7 @@ window.PAPER_TRACKER_DATA = {
         "pond_ditch"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2e4fa7f7af2b9e841029da705d1e7586237ac21d",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "68986ad849f434246c2d4b1246667bb7a7d927d8",
@@ -315076,7 +315446,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7e0599898d16c908d1991db2a727f907c77b4f33",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "0a51088b227bb0f5b0ae072b4acfbfaa34ef249c",
@@ -315156,7 +315526,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4404fd2179645e08c6cc441c23a7b6186218212f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "5a8d5b002f8c6080f1ca56ec101cbef99378c01b",
@@ -315318,7 +315688,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "Abstract When CO2 is injected into aquifers, CO2 will dissolve into the water phase. CO2 dissolution initiated by diffusion, will increase the density of the water phase and thereby commence the convective flow of CO2. The objective of the presented work was to visually investigate the effects of permeability on the convective mixing of supercritical CO2 with water at realistic reservoir conditions (pressure and temperature). This required construction of a high-pressure transparent Hele-Shaw cell that allowed visualization of CO2 transport, and the development of experimental procedures. To develop the high-pressure Hele-Shaw cell, stress/strain calculations and simulations were carried out to select the best building materials for realistic working pressure and temperature and required dimensions to study convection. Porous media of different permeabilities were prepared using glass beads of different sizes. The experiments were carried out at 100 bar and 50 °C using a deionized water solution with Bromothymol blue (BTB) as pH indicator. In the constructed Hele-Shaw 2D-cell, the cell volume was formed by two glass plates separated by an adjustable spacer. In the present study, the cell thickness was 5.0 mm in the main part of the cell volume. The high-pressure Hele-Shaw cell has made it possible to investigate CO2-dissolution and mixing with water at pressures and temperatures realistic for CO2-storage reservoirs in a porous medium for the first time. CO2 mixing and finger initiation in the water phase without the presence of porous media was an instantaneous process. The rate for CO2 dissolution and mixing with water was found to increase with increasing permeability. The CO2 dissolution pattern was found to depend on the permeability. Fingering of CO2-rich high-density water was observed with the highly permeable porous medium. Piston-like displacement was observed in lower permeable porous medium.",
       "url": "https://www.semanticscholar.org/paper/d96f77d6bfcac511aa42e47d7fcf99dc935ae98f",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1750583619307856/pdf",
-      "citation_count": 40,
+      "citation_count": 39,
       "influential_citation_count": 0,
       "reference_count": 53,
       "references": [
@@ -315385,7 +315755,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d96f77d6bfcac511aa42e47d7fcf99dc935ae98f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "59c0dfee55684a019def977c90b9f8e985a9d54d",
@@ -315512,7 +315882,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/55faa84731779f1f7f953f659329b0bc464eeead",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "c1a3e5ecaccb01c45ce3068d447b5f660db0f683",
@@ -317828,7 +318198,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/10dc5447bfeec687863452355e2804c8e516f6e7",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "57b31163d14839f4578c47233757ad563ef71fea",
@@ -318322,8 +318692,8 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/4cf46a883fce956d2c71827ad689476ed513eb93",
       "pdf_url": "https://doi.org/10.18307/2007.0102",
-      "citation_count": 16,
-      "influential_citation_count": 0,
+      "citation_count": 15,
+      "influential_citation_count": 1,
       "reference_count": 0,
       "references": [],
       "similar_papers": [],
@@ -318339,7 +318709,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4cf46a883fce956d2c71827ad689476ed513eb93",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "6afa0fde2e33d6ad11e89c9568d4df94e2a15b55",
@@ -318444,56 +318814,7 @@ window.PAPER_TRACKER_DATA = {
       "citation_count": 11,
       "influential_citation_count": 1,
       "reference_count": 25,
-      "references": [
-        {
-          "title": "Water Velocity Attenuation by Stream Periphyton and Macrophytes in Relation to Growth Form and Architecture",
-          "year": 2002,
-          "url": "https://www.semanticscholar.org/paper/b10bf0701353fb5210344723729d5c47ecfc7345",
-          "doi": "10.2307/1468295"
-        },
-        {
-          "title": "The interaction between water movement, sediment dynamics and submersed macrophytes",
-          "year": 2001,
-          "url": "https://www.semanticscholar.org/paper/9141016e902f88b5424d6e71431aeb4ecebaf364",
-          "doi": "10.1023/A:1017520800568"
-        },
-        {
-          "title": "Skimming flow induced over a simulated polychaete tube lawn at low population densities",
-          "year": 2000,
-          "url": "https://www.semanticscholar.org/paper/71eaa2d4e6314b9f23ce8c123a13cd2c8822dde9",
-          "doi": "10.3354/MEPS192219"
-        },
-        {
-          "title": "Influence of submerged macrophytes on sediment composition and near-bed flow in lowland streams",
-          "year": 1998,
-          "url": "https://www.semanticscholar.org/paper/8a5fbfca2b8e61c55e6fb33545f6290a6c5fba7d",
-          "doi": "10.1046/J.1365-2427.1998.00316.X"
-        },
-        {
-          "title": "Fine-scale patterns of water velocity within macrophyte patches in streams",
-          "year": 1996,
-          "url": "https://www.semanticscholar.org/paper/e542423cb01fe93e9f3b25a16fde67ae9d368e1c",
-          "doi": "10.2307/3545759"
-        },
-        {
-          "title": "DIFFUSION BOUNDARY LAYER TRANSPORT IN GRACILARIA CONFERTA (RHODOPHYTA) 1",
-          "year": 1995,
-          "url": "https://www.semanticscholar.org/paper/2efbf3c2b9768e58028a31f6a7085916328fc88e",
-          "doi": "10.1111/j.0022-3646.1995.00768.x"
-        },
-        {
-          "title": "EFFECTS OF WATER VELOCITY ON THE ARCHITECTURE AND EPIPHYTES OF CLADOPHORA GLOMERATA (CHLOROPHYTA) 1",
-          "year": 1995,
-          "url": "https://www.semanticscholar.org/paper/3809aa44311d1a242665994536269a4698b71e02",
-          "doi": "10.1111/j.0022-3646.1995.00264.x"
-        },
-        {
-          "title": "PHOSPHORUS UPTAKE KINETICS OF SPIROGYRA FLUVIATILIS (CHAROPHYCEAE) IN FLOWING WATER 1, 2",
-          "year": 1994,
-          "url": "https://www.semanticscholar.org/paper/bfffa0b3170e89a20252a281ec597b732ff16dc4",
-          "doi": "10.1111/j.0022-3646.1994.00403.x"
-        }
-      ],
+      "references": [],
       "similar_papers": [],
       "fields_of_study": [
         "Biology"
@@ -318508,7 +318829,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2b9320e4e70c3a88dbabb8710887339fa0fb1143",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "ad7a8de5a1c5e1f314d961ccf4edc010776bab50",
@@ -319513,7 +319834,9 @@ window.PAPER_TRACKER_DATA = {
       "references": [],
       "similar_papers": [],
       "fields_of_study": [],
-      "publication_types": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
       "tldr": "",
       "metrics_source": "Semantic Scholar",
       "tags": [
@@ -319521,7 +319844,9 @@ window.PAPER_TRACKER_DATA = {
         "ch4",
         "flux",
         "river_stream"
-      ]
+      ],
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/9cf06be487473ce4cb168d9d29328836d49a24f6",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "a95746f37f16426be57afad84c2ad9fb30d8d12d",
@@ -321311,7 +321636,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7c3ac2e3c6c2ec199a44bd659ccf9cd046c3a646",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "64bdc21782047fedc14ed288a729575bbcc98d33",
@@ -321369,7 +321694,7 @@ window.PAPER_TRACKER_DATA = {
         "urban"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/64bdc21782047fedc14ed288a729575bbcc98d33",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "406fa5f466e285a8c0968d2b372344267144b341",
@@ -321946,7 +322271,7 @@ window.PAPER_TRACKER_DATA = {
         "microbial"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/28395fd7f14904ae83a3dbc99f6c5b106012c6f3",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "a519c66803b2c67c7eaef893d8e078eceeea3a6a",
@@ -321995,7 +322320,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a519c66803b2c67c7eaef893d8e078eceeea3a6a",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "d0bee91c88c34db21e6c641330864d927c5995cb",
@@ -324500,7 +324825,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4fa4244623095a066bf3406aa57cb9f6c12c31c0",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "92c80f804f071163388648e6050a34953a59463b",
@@ -328056,7 +328381,7 @@ window.PAPER_TRACKER_DATA = {
         "nutrient"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/86619c27ba5c5d267c0f0c0d30f14a2ae410d869",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "79bb7ead642793ee329a376a7ed33afe6d87a70a",
@@ -328081,7 +328406,7 @@ window.PAPER_TRACKER_DATA = {
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/79bb7ead642793ee329a376a7ed33afe6d87a70a",
       "pdf_url": "https://doi.org/10.1016/j.apcatb.2024.124833",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "reference_count": 54,
       "references": [
@@ -328148,7 +328473,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/79bb7ead642793ee329a376a7ed33afe6d87a70a",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "5d3da78048973b9b907d53c377c27ebe0d512b1f",
@@ -328184,7 +328509,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5d3da78048973b9b907d53c377c27ebe0d512b1f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "e40eb132f1a38c5ddff941936ec38d113a04fd3c",
@@ -328222,7 +328547,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e40eb132f1a38c5ddff941936ec38d113a04fd3c",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "cc3aba9c53a58307acd048b00e4aae6c2b785fa3",
@@ -328299,7 +328624,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b234e6a5fa34f9ee62e9a82af5543cc0754635b6",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "b97fd97dc5e51a72e419a1403dea29d62bccb45f",
@@ -328335,7 +328660,7 @@ window.PAPER_TRACKER_DATA = {
         "lake_reservoir"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b97fd97dc5e51a72e419a1403dea29d62bccb45f",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "e5c44cb31cbb1fae5dae059f6e0aaf2281fdef8a",
@@ -330495,7 +330820,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b5e525f1f36d6f76378b7d516c57fb20ffec72b8",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "e00857e190d721c00cbfdadea290ac06937b7fba",
@@ -330530,7 +330855,7 @@ window.PAPER_TRACKER_DATA = {
         "process"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e00857e190d721c00cbfdadea290ac06937b7fba",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "631cb7675a2701c20c801a47119abbd72ea1a08b",
@@ -330691,7 +331016,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cdf1a4e0b11f099937598587a1a3717fb1bbd8a2",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "d9407233270f6c1ad3838b0c19f6b00887b210d1",
@@ -330732,7 +331057,7 @@ window.PAPER_TRACKER_DATA = {
         "river_stream"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d9407233270f6c1ad3838b0c19f6b00887b210d1",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "654a09d9dc82ab31fc11c79494f980ab597c3c4e",
@@ -330770,7 +331095,7 @@ window.PAPER_TRACKER_DATA = {
         "microbial"
       ],
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/654a09d9dc82ab31fc11c79494f980ab597c3c4e",
-      "semantic_detail_enriched_at": "2026-11-23T02:46:57.057428+00:00"
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "89618c74b414ff4cc196e3e9718062d832e1e8cb",
@@ -343581,33 +343906,24 @@ window.PAPER_TRACKER_DATA = {
       "semantic_detail_enriched_at": "2026-12-14T10:13:02.030285+00:00"
     },
     {
-      "id": "a9e498ba49ae475dcc1a2bbe0b80aef8b50699ad",
-      "semantic_scholar_id": "a9e498ba49ae475dcc1a2bbe0b80aef8b50699ad",
+      "id": "0c4b981009673ff186fe24bce010b987cfbf0884",
+      "semantic_scholar_id": "0c4b981009673ff186fe24bce010b987cfbf0884",
       "source": "Semantic Scholar",
       "pmid": "",
       "doi": "",
       "title": "Interactive comment on “CO2 partial pressure and CO2 emissions from the lower Red River (Vietnam)” by Thi Phuong Quynh Le et al",
       "authors": [
-        "P. Le",
-        "C. Marchand",
-        "C. T. Ho",
-        "Nhu Da Le",
-        "T. Duong",
-        "T. Nguyen",
-        "Xi-Xi Lu",
-        "P. Doan",
-        "Thi Mai Huong Nguyen",
-        "D. Vu"
+        "J. Crawford"
       ],
       "journal": "",
       "year": 2018,
       "publication_date": "2018-01-01",
       "abstract": "",
-      "url": "https://www.semanticscholar.org/paper/a9e498ba49ae475dcc1a2bbe0b80aef8b50699ad",
+      "url": "https://www.semanticscholar.org/paper/0c4b981009673ff186fe24bce010b987cfbf0884",
       "pdf_url": "",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "reference_count": 1,
+      "reference_count": 0,
       "references": [],
       "similar_papers": [],
       "fields_of_study": [],
@@ -343617,11 +343933,10 @@ window.PAPER_TRACKER_DATA = {
       "tags": [
         "co2",
         "flux",
-        "pond_ditch",
         "river_stream"
       ],
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9e498ba49ae475dcc1a2bbe0b80aef8b50699ad",
-      "semantic_detail_enriched_at": "2026-12-24T02:15:59.938068+00:00"
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/0c4b981009673ff186fe24bce010b987cfbf0884",
+      "semantic_detail_enriched_at": "2026-12-25T02:12:41.392099+00:00"
     },
     {
       "id": "2afda87c2289ff6f9ef38a3ee959e8edf6ce8165",
